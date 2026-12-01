@@ -40,18 +40,30 @@ export function FoodBars() {
         // Count only when the section actually hid for its reveal (below the fold).
         if (!list.closest('.reveal-armed')) return
         const nums = Array.from(list.querySelectorAll<HTMLElement>('.hv-food-g > span')).map((el) => el.firstChild)
+        // A hidden tab (or a headless renderer) may never run frames: keep the real grams.
+        if (document.hidden) return
         const set = (t: number) =>
           nums.forEach((n, i) => {
             if (!n) return
             const x = easeOut(clamp01((t - BAR_DELAY - i * STAGGER) / GROW))
             n.nodeValue = (FOODS[i].g * x).toFixed(1)
           })
-        set(0)
         const end = BAR_DELAY + (FOODS.length - 1) * STAGGER + GROW
-        cancel = runFrames((t) => {
+        // The count starts inside the first frame, never before, so the real values
+        // stay in the DOM until frames actually run; a timer settles them if frames stall.
+        const stopFrames = runFrames((t) => {
           set(t)
           return t < end
         })
+        const settle = window.setTimeout(() => {
+          stopFrames()
+          set(end)
+        }, end + 400)
+        cancel = () => {
+          stopFrames()
+          window.clearTimeout(settle)
+          set(end)
+        }
       },
       { rootMargin: '0px 0px -10% 0px' },
     )

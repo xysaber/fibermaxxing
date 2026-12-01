@@ -77,7 +77,8 @@ export const HeroRing = memo(function HeroRing({
     const root = rootRef.current
     const arc = arcRef.current
     const num = numRef.current?.firstChild
-    if (modeRef.current !== 'demo' || prefersReducedMotion() || !root || !arc || !num) {
+    // A hidden tab (or a headless renderer) may never run frames: show the final state.
+    if (modeRef.current !== 'demo' || prefersReducedMotion() || document.hidden || !root || !arc || !num) {
       setLive(true)
       return
     }
@@ -134,10 +135,18 @@ export const HeroRing = memo(function HeroRing({
     const end = FIRST + (DEMO.length - 1) * STEP + 1500
     let cancel = () => {}
     // Start in its own task, after the first render's work, so it never adds to it.
+    // The first paint happens inside the first frame, so the finished demo stays in
+    // the DOM until frames actually run; a timer settles it if frames stall.
+    let settle = 0
     const timer = window.setTimeout(() => {
-      paint(0)
       setLive(true)
       cancel = runFrames(frame)
+      settle = window.setTimeout(() => {
+        cancel()
+        if (modeRef.current !== 'demo') return
+        paint(end)
+        cleanup()
+      }, end + 500)
     }, 0)
     function frame(t: number) {
       if (modeRef.current !== 'demo') {
@@ -163,6 +172,7 @@ export const HeroRing = memo(function HeroRing({
     }
     return () => {
       window.clearTimeout(timer)
+      window.clearTimeout(settle)
       cancel()
       cleanup()
     }
