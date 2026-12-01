@@ -6,6 +6,7 @@ import { createServer } from 'vite'
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { inSitemap } from './sitemap-scope.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const dist = join(root, 'dist')
@@ -265,20 +266,17 @@ const redirects = `# Workers _redirects — relative URLs only; no SPA catch-all
 `
 writeFileSync(join(dist, '_redirects'), redirects)
 
+const sitemapPages = pages.filter((p) => inSitemap(p.slug))
 const urls = [
   `  <url>\n    <loc>${siteUrl}/</loc>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>`,
-  ...pages.map(
+  ...sitemapPages.map(
     (p) =>
       `  <url>\n    <loc>${siteUrl}/${p.slug}</loc>\n${p.updated ? `    <lastmod>${p.updated}</lastmod>\n` : ''}    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>`,
   ),
   `  <url>\n    <loc>${siteUrl}/30-day-plan</loc>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>`,
   `  <url>\n    <loc>${siteUrl}/about</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.5</priority>\n  </url>`,
-  ...legalPages.map(
-    (p) =>
-      `  <url>\n    <loc>${siteUrl}/${p.slug}</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.3</priority>\n  </url>`,
-  ),
 ]
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`
 writeFileSync(join(dist, 'sitemap.xml'), sitemap)
 writeFileSync(join(root, 'public/sitemap.xml'), sitemap)
-console.log('wrote sitemap.xml (%d urls)', pages.length + 3 + legalPages.length)
+console.log('wrote sitemap.xml (%d urls)', urls.length)

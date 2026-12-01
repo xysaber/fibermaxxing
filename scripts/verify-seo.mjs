@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
+import { inSitemap } from './sitemap-scope.mjs'
 
 function parseJsonLd(html) {
   return [...html.matchAll(/<script type="application\/ld\+json"[^>]*>(.*?)<\/script>/g)].map((m) =>
@@ -51,7 +52,10 @@ for (const slug of legalSlugs) {
 }
 assert.match(readFileSync('dist/404.html','utf8'), /content="noindex, follow"/)
 const sitemap = readFileSync('dist/sitemap.xml', 'utf8')
-assert.equal((sitemap.match(/<loc>/g) || []).length, pages.length + 3 + legalSlugs.length)
+const sitemapPages = pages.filter((p) => inSitemap(p.slug))
+assert.equal((sitemap.match(/<loc>/g) || []).length, sitemapPages.length + 3)
+assert.equal(sitemapPages.length, 12, 'sitemap: 7 core guides + hub + 4 audience pages')
+assert.doesNotMatch(sitemap, /fiber-in-(?!foods<)/, 'food pages stay out of the sitemap')
 assert.match(sitemap, /<loc>https:\/\/www.getfibermaxxing.com\/about<\/loc>/)
 assert.match(sitemap, /<loc>https:\/\/www.getfibermaxxing.com\/30-day-plan<\/loc>/)
 assert.doesNotMatch(sitemap, /my-plan|30-day-plan-thanks|7-day-plan/)
@@ -90,14 +94,14 @@ for (const page of pages) {
   for (const src of page.sources) assert.ok(html.includes(src.url.replaceAll('&', '&amp;')), `${page.slug}: ${src.url}`)
   if (page.updated) {
     assert.match(html, new RegExp(`<time dateTime="${page.updated}"`, 'i'), `${page.slug}: review date`)
-    assert.match(sitemap, new RegExp(`<loc>https://www.getfibermaxxing.com/${page.slug}</loc>\\n    <lastmod>${page.updated}</lastmod>`))
+    if (inSitemap(page.slug)) assert.match(sitemap, new RegExp(`<loc>https://www.getfibermaxxing.com/${page.slug}</loc>\\n    <lastmod>${page.updated}</lastmod>`))
   }
   if (page.dataTable) assert.match(html, /id="data-table-heading"/, `${page.slug}: data table`)
   assert.doesNotMatch(JSON.stringify(page), /you searched/i, `${page.slug}: search-engine phrasing`)
   console.log('Sources verified:', page.slug)
 }
 for (const slug of legalSlugs) {
-  assert.match(sitemap, new RegExp(`<loc>https://www.getfibermaxxing.com/${slug}</loc>`))
+  assert.doesNotMatch(sitemap, new RegExp(`<loc>https://www.getfibermaxxing.com/${slug}</loc>`))
 }
 
 const FAQ_SCHEMA_SLUGS = new Set([
