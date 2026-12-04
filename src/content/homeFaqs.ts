@@ -2,11 +2,11 @@
 export const HOME_FAQS = [
   {
     q: 'What is fibermaxxing?',
-    a: 'Fibermaxxing means deliberately eating enough fiber to hit your daily target—mainly from plants such as beans, oats, fruit, vegetables, nuts, and seeds. On this site, start with Standard U.S. Adequate Intake references (~25 g/day for women 19–50, ~38 g for men 19–50). Optional Fibermaxxing mode is Standard × 1.5 (capped at 50 g) and is not an official guideline. Open the What is fibermaxxing? guide for the full plain-language answer.',
+    a: 'Eating enough fiber on purpose to reach your daily target, mainly from plants such as beans, oats, fruit, vegetables, nuts, and seeds. It is a social-media name for a simple habit, not a medical diet.',
   },
   {
     q: 'How much fiber should I eat per day?',
-    a: 'In the U.S., adequate intake is often cited as about 25g/day for women ages 19–50 and 38g/day for men ages 19–50 (21g and 30g after age 50), based on roughly 14g of fiber per 1,000 calories. This calculator’s Standard goal uses those estimates. Fibermaxxing on this site is Standard × 1.5 (max 50g) and is not an official recommendation. Increase gradually and drink enough water.',
+    a: 'The U.S. Adequate Intake is 25 g a day for women and 38 g for men aged 19–50, and 21 g and 30 g after 50. It is based on 14 g of fiber per 1,000 calories. Pregnancy is 28 g and breastfeeding 29 g. The calculator’s Standard goal uses these numbers.',
   },
   {
     q: 'Where do fiber values come from?',
@@ -22,11 +22,11 @@ export const HOME_FAQS = [
   },
   {
     q: 'Which foods have the most fiber per serving?',
-    a: 'Legumes lead. From USDA FoodData Central: a cup of cooked lentils has about 15.6 g and a cup of cooked black beans about 15 g. A medium avocado has about 10 g, a cup of raspberries about 8 g, and one tablespoon of chia seeds about 4 g. The Fiber in 50 foods page ranks everyday foods per serving, per 100 g, and per calorie.',
+    a: 'Legumes lead. From USDA FoodData Central: a cup of cooked lentils has about 15.6 g and a cup of cooked black beans about 15 g. A medium avocado has about 10 g, a cup of raspberries about 8 g, and one tablespoon of chia seeds about 4.1 g. The Fiber in 50 foods page ranks everyday foods per serving, per 100 g, and per calorie.',
   },
   {
     q: 'What is the difference between the 7-day starter plan and the 30-day plan?',
-    a: 'The 7-day starter plan is free: one short email each morning for a week, each with one easy change. The 30-day Fibermaxxing plan is coming soon at a $9 launch price, one-time. It ramps you week by week from what you eat now to your daily target, with meal plans, shopping lists, and versions for GLP-1 users and sensitive stomachs.',
+    a: 'The 7-day starter plan is free: one short email each morning for a week, each with one easy change. The 30-day Fibermaxxing plan is a one-time purchase ($9 launch price, 7-day refund). It ramps you week by week from what you eat now to your daily target, with meal plans, shopping lists, and versions for GLP-1 users and sensitive stomachs.',
   },
   {
     q: 'Do I need an account?',
