@@ -357,7 +357,7 @@ function hubPage() {
       },
       {
         q: 'Which foods have the most fiber per calorie?',
-        a: `Cooked vegetables and berries. The top three here are ${[...FOODS]
+        a: `Bran, berries, and cooked green vegetables. The top three here are ${[...FOODS]
           .sort((a, b) => b.per100kcal - a.per100kcal)
           .slice(0, 3)
           .map((f) => `${f.display.toLowerCase()} (${fmt(f.per100kcal)} g per 100 kcal)`)
@@ -365,7 +365,7 @@ function hubPage() {
       },
       {
         q: 'How much fiber should I eat per day?',
-        a: 'The U.S. Adequate Intake is about 25 g a day for women and 38 g for men aged 19–50, and 28 g during pregnancy. See [how much fiber per day](/how-much-fiber-per-day).',
+        a: 'The U.S. Adequate Intake is about 25 g a day for women and 38 g for men aged 19–50, and 28 g during pregnancy. The how much fiber per day guide lists every age group.',
       },
     ],
     related: ['fibermaxxing-foods', 'how-much-fiber-per-day', 'fiber-for-weight-loss'],

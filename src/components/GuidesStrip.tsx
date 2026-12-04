@@ -47,15 +47,15 @@ export const HOME_GUIDES = [
   {
     to: '/high-fiber-breakfast',
     title: 'High-fiber breakfast',
-    blurb: 'Bowls and toast plates—see the smoothie guide for blended drinks.',
+    blurb: 'Oatmeal, peanut butter toast, and avocado toast, each about 10–11 g.',
     stat: '~10 g',
     group: 'meals',
   },
   {
     to: '/fibermaxxing-smoothie',
     title: 'Fibermaxxing smoothie',
-    blurb: 'Berry–chia and bean–berry blends with grams you can edit.',
-    stat: '12–15 g',
+    blurb: 'Berry–chia and bean–berry blends, ingredient by ingredient.',
+    stat: '15–19 g',
     group: 'meals',
   },
 ] as const
