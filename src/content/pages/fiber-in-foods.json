@@ -514,11 +514,11 @@
     },
     {
       "q": "Which foods have the most fiber per calorie?",
-      "a": "Cooked vegetables and berries. The top three here are wheat bran (19.8 g per 100 kcal), raspberries (12.5 g per 100 kcal), blackberries (12.3 g per 100 kcal)."
+      "a": "Bran, berries, and cooked green vegetables. The top three here are wheat bran (19.8 g per 100 kcal), raspberries (12.5 g per 100 kcal), blackberries (12.3 g per 100 kcal)."
     },
     {
       "q": "How much fiber should I eat per day?",
-      "a": "The U.S. Adequate Intake is about 25 g a day for women and 38 g for men aged 19–50, and 28 g during pregnancy. See [how much fiber per day](/how-much-fiber-per-day)."
+      "a": "The U.S. Adequate Intake is about 25 g a day for women and 38 g for men aged 19–50, and 28 g during pregnancy. The how much fiber per day guide lists every age group."
     }
   ],
   "related": [

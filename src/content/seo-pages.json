@@ -7,28 +7,28 @@
     "description": "Women 19–50 ≈ 25g; men 19–50 ≈ 38g (21g / 30g after 50). U.S. Adequate Intake + free calculator — no login.",
     "h1": "How much fiber should you eat per day?",
     "intro": [
-      "Start with the reference for your age and sex, then estimate the meals you actually ate. The calculator adds up fiber from food and shows how that total compares with your daily target."
+      "Most adults need 21–38 g of fiber a day, depending on age and sex. Most Americans eat well below that, so the gap is usually 10–20 g."
     ],
     "facts": [
       {
         "label": "Women 19–50",
         "value": "~25g/day",
-        "note": "Commonly cited Adequate Intake"
+        "note": "U.S. Adequate Intake"
       },
       {
         "label": "Men 19–50",
         "value": "~38g/day",
-        "note": "Commonly cited Adequate Intake"
+        "note": "U.S. Adequate Intake"
       },
       {
         "label": "Women 51+",
         "value": "~21g/day",
-        "note": "Commonly cited Adequate Intake"
+        "note": "U.S. Adequate Intake"
       },
       {
         "label": "Men 51+",
         "value": "~30g/day",
-        "note": "Commonly cited Adequate Intake"
+        "note": "U.S. Adequate Intake"
       }
     ],
     "defaultSex": "female",
@@ -43,28 +43,24 @@
     ],
     "faqs": [
       {
-        "q": "What is the recommended fiber intake per day?",
-        "a": "Commonly cited U.S. Adequate Intake examples used in Standard mode here: women 19–50 ≈ 25 g; men 19–50 ≈ 38 g; women 51+ ≈ 21 g; men 51+ ≈ 30 g. Individual needs vary with calories and health status."
+        "q": "How much fiber should a woman eat per day?",
+        "a": "25 g a day for ages 19–50 and 21 g from age 51, under the U.S. Adequate Intake. Pregnancy is 28 g and breastfeeding 29 g."
       },
       {
-        "q": "What does Fibermaxxing mean here?",
-        "a": "As a habit: eating enough fiber to hit your daily target on purpose. In the calculator, default mode is Standard (those AI references). Optional Fibermaxxing mode is Standard × 1.5, rounded, capped at 50 g — not medical advice and not an official guideline."
+        "q": "How much fiber should a man eat per day?",
+        "a": "38 g a day for ages 19–50 and 30 g from age 51."
       },
       {
-        "q": "How do I know how much I ate?",
-        "a": "Paste your meals into the free calculator for a USDA-based estimate, then edit portions if a match looks wrong."
+        "q": "Is the 28 g on nutrition labels my target?",
+        "a": "No. The 28 g Daily Value is one number used on all labels. Your target depends on age, sex, and life stage."
       },
       {
-        "q": "Does every meal need the same amount of fiber?",
-        "a": "No. The reference is a daily total. Spread fiber across meals in a way that suits your routine and tolerance."
+        "q": "Can you eat too much fiber?",
+        "a": "There is no set upper limit from food, but jumping up quickly causes gas and bloating. Very high intakes from supplements can also interfere with some medicines."
       },
       {
-        "q": "Why does the target change after age 50?",
-        "a": "The U.S. Adequate Intake references reflect different typical energy needs by age and sex. This site switches to the 51+ reference when you select that age group."
-      },
-      {
-        "q": "Is the 25 g Daily Value on a nutrition label the same as this site’s target?",
-        "a": "Not always. A label Daily Value is a different reference from the age-and-sex Adequate Intake used in Standard mode here: women 19–50 ≈ 25 g; men 19–50 ≈ 38 g; 21 g / 30 g after 50. Compare grams you ate, not the %DV alone."
+        "q": "Why does the target drop after 50?",
+        "a": "Targets follow typical calorie needs (14 g per 1,000 calories), which are lower after 50."
       }
     ],
     "related": [
@@ -83,43 +79,37 @@
     },
     "sections": [
       {
-        "heading": "Daily fiber targets by age and sex",
+        "heading": "Where the numbers come from",
         "paragraphs": [
-          "For adults ages 19–50, this calculator uses U.S. Adequate Intake references of 25 g per day for women and 38 g for men. At ages 51 and over, the references are 21 g and 30 g respectively. Choose your age group and sex in the calculator to update the comparison.",
-          "These values describe typical population needs. Energy intake, life stage, and individual circumstances can change the appropriate goal. Pregnancy and breastfeeding have separate reference values that this calculator does not model.",
-          "A nutrition label’s Daily Value is a different reference from an age-and-sex Adequate Intake. When comparing products, use grams of dietary fiber per serving and the actual amount eaten.",
-          "U.S. Adequate Intake values are population references based on about 14 g of fiber per 1,000 calories. They are not a personal prescription or a requirement to reach the same number at every meal.",
-          "Fibermaxxing mode is this site’s optional stretch target: Standard × 1.5, capped at 50 g. It is not an official dietary recommendation."
+          "The U.S. targets are Adequate Intakes set by the National Academies in 2005. They are based on 14 g of fiber for every 1,000 calories, the amount linked with lower heart-disease risk in the studies the panel reviewed.",
+          "That is why men’s targets are higher and why targets drop after 50: they follow typical calorie needs. If you eat about 1,600 calories a day, 14 g per 1,000 works out to about 22 g; at 2,000 calories, 28 g; at 2,600 calories, about 36 g.",
+          "The 28 g Daily Value on Nutrition Facts labels is a single number for comparing products. It is not your personal target."
         ]
       },
       {
-        "heading": "How to estimate a full day of fiber",
+        "heading": "What 25 g looks like in a day",
         "paragraphs": [
-          "Enter breakfast, lunch, dinner, and snacks together, naming the foods and portions separately. “1 cup cooked oatmeal, 1 apple, 1/2 cup black beans” gives the calculator more useful information than “a healthy breakfast and lunch.”",
-          "After calculating, review each food match and adjust servings or grams. Check cooked versus dry grains, drained beans, fruit size, and toppings: these details can change the total more than rounding.",
-          "A single meal is only part of a day. If you log breakfast alone, the remaining amount is a comparison with a full-day reference, not a sign that breakfast was inadequate."
+          "Breakfast: 1 cup cooked oatmeal with 1 cup raspberries, about 12 g. Lunch: a bowl with ½ cup black beans and 1 cup brown rice, about 11 g. Snack: an apple, about 4.4 g. That is about 27 g before any vegetables at dinner.",
+          "A typical day of white toast, a sandwich on white bread, and pasta lands under 10 g. Swapping the grain and adding one bean dish and one fruit closes most of the gap."
         ]
       },
       {
-        "heading": "Spread fiber across meals and snacks",
+        "heading": "How fast to increase",
         "paragraphs": [
-          "Build from foods you already eat: oats or whole-grain toast at breakfast, beans or lentils at lunch, and vegetables with dinner. Whole fruit, nuts, or seeds can add another source between meals.",
-          "For illustration, a 25 g day could be divided into roughly 7 g at breakfast, 8 g at lunch, 8 g at dinner, and 2 g in snacks. This is planning arithmetic, not an official meal-by-meal quota.",
-          "Use the [oatmeal](/oatmeal) (1 cup cooked ≈ 4 g), [chia seeds](/chia-seeds) (1 tbsp ≈ 4.1 g), and [high-fiber breakfast](/high-fiber-breakfast) (example meals ~10–11 g) guides for starting combinations, or the [fibermaxxing smoothie](/fibermaxxing-smoothie) and [fibermaxxing foods](/fibermaxxing-foods) guides for blends and staple cups. Recalculate your actual portions rather than assuming every bowl or slice has the same fiber content."
+          "Raising fiber quickly can cause gas, bloating, and cramps. NIDDK suggests adding it gradually, and many dietitians suggest a few grams a day or a few more grams each week, with more water as intake rises.",
+          "Some people are told to limit fiber, for example during a Crohn’s flare, after some bowel surgeries, or with gastroparesis. Follow your clinician’s advice in those cases. For pregnancy, IBS, or GLP-1 medicines, see [fiber during pregnancy](/fiber-during-pregnancy), [fiber for IBS](/fiber-for-ibs), and [fiber on GLP-1](/fiber-on-glp-1)."
         ]
       },
       {
-        "heading": "Standard goals and Fibermaxxing mode",
+        "heading": "Standard and Fibermaxxing mode in the calculator",
         "paragraphs": [
-          "Standard mode uses the age-and-sex references above. Fibermaxxing mode multiplies the standard value by 1.5 and caps the result at 50 g: for example, 25 g Standard becomes about 38 g in Fibermaxxing mode after rounding (×1.5, cap 50 g), while 38 g Standard becomes 50 g.",
-          "A stretch target is optional. Increase fiber gradually rather than trying to close a large gap in one sitting, and drink fluids as appropriate for you. A bigger number is not automatically a better personal goal.",
-          "The calculator estimates food intake; it does not diagnose digestive symptoms or determine a treatment plan. If a clinician has given you a specific dietary plan, use that guidance when interpreting the result."
+          "The calculator on this page uses the Adequate Intake for your age and sex. Its optional Fibermaxxing mode is a stretch goal we set at 1.5 times that number, capped at 50 g. It is not an official recommendation; reach the standard target first."
         ]
       }
     ],
     "calculatorCta": "Estimate your daily intake",
     "articleCta": "Estimate your day in the calculator",
-    "updated": "2026-11-24",
+    "updated": "2026-12-04",
     "sources": [
       {
         "label": "National Academies, Dietary Reference Intakes for Energy, Carbohydrate, Fiber (2005)",
@@ -145,8 +135,71 @@
         "label": "Mayo Clinic, Dietary fiber: Essential for a healthy diet",
         "url": "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/fiber/art-20043983",
         "note": "increase fiber gradually and drink enough water"
+      },
+      {
+        "label": "NIDDK, Eating, Diet, & Nutrition for Constipation",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/eating-diet-nutrition",
+        "note": "add fiber gradually"
       }
-    ]
+    ],
+    "dataTable": {
+      "caption": "Daily fiber Adequate Intake by age and life stage",
+      "columns": [
+        "Group",
+        "Fiber per day"
+      ],
+      "rows": [
+        [
+          "Children 1–3",
+          "19 g"
+        ],
+        [
+          "Children 4–8",
+          "25 g"
+        ],
+        [
+          "Boys 9–13",
+          "31 g"
+        ],
+        [
+          "Girls 9–13",
+          "26 g"
+        ],
+        [
+          "Boys 14–18",
+          "38 g"
+        ],
+        [
+          "Girls 14–18",
+          "26 g"
+        ],
+        [
+          "Men 19–50",
+          "38 g"
+        ],
+        [
+          "Women 19–50",
+          "25 g"
+        ],
+        [
+          "Men 51+",
+          "30 g"
+        ],
+        [
+          "Women 51+",
+          "21 g"
+        ],
+        [
+          "Pregnancy",
+          "28 g"
+        ],
+        [
+          "Breastfeeding",
+          "29 g"
+        ]
+      ],
+      "note": "National Academies Dietary Reference Intakes (2005). Adequate Intakes are based on 14 g of fiber per 1,000 calories."
+    }
   },
   {
     "slug": "oatmeal",
@@ -159,109 +212,87 @@
       "value": "~4",
       "unit": "g",
       "detail": "fiber per 1 cup cooked oatmeal (234 g)",
-      "note": "USDA-based reference on this site"
+      "note": "Scaled from USDA FoodData Central"
     },
     "intro": [
-      "Dry vs cooked weight and toppings can move the number. Estimate your bowl — or a full day — in the calculator, then edit servings or grams to match what you ate."
+      "A plain bowl gives you a modest 4 g. The cup you measure (dry or cooked) and what you put on top decide most of the total."
     ],
     "facts": [
       {
         "label": "Of a 25g day",
         "value": "~16%",
-        "note": "One plain cooked cup vs a common adult AI target"
+        "note": "One plain cooked cup vs the adult women’s target"
       },
       {
-        "label": "Example bowl",
-        "value": "~10g",
-        "note": "1 cup cooked oatmeal + 1 tbsp chia + ½ cup blueberries"
+        "label": "Topped bowl",
+        "value": "~14g",
+        "note": "1 cup cooked oatmeal + 1 cup raspberries + 1 tbsp ground flax"
       }
     ],
     "sections": [
       {
-        "heading": "Common portions at a glance",
-        "paragraphs": [
-          "Use the portion table above for quick cooked vs dry comparisons. Rolled dry oats use this site’s dry-oats serving; steel-cut and instant cup sizes are marked — when we lack a separate reference line. Tap a pill in the calculator to prefill ½ / 1 / 1½ cup cooked or dry, then add toppings for a full bowl."
-        ]
-      },
-      {
         "heading": "How much fiber is in a cup of oatmeal?",
         "paragraphs": [
-          "People usually mean a prepared cup when they ask how much fiber is in oatmeal. On GetFibermaxxing, cooked oatmeal is referenced at about 4 g of fiber per 1 cup (234 g). That is a typical USDA-style cooked serving, not a brand promise — water ratio, oat type, and package labels can shift the number.",
-          "For a cup of dry oats, do not use the cooked-cup number for a dry scoop. On this site, 1 cup dry rolled oats is about 8.5 g of fiber; 1 cup cooked oatmeal (234 g) is about 4 g. Same oats, different fill: water takes up space in the cooked cup.",
-          "If you only know a dry scoop, do not assume one dry cup equals one cooked cup. Dry oats pack more grain into the same volume. Prefer a kitchen scale: enter the dry weight in grams, or cook the oats and log cooked oatmeal with the bowl size you ate.",
-          "Instant packets vary widely. Some are plain oats; others add sugar or dried fruit. When the label lists fiber per packet, use that weight in the calculator after matching the closest oat entry, then edit grams.",
-          "Dry oats are denser per cup — weigh in grams, or log a prepared bowl as cooked oatmeal.",
-          "Easy boost: chia, flax, berries, or pear often add more fiber than the oats alone."
+          "A cup of cooked oatmeal (about 234 g) has about 4 g of fiber. Half a cup has about 2 g, and a cup and a half about 6 g.",
+          "A cup of dry rolled oats is a different portion. It holds about 80 g of oats and about 8.5 g of fiber, roughly the oats in two cooked cups. Water fills the cooked cup, so the same oats spread across more volume.",
+          "If you weighed the oats before cooking, use the dry weight. If you scooped finished porridge into a measuring cup, use the cooked figure. Mixing the two is the most common way people over- or under-count oatmeal."
         ]
       },
       {
-        "heading": "Dry oats vs cooked oatmeal",
+        "heading": "Rolled, steel-cut, instant, and oat bran",
         "paragraphs": [
-          "Dry rolled oats and cooked oatmeal are the same food at different hydration. Fiber grams track the oat solids, so the dry weight is what matters for accuracy. Cooking adds water, which lowers fiber per cup even though total fiber in the pot stays similar.",
-          "Practical rule: if you weighed oats before cooking, log dry oats (or rolled oats) with that gram amount. If you filled a measuring cup with the finished porridge, log cooked oatmeal and start from about 1 cup / 234 g, then scale servings up or down.",
-          "Overnight oats are usually closer to a hydrated bowl than to dry cups. Treat them like cooked or soaked oats: estimate the oat solids you started with, or enter the prepared portion and adjust after you calculate.",
-          "Cooking does not remove the fiber. For fiber in cooked oatmeal, use the cooked line: about 2 g per ½ cup, 4 g per 1 cup, and 6 g per 1½ cups. The dry rolled line is higher per cup (about 4.2 g, 8.5 g, and 12.7 g) because that cup is mostly oat solids."
+          "Rolled, steel-cut, and instant oats are the same grain cut and steamed differently. Per gram of dry oats their fiber is about the same. A cup of each holds a different weight, which is why grams are more reliable than cups here.",
+          "Flavored instant packets add sugar and sometimes dried fruit or creamer. Use the label’s fiber per packet, or start from plain oats and add your own fruit.",
+          "Oat bran is the outer layer of the grain and is more concentrated: about 7 g of fiber in half a cup of raw bran (47 g), compared with about 4 g in half a cup of dry rolled oats. It cooks into a thicker, smoother cereal."
         ]
       },
       {
-        "heading": "Rolled, steel-cut, and instant oats",
+        "heading": "Oats and soluble fiber (beta-glucan)",
         "paragraphs": [
-          "Rolled, steel-cut, and instant oats are all oat groats processed differently. Fiber density per gram of dry oats is usually similar; the bigger differences are cooking time, texture, and how much water you add. Instant oats can look “lighter” in a cup because of flake size, which is another reason grams beat volume.",
-          "Flavored instant oatmeal often includes sugar, creamers, or fruit pieces. Those change calories and sometimes fiber. Prefer plain oats when you want a clean estimate, then add fruit or seeds yourself so each item can be matched separately in the calculator.",
-          "Oat bran is not the same as oatmeal. Bran is higher in fiber per gram and makes a thicker hot cereal. If you ate oat bran, say so in the meal text instead of logging a generic oatmeal bowl."
+          "Much of the fiber in oats is beta-glucan, a soluble fiber that thickens into a gel. It is the reason oatmeal turns creamy, and it is the basis of an FDA-authorized heart-health claim: 3 g a day of beta-glucan from whole-oat foods, as part of a diet low in saturated fat and cholesterol, may reduce the risk of heart disease.",
+          "The FDA rule treats rolled oats as at least 4% beta-glucan by dry weight. Half a cup of dry oats (40 g) therefore gives roughly 1.6 g, so reaching 3 g from oats alone takes about two such servings a day, or oats plus oat bran.",
+          "Soluble fiber also tends to be gentler than coarse wheat bran when you are raising your intake, which makes oatmeal a common first step."
         ]
       },
       {
-        "heading": "How to make a higher-fiber oatmeal bowl",
+        "heading": "Toppings that add the most",
         "paragraphs": [
-          "A plain cooked cup is a solid start (~4 g), but toppings often close more of a daily fiber gap. Chia seeds, ground flaxseed, raspberries, blueberries, pear, and apple are common high-fiber add-ins that this calculator can match when you name them with portions.",
-          "Example pattern: 1 cup cooked oatmeal + 1 tablespoon chia seeds + ½ cup blueberries — about 10 g of fiber. Run that as a meal example on this page, then swap fruit or seed amounts to match your bowl. For more breakfast combinations with approximate totals, see the [high-fiber breakfast](/high-fiber-breakfast) guide (oat bowl about 10 g, chia pudding about 11 g). One tablespoon of chia is about 4.1 g on the [chia seeds](/chia-seeds) guide. For a blended drink, see the [fibermaxxing smoothie](/fibermaxxing-smoothie) guide.",
-          "Increase fiber gradually and drink water. Large one-day jumps from seeds or bran can be uncomfortable. Use the daily fiber target tools on this site as population references, not personal medical advice — especially if you have a digestive condition."
+          "The oats are only part of the bowl. A cup of raspberries adds about 8 g, a medium pear about 5.5 g, and a tablespoon of ground flaxseed about 1.9 g. Blueberries are lower: about 1.8 g per half cup.",
+          "Example: 1 cup cooked oatmeal, 1 cup raspberries, and 1 tablespoon ground flaxseed come to about 14 g, more than half of a 25 g day. For other breakfast ideas, see [high-fiber breakfast](/high-fiber-breakfast); for seeds, see [chia seeds](/chia-seeds).",
+          "If you usually eat little fiber, add one topping at a time over a week or two and drink water with it."
         ]
       }
     ],
     "defaultSex": "female",
     "defaultAge": "19-50",
     "defaultMode": "standard",
-    "defaultMeal": "1 cup cooked oatmeal, 1 tbsp chia seeds, 1/2 cup blueberries",
+    "defaultMeal": "1 cup cooked oatmeal, 1 cup raspberries, 1 tbsp ground flaxseed",
     "examples": [
-      "1 cup cooked oatmeal, 1 tbsp chia seeds, 1/2 cup blueberries",
-      "1 cup cooked oatmeal, 1/2 cup blueberries",
-      "1 cup cooked oatmeal, 1 banana, 1 tbsp peanut butter",
-      "1 cup cooked oatmeal, 1 medium pear, 1 tbsp chia seeds"
+      "1 cup cooked oatmeal, 1 cup raspberries, 1 tbsp ground flaxseed",
+      "1 cup cooked oatmeal, 1 medium pear, 1 tbsp ground flaxseed",
+      "1/2 cup oat bran, 1/2 cup blueberries",
+      "1 cup cooked oatmeal, 1 banana, 1 tbsp peanut butter"
     ],
     "faqs": [
       {
-        "q": "How much fiber is in 1/2 cup of oatmeal?",
-        "a": "About 2 g for ½ cup cooked (117 g) on this site. Dry ½ cup rolled oats is denser — about 4.2 g from the dry-oats reference (40 g)."
-      },
-      {
         "q": "How much fiber is in a cup of cooked oatmeal?",
-        "a": "About 4 g per 1 cup cooked (234 g) on this site — edit grams if your water ratio differs."
+        "a": "About 4 g in 1 cup (234 g). Half a cup has about 2 g."
       },
       {
-        "q": "Dry oats or cooked oatmeal — which should I log?",
-        "a": "Weighed before cooking → dry oats in grams. Measured as porridge → cooked oatmeal."
-      },
-      {
-        "q": "Does steel-cut have more fiber than rolled oats?",
-        "a": "Per gram of dry oats, usually similar — portion size and water matter more than the cut. This page has no separate steel-cut cup line, so prefer grams."
-      },
-      {
-        "q": "Is one bowl enough for the day?",
-        "a": "A plain cup (~4 g) is a start, not a full adult day. Add the rest of your meals in the calculator."
-      },
-      {
-        "q": "How much fiber is in a cup of oats?",
-        "a": "About 8.5 g for 1 cup dry rolled oats on this site, and about 4 g for 1 cup cooked oatmeal (234 g). Do not use the cooked-cup number for a dry scoop."
+        "q": "How much fiber is in a cup of dry oats?",
+        "a": "About 8.5 g in 1 cup of dry rolled oats (about 80 g). That is roughly the oats in two cooked cups."
       },
       {
         "q": "Does cooking oatmeal reduce its fiber?",
-        "a": "No. Cooking adds water, which is why a cooked cup is lower than a dry cup."
+        "a": "No. Cooking adds water, which spreads the same fiber across more volume, so a cooked cup has less than a dry cup."
       },
       {
-        "q": "How much fiber is in 1½ cups of cooked oatmeal?",
-        "a": "About 6 g for 1½ cups cooked oatmeal on this site."
+        "q": "Does steel-cut have more fiber than rolled oats?",
+        "a": "Per gram of dry oats, they are about the same. Weigh dry oats in grams for the most reliable number."
+      },
+      {
+        "q": "Is oatmeal soluble or insoluble fiber?",
+        "a": "Both, but oats are known for beta-glucan, a soluble fiber that makes oatmeal creamy and is the basis of the FDA heart-health claim for whole oats."
       }
     ],
     "related": [
@@ -308,7 +339,7 @@
     ],
     "portionTable": {
       "caption": "Common oatmeal portions (fiber grams)",
-      "note": "Cooked uses this site’s cooked oatmeal line (1.7 g/100 g, 234 g per cup). Dry rolled uses dry oats (10.6 g/100 g, 40 g per ½ cup). Steel-cut and instant cup lines are not separate reference servings here — use an em dash and prefer grams or a packet label.",
+      "note": "Cooked oatmeal: 1.7 g fiber per 100 g, 234 g per cup. Dry rolled oats: 10.6 g per 100 g, 40 g per ½ cup. Steel-cut and instant oats have about the same fiber per gram of dry oats, so weigh them dry or use the packet label.",
       "columns": [
         "Type",
         "½ cup",
@@ -327,22 +358,10 @@
           "~4.2 g",
           "~8.5 g",
           "~12.7 g"
-        ],
-        [
-          "Dry steel-cut",
-          "—",
-          "—",
-          "—"
-        ],
-        [
-          "Dry instant",
-          "—",
-          "—",
-          "—"
         ]
       ]
     },
-    "updated": "2026-11-24",
+    "updated": "2026-12-04",
     "sources": [
       {
         "label": "USDA FoodData Central (SR Legacy)",
@@ -358,6 +377,11 @@
         "label": "Harvard T.H. Chan School of Public Health, The Nutrition Source: Fiber",
         "url": "https://nutritionsource.hsph.harvard.edu/carbohydrates/fiber/",
         "note": "soluble vs insoluble fiber and food sources"
+      },
+      {
+        "label": "21 CFR 101.81, Health claims: soluble fiber from certain foods and risk of coronary heart disease",
+        "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-E/section-101.81",
+        "note": "3 g/day beta-glucan from whole oats; rolled oats at least 4% beta-glucan"
       }
     ]
   },
@@ -372,10 +396,10 @@
       "value": "~4.1",
       "unit": "g",
       "detail": "fiber per 1 tablespoon dried chia (≈12 g)",
-      "note": "Scaled from USDA chia fiber density on this site"
+      "note": "Scaled from USDA FoodData Central (dried chia)"
     },
     "intro": [
-      "A tablespoon goes a long way. Log chia pudding, smoothies, or sprinkled seeds with the rest of your meals, then adjust grams if your scoop differs."
+      "Chia is one of the most fiber-dense foods you can buy: about a third of its weight is fiber. A spoonful matters, so it helps to know what your spoon weighs."
     ],
     "facts": [
       {
@@ -384,9 +408,9 @@
         "note": "USDA Seeds, chia seeds, dried"
       },
       {
-        "label": "1 oz (28.35g)",
+        "label": "1 oz (28g)",
         "value": "~9.8g",
-        "note": "Default USDA portion on this food row"
+        "note": "About 2⅓ tablespoons"
       }
     ],
     "defaultSex": "female",
@@ -401,32 +425,24 @@
     ],
     "faqs": [
       {
-        "q": "How much fiber is in a tablespoon of chia?",
-        "a": "About 4.1 g on this site when 1 tbsp is ~12 g of dried chia seeds (USDA chia density). Edit grams after matching if your scoop differs."
-      },
-      {
-        "q": "How much fiber is in two tablespoons?",
-        "a": "About 8.3 g if the two tablespoons weigh 24 g total. Use a scale or package serving weight when your scoop differs."
-      },
-      {
-        "q": "Does soaking chia change its fiber content?",
-        "a": "Soaking adds water, not fiber. Estimate from the dry seed weight, then log milk, fruit, and other pudding ingredients separately."
-      },
-      {
-        "q": "Can I only eat chia to hit my goal?",
-        "a": "Usually better to mix legumes, grains, fruit, and vegetables. Chia is a strong helper, not the whole diet. Default goal mode on this site is Standard."
-      },
-      {
-        "q": "Chia vs psyllium?",
-        "a": "Psyllium is a concentrated husk; chia is a whole seed. Serving sizes differ — compare labels and tolerance, then calculate real portions. This site does not invent a soluble/insoluble split."
+        "q": "How much fiber is in a tablespoon of chia seeds?",
+        "a": "About 4.1 g in a level tablespoon of dried chia (about 12 g). Two tablespoons have about 8.3 g."
       },
       {
         "q": "How much fiber is in 1 oz of chia seeds?",
-        "a": "About 9.8 g on this site for 28.35 g of dried chia. That ounce is not a tablespoon (1 tbsp ≈12 g, about 4.1 g) and is not two tablespoons (about 8.3 g at 24 g). Enter grams if your portion differs."
+        "a": "About 9.8 g in 1 oz (28 g), which is a little more than two tablespoons."
+      },
+      {
+        "q": "Does soaking chia change its fiber?",
+        "a": "No. Soaking adds water, not fiber. Count the dry seeds you started with."
+      },
+      {
+        "q": "Is it safe to eat chia seeds dry?",
+        "a": "Sprinkled on moist food, usually yes. Avoid eating a spoonful of dry seeds and then drinking water, because the seeds swell quickly."
       },
       {
         "q": "How much fiber is in chia pudding?",
-        "a": "Use the dry seed weight, not a cup of prepared pudding. One tablespoon of dried chia (≈12 g) is about 4.1 g in the pudding; soaking water does not add fiber. The example on this page — 20 g chia seeds with 1/2 cup raspberries and plain nonfat Greek yogurt — is roughly 11 g from the seeds and berries together."
+        "a": "Count the dry seeds and fruit. 20 g chia with half a cup of raspberries and plain yogurt is about 11 g."
       }
     ],
     "related": [
@@ -440,43 +456,39 @@
       {
         "heading": "How much fiber is in a tablespoon of chia seeds?",
         "paragraphs": [
-          "The dried chia entry in this site’s USDA-based dataset contains about 34.4 g of fiber per 100 g. Using a 12 g tablespoon, that works out to approximately 4.1 g of fiber; two such tablespoons provide about 8.3 g.",
-          "A tablespoon is a volume measure, so the weight depends on the scoop. If your tablespoon weighs closer to 10 g, the same density gives about 3.4 g of fiber. Enter grams when you know the weight.",
-          "For a repeatable estimate, weigh the seeds and enter grams. The 1 oz reference is 28.35 g of seeds and provides about 9.8 g of fiber; it is not the same portion as one tablespoon.",
-          "One ounce of chia is not the same as two tablespoons. On this site, 1 oz (28.35 g) is about 9.8 g of fiber; two tablespoons at 24 g total are about 8.3 g. For an ounce of chia, use the ounce line, not a tablespoon count.",
-          "Increase gradually and drink water — chia is dense fiber, not a one-day catch-up plan.",
-          "Weigh the dry seeds before soaking for the clearest estimate. Water changes the pudding’s weight and volume, but does not add fiber."
+          "Dried chia has about 34.4 g of fiber per 100 g. A level tablespoon weighs about 12 g, which gives about 4.1 g of fiber; two tablespoons give about 8.3 g.",
+          "An ounce (28 g) is about 9.8 g of fiber. It is a little more than two tablespoons, so a package that lists fiber per ounce will look higher than your two-spoon portion.",
+          "Spoons vary. A heaped tablespoon can weigh 15 g, a scant one 10 g, which moves the fiber between about 3.4 g and 5 g. If you eat chia every day, weighing it once tells you what your usual spoon holds."
         ]
       },
       {
-        "heading": "Dry seeds vs soaked chia pudding",
+        "heading": "Why chia turns into gel, and why to soak it",
         "paragraphs": [
-          "Soaking chia adds liquid and changes the texture. The fiber estimate should still follow the amount of dry seeds used, rather than treating a cup of prepared pudding as a cup of dry chia.",
-          "For a shared batch, divide the ingredients by the fraction you ate. If a batch starts with 40 g of chia and you eat half, log 20 g of seeds plus half of the milk, fruit, and other ingredients.",
-          "Water contributes no fiber. Dairy milk and plain yogurt generally contribute little or none; fruit and other plant ingredients can contribute more. Check the actual label for packaged pudding or a fortified product.",
-          "There is no single cup-of-pudding fiber number, because recipes differ. The fiber comes from the dry seeds you started with, plus any fruit or other plants you added — not from the soaking liquid. A 1 tablespoon (≈12 g) dry start is about 4.1 g in the finished pudding; the example on this page (20 g chia seeds, 1/2 cup raspberries, and plain nonfat Greek yogurt) is roughly 11 g from the seeds and berries together."
+          "Chia seeds are coated in soluble fiber that absorbs liquid and forms a gel within minutes. That is what sets chia pudding, and it is why chia feels filling.",
+          "It is also why dry seeds need care. At the American College of Gastroenterology’s 2014 meeting, doctors described a man who ate a spoonful of dry chia and then drank water; the seeds swelled in his esophagus and had to be removed. Mix chia into a liquid or moist food, or let it soak first, especially if you have trouble swallowing.",
+          "Soaking does not add or remove fiber. Count chia by the dry weight you started with."
         ]
       },
       {
-        "heading": "Ways to add chia to breakfast",
+        "heading": "Chia pudding: how to count it",
         "paragraphs": [
-          "Start with a measured amount mixed into oatmeal, yogurt, or a smoothie. Name the seeds separately from the base and fruit so the calculator can estimate each ingredient.",
-          "Try 1 cup cooked oatmeal, 1 tbsp chia seeds, and 1/2 cup blueberries. Using this site’s reference portions, the combination supplies roughly 10 g of fiber; your oat portion and berry weight can change the result. The oat line is on the [oatmeal](/oatmeal) guide (1 cup cooked ≈ 4 g). For more breakfast combinations with approximate totals, see the [high-fiber breakfast](/high-fiber-breakfast) guide (oat bowl ~10 g, chia pudding ~11 g). For a blended version, see the [fibermaxxing smoothie](/fibermaxxing-smoothie) guide (berry–chia ~12g+).",
-          "For a pudding-style breakfast, try 20 g chia seeds with 1/2 cup raspberries and plain nonfat Greek yogurt. The seeds and berries supply roughly 11 g of fiber together. Adjust the liquid and preparation to your recipe."
+          "There is no single fiber number for a cup of chia pudding, because the ratio of seeds to milk varies. Count the dry seeds, then add any fruit separately.",
+          "A typical single serving: 20 g chia seeds, 170 g plain nonfat Greek yogurt or milk, and half a cup of raspberries. The chia gives about 6.9 g, the raspberries about 4 g, and plain yogurt or dairy milk adds none, for about 11 g in total.",
+          "For a batch, divide by the portions you make. If 60 g of chia goes into three jars, each jar has the fiber of 20 g."
         ]
       },
       {
-        "heading": "Chia as part of your daily fiber intake",
+        "heading": "How much chia a day?",
         "paragraphs": [
-          "One 12 g tablespoon contributes about 16% of a 25 g reference day. It can be a useful addition, but beans, whole grains, vegetables, and fruit offer other ways to build the rest of the total.",
-          "Increase portions gradually and include fluids. Adding several large servings of seeds at once can be uncomfortable, especially when your usual fiber intake is low.",
-          "Chia and psyllium are different foods with different serving sizes. Do not replace one scoop with another by volume or assume the same fiber total; use the specific product label for a supplement."
+          "There is no official chia serving. One to two tablespoons a day is a common amount and adds about 4–8 g, or 16–33% of a 25 g target.",
+          "Start with one tablespoon if you eat little fiber now, and drink water with it. Chia is a helpful add-on, but beans, whole grains, vegetables, and fruit bring other nutrients and should make up most of the day. See the [fibermaxxing foods](/fibermaxxing-foods) list for those.",
+          "Chia and psyllium are not interchangeable by the spoon. Psyllium husk is much more concentrated, so follow its label."
         ]
       }
     ],
     "calculatorCta": "Estimate this meal",
     "articleCta": "Estimate your chia meal in the calculator",
-    "updated": "2026-11-24",
+    "updated": "2026-12-04",
     "sources": [
       {
         "label": "USDA FoodData Central (SR Legacy)",
@@ -492,6 +504,11 @@
         "label": "Mayo Clinic, Dietary fiber: Essential for a healthy diet",
         "url": "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/fiber/art-20043983",
         "note": "increase fiber gradually and drink enough water"
+      },
+      {
+        "label": "American College of Gastroenterology, Watch It Grow: Esophageal Impaction With Chia Seeds (2014)",
+        "url": "https://gi.org/journals-publications/acg-blog/watch-it-grow-esophageal-impaction-with-chia-seeds/",
+        "note": "case of dry chia swelling in the esophagus"
       }
     ]
   },
@@ -500,26 +517,26 @@
     "publish": true,
     "layout": "bands",
     "title": "High-Fiber Breakfast Ideas: ~10–11g Examples",
-    "description": "Oat bowl ~10g, chia pudding ~11g, avocado toast ~10g. Three measured breakfasts + free calculator — no login.",
+    "description": "Oatmeal with pear ~11g, peanut butter toast ~11g, avocado toast ~10g. Three measured breakfasts with USDA-based grams + free calculator.",
     "h1": "High fiber breakfast ideas",
     "intro": [
-      "Build breakfast around a whole grain, seeds, or fruit, then measure the portions you actually use. These three combinations offer a practical starting point for the calculator."
+      "Eggs with two slices of white toast come to under 2 g of fiber. These three breakfasts get to about 10–11 g with ordinary groceries."
     ],
     "facts": [
       {
         "label": "Oat bowl",
-        "value": "~10g",
-        "note": "1 cup cooked oatmeal + 1 tbsp chia (≈12 g) + ½ cup blueberries"
-      },
-      {
-        "label": "Chia pudding",
         "value": "~11g",
-        "note": "20 g chia + ½ cup raspberries + 170 g plain nonfat Greek yogurt"
+        "note": "1 cup cooked oatmeal + 1 medium pear + 1 tbsp ground flax"
       },
       {
-        "label": "Savory plate",
+        "label": "Peanut butter toast",
+        "value": "~11g",
+        "note": "2 slices whole-wheat toast + 2 tbsp peanut butter + 1 pear"
+      },
+      {
+        "label": "Avocado toast",
         "value": "~10g",
-        "note": "½ avocado (75 g) + 1 slice whole-wheat bread + 1 medium orange"
+        "note": "½ avocado (75 g) + 1 slice whole-wheat bread + 1 orange"
       }
     ],
     "defaultSex": "female",
@@ -527,39 +544,27 @@
     "defaultMode": "standard",
     "defaultMeal": "75g avocado, 1 slice whole-wheat bread, 1 medium orange",
     "examples": [
-      "1 cup cooked oatmeal, 1 tbsp chia seeds, 1/2 cup blueberries",
-      "20g chia seeds, 1/2 cup raspberries, 170g yogurt greek plain nonfat",
+      "1 cup cooked oatmeal, 1 medium pear, 1 tbsp ground flaxseed",
+      "2 slices whole-wheat toast, 2 tbsp peanut butter, 1 medium pear",
       "75g avocado, 1 slice whole-wheat bread, 1 medium orange",
-      "2 slices whole-wheat toast, 1/2 avocado, 1 cup raspberries"
+      "1/2 cup black beans, 1 whole-wheat tortilla, 2 eggs, 1/4 avocado"
     ],
     "faqs": [
       {
         "q": "What is a high-fiber breakfast?",
-        "a": "Useful starting combinations on this site: oatmeal with fruit and seeds, chia pudding with berries, and whole-wheat toast with avocado. Portions determine the fiber total."
+        "a": "One built around whole grains, fruit, seeds, or beans. The three examples here reach about 10–11 g each."
       },
       {
-        "q": "How are the example totals calculated?",
-        "a": "They add this site’s rounded reference amounts: about 10 g for 1 cup cooked oatmeal + 1 tbsp chia (~12 g) + ½ cup blueberries; about 11 g for 20 g chia + ½ cup raspberries (plain nonfat Greek yogurt adds 0 g); about 10 g for 75 g avocado + 1 slice whole-wheat bread + 1 medium orange."
+        "q": "How many grams of fiber should breakfast have?",
+        "a": "There is no official target. Around 8–10 g is a practical share of a 25–38 g day."
       },
       {
-        "q": "How many grams should breakfast provide?",
-        "a": "There is no official breakfast quota. Compare with your Standard daily reference (or optional Fibermaxxing mode) and the rest of your meals."
+        "q": "Do eggs have fiber?",
+        "a": "No. Eggs add protein but no fiber, so pair them with whole-grain toast, beans, vegetables, or fruit."
       },
       {
-        "q": "Can I prepare these breakfasts ahead?",
-        "a": "Oats and chia mixtures can be portioned from a batch. Log only the share of each ingredient you ate, and follow suitable food storage guidance."
-      },
-      {
-        "q": "Will the example calculate automatically?",
-        "a": "Examples fill the meal field. Press Calculate fiber, then review matches and edit portions or grams."
-      },
-      {
-        "q": "Does the ~10 g oatmeal breakfast use dry or cooked oats?",
-        "a": "Cooked. The example uses 1 cup cooked oatmeal (about 4 g on this site), plus 1 tbsp chia (≈12 g, about 4.1 g) and ½ cup blueberries (about 1.8 g). A cup of dry rolled oats is a different portion (about 8.5 g on the oatmeal guide). Don’t enter a dry cup as cooked oatmeal."
-      },
-      {
-        "q": "Is a 10 g breakfast enough for the day?",
-        "a": "There is no official breakfast quota. A 10 g breakfast is about 40% of a 25 g reference day, leaving about 15 g across the rest of the day’s meals. Compare with your Standard daily target on this site."
+        "q": "What is the quickest way to add fiber to breakfast?",
+        "a": "Add a cup of berries (raspberries are about 8 g), a pear, or a tablespoon of chia or ground flax to what you already eat."
       }
     ],
     "related": [
@@ -573,51 +578,49 @@
     "answer": {
       "value": "~10–11",
       "unit": "g",
-      "detail": "fiber in the three breakfast combinations below",
-      "note": "Illustrative meals, not an official breakfast target"
+      "detail": "fiber in each of the three breakfasts below",
+      "note": "Example meals, not an official breakfast target"
     },
     "sections": [
       {
-        "heading": "Oatmeal, chia, and blueberries: about 10 g",
+        "heading": "Oatmeal with pear and flax: about 11 g",
         "paragraphs": [
-          "Combine 1 cup cooked oatmeal, 1 tbsp chia seeds (≈12 g), and 1/2 cup blueberries. The reference contributions are about 4 g from the oatmeal, 4.1 g from chia, and 1.8 g from blueberries, or roughly 10 g altogether.",
-          "Measure oatmeal after cooking for this example. A cup of dry oats contains a different amount of grain, so entering a dry cup against a cooked entry will give a misleading estimate.",
-          "A cup of dry oats is not this example. On the [oatmeal](/oatmeal) guide, 1 cup cooked oatmeal is about 4 g (234 g), while 1 cup dry rolled oats is about 8.5 g. Log the cooked cup used here, or weigh the dry oats you started with.",
-          "Swap the fruit to match your kitchen, but recalculate rather than carrying over the same total. A banana, pear, or serving of raspberries has its own portion weight and fiber density.",
-          "There is no official breakfast fiber quota. Compare your meal with your daily reference, and choose a portion that fits your appetite and usual intake.",
-          "Example totals are rounded estimates. Brands, fruit size, and cooked weights can change the result; check the matched ingredients after calculating.",
-          "Looking for a blended drink instead? See the [fibermaxxing smoothie](/fibermaxxing-smoothie) guide for bean-and-berry recipes you can paste into the same calculator (berry–chia ~12g+; bean–berry ~15g+)."
+          "1 cup cooked oatmeal (about 4 g), 1 medium pear, diced (about 5.5 g), and 1 tablespoon ground flaxseed (about 1.9 g). Pear is one of the higher-fiber everyday fruits and softens nicely when stirred into hot oats.",
+          "Use cooked oatmeal for this count. A dry cup of oats is about twice the oats; the [oatmeal guide](/oatmeal) explains the difference."
         ]
       },
       {
-        "heading": "Chia pudding with raspberries: about 11 g",
+        "heading": "Peanut butter toast with a pear: about 11 g",
         "paragraphs": [
-          "Use 20 g dried chia seeds, 1/2 cup raspberries, and 170 g plain nonfat Greek yogurt, with liquid to suit your recipe. The chia supplies about 6.9 g and the raspberries about 4 g, for roughly 11 g of fiber.",
-          "The plain nonfat Greek yogurt reference supplies 0 g of fiber. The seeds and fruit provide the fiber in this combination; flavored or fortified yogurt should be checked against its label.",
-          "For a batch made ahead, log only the share you ate. If you split the mixture into two equal portions, each contains half the fiber of the full recipe.",
-          "The chia line is on the [chia seeds](/chia-seeds) guide: 1 tbsp dried chia (≈12 g) is about 4.1 g, and pudding fiber follows the dry seed weight, not a cup of prepared pudding. The 6.9 g in this example is from 20 g of dried chia."
+          "2 slices whole-wheat toast (about 3.8 g), 2 tablespoons peanut butter (about 1.6 g), and 1 medium pear (about 5.5 g). It needs no cooking and travels well.",
+          "Bread varies more than any other item here. Check the label: some whole-grain loaves have 3–5 g per slice, while white bread has under 1 g. Pick one that lists whole wheat or another whole grain first."
         ]
       },
       {
         "heading": "Avocado toast and an orange: about 10 g",
         "paragraphs": [
-          "Pair 75 g avocado flesh, approximately half an avocado depending on size, with 1 slice whole-wheat bread and 1 medium orange. Reference amounts contribute about 5 g, 1.9 g, and 3 g of fiber respectively.",
-          "Avocados and bread slices vary in size. Weigh the edible avocado flesh without the skin and stone, and check your bread label for its serving weight and fiber content.",
-          "Add eggs if they suit your breakfast. They can add protein, but do not add fiber; keep the avocado, whole-grain bread, or fruit when estimating the fiber total."
+          "75 g avocado (about half a medium fruit, 5 g), 1 slice whole-wheat bread (about 1.9 g), and 1 medium orange (about 3.1 g). Avocado carries most of the fiber, so a thin smear will land lower.",
+          "Eggs fit well alongside for protein but add no fiber."
         ]
       },
       {
-        "heading": "Make a breakfast that fits your day",
+        "heading": "Going past 11 g",
         "paragraphs": [
-          "Choose one starting combination and adjust a single ingredient at a time. A smaller portion of chia, a different fruit, or an extra slice of bread changes the total without requiring a completely new breakfast.",
-          "Include the rest of your meals when comparing with a daily goal. For example, a 10 g breakfast is about 40% of a 25 g reference day, leaving approximately 15 g to obtain across lunch, dinner, and snacks. Adult daily references are on the [how much fiber per day](/how-much-fiber-per-day) guide (women 19–50 ≈ 25 g; men 19–50 ≈ 38 g).",
-          "If these examples contain much more fiber than your usual breakfast, start with smaller portions and increase gradually. A consistent routine with enough fluids is more useful than forcing a large serving in one meal."
+          "Beans are the quickest way to a bigger breakfast. A breakfast taco with ½ cup black beans, 1 whole-wheat tortilla, 2 eggs, and ¼ avocado comes to about 14 g.",
+          "Berries also move the number: a cup of raspberries is about 8 g on its own. For a drink, see [fibermaxxing smoothie](/fibermaxxing-smoothie); for chia pudding, see [chia seeds](/chia-seeds)."
+        ]
+      },
+      {
+        "heading": "How breakfast fits your day",
+        "paragraphs": [
+          "There is no official breakfast quota. A 10 g breakfast covers about 40% of a 25 g day and about a quarter of a 38 g day, leaving the rest for lunch, dinner, and snacks. See [how much fiber per day](/how-much-fiber-per-day) for your target.",
+          "If these are much more fiber than you eat now, start with half portions of the fruit or seeds for a week, then build up. Drinking water with a high-fiber breakfast helps."
         ]
       }
     ],
     "calculatorCta": "Estimate this breakfast",
     "articleCta": "Estimate your breakfast in the calculator",
-    "updated": "2026-11-24",
+    "updated": "2026-12-04",
     "sources": [
       {
         "label": "USDA FoodData Central (SR Legacy)",
@@ -646,27 +649,27 @@
     "answer": {
       "value": "Eat enough fiber",
       "unit": "",
-      "detail": "Hit your daily target on purpose—usually ~25 g (women 19–50) or ~38 g (men 19–50) on this site",
+      "detail": "Reach your daily fiber target on purpose, mostly from plants",
       "note": "A TikTok-era name for a simple habit, not a medical diagnosis"
     },
     "intro": [
-      "Social-media shorthand for building meals around fiber-rich plants so you actually reach the daily amount most adults miss—not a medical diet."
+      "Fibermaxxing is a social-media name for eating enough fiber on purpose. It is a habit, not a medical diet."
     ],
     "facts": [
       {
-        "label": "Women 19–50",
-        "value": "~25g/day",
-        "note": "Standard target on this site"
+        "label": "Typical adult target",
+        "value": "21–38g/day",
+        "note": "U.S. Adequate Intake, by age and sex"
       },
       {
-        "label": "Men 19–50",
-        "value": "~38g/day",
-        "note": "Standard target on this site"
+        "label": "Main sources",
+        "value": "Plants",
+        "note": "Beans, whole grains, fruit, vegetables, nuts, seeds"
       },
       {
-        "label": "Fibermaxxing mode",
-        "value": "×1.5",
-        "note": "Optional stretch, max 50 g — not a prescription"
+        "label": "Pace",
+        "value": "Gradual",
+        "note": "Over 2–3 weeks, with water"
       }
     ],
     "defaultSex": "female",
@@ -682,27 +685,19 @@
     "faqs": [
       {
         "q": "What does fibermaxxing mean?",
-        "a": "It means intentionally eating more fiber—usually enough to meet common daily targets—mainly from plants. It is a trend name, not a clinical protocol."
-      },
-      {
-        "q": "How much fiber should I eat if I am fibermaxxing?",
-        "a": "Start with Standard targets on this site: about 25 g/day for women 19–50 and 38 g for men 19–50 (lower after 50). Optional Fibermaxxing mode multiplies Standard by 1.5 (rounded, capped at 50 g). Raise intake over weeks, not in one day."
-      },
-      {
-        "q": "How do I start fibermaxxing?",
-        "a": "Add fiber to meals you already eat: beans in a bowl, berries on oats, chia in a smoothie, whole-grain bread. Estimate a real day in the free calculator, then close the gap with one food at a time."
+        "a": "Eating enough fiber on purpose, mainly from plants, to reach the daily target most adults miss. It is a trend name, not a clinical diet."
       },
       {
         "q": "Is fibermaxxing safe?",
-        "a": "For many people, moving toward the recommended intake with food and enough fluid is reasonable. Jumping up too fast can cause gas or bloating. If you have IBS, diverticulitis, bowel obstruction risk, or a prescribed low-fiber diet, ask a clinician first. This site is not medical advice."
+        "a": "For most healthy adults, moving toward the recommended intake with food and enough water is reasonable. Go slowly, and check with a clinician if you have a bowel condition."
       },
       {
-        "q": "Do I need fiber gummies or supplements?",
-        "a": "Whole foods also bring other nutrients. Supplements can add grams but are optional. If you use them, estimate labeled servings in the calculator along with the rest of the day."
+        "q": "Does fibermaxxing mean eating 50 g of fiber a day?",
+        "a": "No. The aim is the standard target, about 25 g for women and 38 g for men aged 19–50. More is not automatically better."
       },
       {
-        "q": "Does fibermaxxing mean I should eat 50 g of fiber a day?",
-        "a": "No. On this site the Standard target is about 25 g (women 19–50) or 38 g (men 19–50). 50 g is only the cap on optional Fibermaxxing mode (Standard × 1.5, capped at 50 g), not the default goal."
+        "q": "Do I need fiber supplements?",
+        "a": "Usually not. Food covers it for most people. Supplements can help with constipation but should be spaced from medicines."
       }
     ],
     "related": [
@@ -717,53 +712,42 @@
       {
         "heading": "A plain-language definition",
         "paragraphs": [
-          "Fibermaxxing means deliberately eating enough dietary fiber to hit your daily target—often from beans, lentils, oats, fruit, vegetables, nuts, and seeds—rather than leaving intake to chance.",
-          "Most adults fall short of common U.S. references. The trend popular on TikTok is mainly a reminder to close that gap with plants, not a license to ignore tolerance or medical advice.",
-          "It is not an official medical diet. On this site, Standard mode uses commonly cited U.S. Adequate Intake references; Fibermaxxing mode is an optional stretch (Standard × 1.5, capped at 50 g).",
-          "Increase gradually and drink water. Paste what you ate into the calculator to see today's total and the gap—free, no signup."
+          "Fibermaxxing means planning meals so you reach your daily fiber target, mostly from beans, lentils, whole grains, fruit, vegetables, nuts, and seeds, instead of leaving it to chance.",
+          "The name follows the internet habit of adding “-maxxing” to anything people try to optimize. Despite the name, the goal for most people is to meet the standard recommendation, not to eat as much fiber as possible. The numbers by age are on [how much fiber per day](/how-much-fiber-per-day)."
         ]
       },
       {
-        "heading": "How much fiber per day?",
+        "heading": "Why it caught on",
         "paragraphs": [
-          "On this site, Standard mode uses about 25 g/day for women ages 19–50 and 38 g for men ages 19–50 (lower after 50). See the full age table on the [how much fiber per day](/how-much-fiber-per-day) guide.",
-          "Fibermaxxing mode here is Standard × 1.5, capped at 50 g. That stretch is optional product behavior, not an official guideline."
+          "Fiber is one of the nutrients the U.S. Dietary Guidelines have long flagged as under-consumed: most adults eat well short of the target. Fibermaxxing spread on TikTok and Instagram in 2025 and became a mainstream food trend in 2026, with brands adding fiber claims to snacks and drinks.",
+          "The interest has evidence behind it. A 2019 set of meta-analyses in The Lancet found that people eating about 25–29 g of fiber a day had lower rates of heart disease, type 2 diabetes, and colorectal cancer than people eating less, with further benefit at higher intakes. These are observational links, not guarantees.",
+          "Rising use of GLP-1 medicines added another reason: smaller meals make it easy for fiber to drop, and constipation is a common side effect. See [fiber on GLP-1](/fiber-on-glp-1)."
         ]
       },
       {
-        "heading": "Why fiber, and why now",
+        "heading": "Food first, supplements second",
         "paragraphs": [
-          "The Dietary Guidelines for Americans list dietary fiber as a nutrient most U.S. adults do not get enough of; typical intake sits well below the ~25–38 g Adequate Intake. Fibermaxxing took off on social media in 2025 and became a mainstream food trend in 2026, with food brands adding fiber claims to snacks and drinks.",
-          "The interest is backed by more than hype. A 2019 series of meta-analyses in The Lancet found that people eating about 25–29 g of fiber a day had lower rates of heart disease, type 2 diabetes, and colorectal cancer than people eating less, with further benefit at higher intakes. Those are observational links, not guarantees, but they point in the same direction as the official targets.",
-          "Fiber from whole foods also comes with what supplements usually lack: a mix of soluble and insoluble fiber, plus vitamins, minerals, and protein (in legumes). That is why most guidance favors beans, whole grains, fruit, vegetables, nuts, and seeds over gummies."
+          "Whole foods bring a mix of soluble and insoluble fiber along with protein, vitamins, and minerals. That is why most guidance favors beans, whole grains, and produce over gummies and powders.",
+          "Supplements such as psyllium have a place, especially for constipation, but they can change how some medicines are absorbed. Take them a couple of hours apart from medication and ask your pharmacist."
         ]
       },
       {
         "heading": "How to start without overdoing it",
         "paragraphs": [
-          "Add one high-fiber item per meal for a week, drink water, and watch comfort. Examples: chia in yogurt, lentils at lunch, berries at breakfast.",
-          "Paste a full day into the calculator to see grams vs target. Then use the [fibermaxxing foods](/fibermaxxing-foods) list (1 cup cooked lentils ≈ 15.6 g), the [fibermaxxing smoothie](/fibermaxxing-smoothie) guide (berry–chia ~12g+), the [high-fiber breakfast](/high-fiber-breakfast) guide (~10–11 g examples), or the [oatmeal](/oatmeal) and [chia seeds](/chia-seeds) guides for concrete portions you can edit."
+          "Add one high-fiber food per meal for a week: berries or chia at breakfast, beans or lentils at lunch, a vegetable at dinner. Drink more water as you go. The [fibermaxxing foods](/fibermaxxing-foods) list has a shopping list to start from.",
+          "Expect some extra gas for the first week or two. If it is uncomfortable, slow down rather than stop."
         ]
       },
       {
         "heading": "Who should be careful",
         "paragraphs": [
-          "Talk to a clinician before a big fiber increase if you have inflammatory bowel disease, a history of bowel obstruction, gastroparesis, or are on a low-residue diet; if you are pregnant; or if you take a GLP-1 medication, where nausea and slowed digestion can make large fiber jumps uncomfortable.",
-          "Fiber supplements such as psyllium can affect how some medicines are absorbed. A common precaution is to take them a couple of hours apart from medication; ask your pharmacist about yours.",
-          "For everyone else, the main side effects of increasing too fast are gas, bloating, and cramping. Add one high-fiber food at a time over 2–3 weeks and drink more water as intake rises."
-        ]
-      },
-      {
-        "heading": "What this calculator is for",
-        "paragraphs": [
-          "GetFibermaxxing estimates fiber from a meal description using USDA-based data. No account is required.",
-          "Use it to check whether yesterday's \"high-fiber\" day actually hit the number—and how many grams you still need."
+          "Talk to a clinician first if you have inflammatory bowel disease, a history of bowel obstruction, gastroparesis, or have been told to follow a low-residue diet. People with IBS often do better with specific fiber types; see [fiber for IBS](/fiber-for-ibs)."
         ]
       }
     ],
     "calculatorCta": "Estimate today's fiber",
     "articleCta": "Estimate your meals in the calculator",
-    "updated": "2026-11-24",
+    "updated": "2026-12-04",
     "sources": [
       {
         "label": "National Academies, Dietary Reference Intakes for Energy, Carbohydrate, Fiber (2005)",
@@ -797,72 +781,55 @@
     "publish": true,
     "layout": "bands",
     "title": "Fibermaxxing Smoothie Ideas: ~12–20g Examples",
-    "description": "Berry–chia ~12g+; bean–berry ~15g+. Example blends + free calculator — no login.",
+    "description": "Berry–chia smoothie ~15g; bean–berry ~19g fiber. Ingredient-by-ingredient grams from USDA data, plus tips for blending beans.",
     "h1": "Fibermaxxing smoothie ideas",
     "answer": {
-      "value": "~12–20",
+      "value": "~15–19",
       "unit": "g",
-      "detail": "ballpark fiber in the example blends below (edit portions in the calculator)",
-      "note": "Not an official meal target—illustrative recipes only"
+      "detail": "fiber in the two example blends below",
+      "note": "Example recipes, computed from USDA data"
     },
     "intro": [
-      "A fibermaxxing smoothie works when you measure fiber-dense add-ins—fruit, seeds, and sometimes beans—not only liquid and protein powder."
+      "A smoothie is high-fiber only if the fiber goes in the blender: berries, seeds, and sometimes beans. Milk, yogurt, and most protein powders add little or none."
     ],
     "facts": [
       {
-        "label": "Berry–chia cup",
-        "value": "~12g+",
-        "note": "Raspberries + chia + banana ballpark"
+        "label": "Berry–chia",
+        "value": "~15g",
+        "note": "1 cup raspberries + 1 tbsp chia + 1 banana"
       },
       {
-        "label": "Bean–berry blend",
-        "value": "~15g+",
-        "note": "Black beans + fruit + chia — edit to taste"
-      },
-      {
-        "label": "Chia, 1 tbsp",
-        "value": "~4.1g",
-        "note": "~12 g dried seeds on this site"
+        "label": "Bean–berry",
+        "value": "~19g",
+        "note": "½ cup black beans + ½ cup raspberries + 1 tbsp chia + 1 banana"
       }
     ],
     "defaultSex": "female",
     "defaultAge": "19-50",
     "defaultMode": "standard",
-    "defaultMeal": "1/2 cup black beans, 1 cup raspberries, 1 tbsp chia seeds, 1 banana, 170g yogurt greek plain nonfat",
+    "defaultMeal": "1/2 cup black beans, 1/2 cup raspberries, 1 tbsp chia seeds, 1 banana, 170g yogurt greek plain nonfat",
     "examples": [
-      "1/2 cup black beans, 1 cup raspberries, 1 tbsp chia seeds, 1 banana, 170g yogurt greek plain nonfat",
-      "1 cup raspberries, 1 tbsp chia seeds, 1 banana, 1 cup spinach",
+      "1/2 cup black beans, 1/2 cup raspberries, 1 tbsp chia seeds, 1 banana, 170g yogurt greek plain nonfat",
+      "1 cup raspberries, 1 tbsp chia seeds, 1 banana",
       "1/2 cup cooked lentils, 1/2 cup blueberries, 1 tbsp ground flaxseed, 1 banana",
-      "1 cup raspberries, 2 tbsp chia seeds, 1 banana"
+      "1 cup raspberries, 1 tbsp chia seeds, 1 banana, 1 cup spinach"
     ],
     "faqs": [
       {
-        "q": "Can you put beans in a fibermaxxing smoothie?",
-        "a": "Yes—many people blend a small amount of black beans or white beans with fruit. Start with 1/4–1/2 cup, blend until smooth, and estimate fiber in the calculator."
+        "q": "Can you put beans in a smoothie?",
+        "a": "Yes. Cooked, rinsed black beans, white beans, or chickpeas blend smoothly with ripe fruit. Start with ¼ cup."
       },
       {
-        "q": "How much fiber is in a chia smoothie?",
-        "a": "It depends on the full recipe. On this site, 1 tbsp dried chia (~12 g) is about 4.1 g of fiber; fruit, beans, and other add-ins change the total. Always paste the full ingredient list and calculate."
+        "q": "Which fruit has the most fiber for smoothies?",
+        "a": "Raspberries and blackberries, at about 8 g per cup. Blueberries have about 3.6 g per cup and a banana about 3.1 g."
       },
       {
-        "q": "Will a smoothie alone hit 25 g?",
-        "a": "Sometimes, if legumes and seeds are generous—but many blends land lower. Calculate the recipe against your Standard daily target, then plan the rest of the day."
+        "q": "Does blending destroy fiber?",
+        "a": "No. Blending keeps the fiber; it only breaks it into smaller pieces. Juicing is what removes most of it."
       },
       {
-        "q": "Any tolerance tips?",
-        "a": "Increase bean and seed amounts slowly and drink water. Stop and seek clinical advice if you have a condition that requires limiting fiber."
-      },
-      {
-        "q": "Smoothie vs breakfast bowl?",
-        "a": "Use this page for blended drinks. For oatmeal bowls and toast plates, open the high-fiber breakfast guide."
-      },
-      {
-        "q": "How much fiber is in the berry–chia smoothie?",
-        "a": "The ballpark on this page is ~12g+. 1 cup raspberries is about 8 g and 1 tbsp dried chia (≈12 g) is about 4.1 g on this site; banana and liquid change the rest. Paste the full ingredient list and calculate."
-      },
-      {
-        "q": "How much fiber is in the bean–berry smoothie?",
-        "a": "The ballpark on this page is ~15g+. The starter uses 1/2 cup black beans, 1 cup raspberries (about 8 g), 1 tbsp chia (about 4.1 g), 1 banana, and plain nonfat Greek yogurt. Edit portions and calculate rather than assuming 15 g."
+        "q": "Can a smoothie alone hit 25 g of fiber?",
+        "a": "It can, with beans, berries, and seeds, but a single drink that big is hard on most stomachs. Spreading fiber across the day is easier."
       }
     ],
     "related": [
@@ -875,42 +842,38 @@
     ],
     "sections": [
       {
-        "heading": "Berry and chia smoothie (simple)",
+        "heading": "Berry and chia smoothie: about 15 g",
         "paragraphs": [
-          "Try 1 cup raspberries, 1 tablespoon chia seeds, and 1 banana, with liquid you like. Chia alone contributes about 4.1 g here; berries add a large share—run the calculator for the combined total.",
-          "The ballpark on this page for that berry–chia cup is ~12g+. Of the amounts already listed on this site, 1 cup raspberries is about 8 g (foods list) and 1 tbsp dried chia (≈12 g) is about 4.1 g; banana and liquid change the rest, so paste the full list and calculate. Chia details are on the [chia seeds](/chia-seeds) guide; the raspberry cup is on the [fibermaxxing foods](/fibermaxxing-foods) list.",
-          "Soak chia a few minutes if you prefer a thicker texture; fiber still follows the dry seed weight.",
-          "The examples below are starting points. Paste them into the calculator, then change grams to match your blender.",
-          "For non-drink breakfasts, use the [high-fiber breakfast](/high-fiber-breakfast) guide instead (oat bowl ~10 g, chia pudding ~11 g, avocado toast ~10 g)."
+          "Blend 1 cup raspberries (fresh or frozen), 1 tablespoon chia seeds, 1 banana, and about a cup of milk or water. Raspberries do most of the work at about 8 g per cup; chia adds about 4.1 g and the banana about 3.1 g.",
+          "Swap the raspberries for blueberries and the total drops to about 11 g, because blueberries have less than half the fiber per cup. Blackberries are close to raspberries."
         ]
       },
       {
-        "heading": "Bean and berry blend (higher fiber)",
+        "heading": "Bean and berry smoothie: about 19 g",
         "paragraphs": [
-          "A searched idea is beans in a smoothie. Example starter: 1/2 cup black beans, 1 cup raspberries, 1 tbsp chia, 1 banana, and plain nonfat Greek yogurt. Clear or edit the calculator matches after blending.",
-          "Beans change flavor and texture—use ripe fruit and cold liquid. If the taste is new, begin with 1/4 cup beans.",
-          "The ballpark on this page for the bean–berry blend is ~15g+. It starts with 1/2 cup black beans, 1 cup raspberries (about 8 g on the foods list), 1 tbsp chia (about 4.1 g), 1 banana, and plain nonfat Greek yogurt. Don’t assume 15 g without calculating—bean and fruit amounts move the total. Cooked-bean cups are on the [fibermaxxing foods](/fibermaxxing-foods) list (1 cup cooked black beans ≈ 15 g)."
+          "Blend ½ cup cooked black beans (rinsed if canned), ½ cup raspberries, 1 tablespoon chia, 1 banana, and 170 g plain Greek yogurt. The beans add about 7.5 g and, once blended with ripe banana and berries, mostly disappear into the texture.",
+          "Black beans give a darker color; white beans or chickpeas are milder if you want a lighter-looking drink. If beans in a smoothie are new to you, start with ¼ cup.",
+          "Greek yogurt adds protein but no fiber, which makes this a fuller breakfast than fruit alone."
         ]
       },
       {
-        "heading": "Why berries and beans do most of the work",
+        "heading": "Blended vs juiced",
         "paragraphs": [
-          "In the berry–chia blend, raspberries supply about 8.0 g of the ≈15.2 g total, more than half. Swapping them for the same cup of blueberries (3.6 g for 148 g) drops the blend by roughly 4.4 g, so the berry choice matters more than the chia.",
-          "Half a cup of cooked black beans adds about 7.5 g with little flavor once blended with ripe fruit, which is why the bean–berry version reaches ≈22.7 g.",
-          "If a high-fiber smoothie is new for you, start with half the beans or seeds for a week. A sudden jump can cause gas and bloating; most people adjust within a couple of weeks if they increase gradually and drink water."
+          "Blending keeps the whole fruit, including the skins and pulp where most of the fiber is. Juicing strains most of that out, so a glass of juice has far less fiber than the fruit it came from.",
+          "Blending does break fiber into smaller pieces, and a smoothie goes down faster than chewed fruit, so it may feel less filling. Adding chia or beans helps it stay with you."
         ]
       },
       {
-        "heading": "Log the blend, then finish the day",
+        "heading": "Easing in",
         "paragraphs": [
-          "Paste the full ingredient list after you blend so portions match what went in the jar.",
-          "Compare with your daily target on the [how much fiber per day](/how-much-fiber-per-day) guide (women 19–50 ≈ 25 g; men 19–50 ≈ 38 g). Short days can add lunch legumes from the [fibermaxxing foods](/fibermaxxing-foods) list, a bowl from the [high-fiber breakfast](/high-fiber-breakfast) guide, or cooked oats from the [oatmeal](/oatmeal) guide (1 cup cooked ≈ 4 g)."
+          "Both blends are a big jump for someone who usually eats 10–15 g of fiber a day. Start with half the chia or beans for the first week, drink water through the day, and expect some extra gas for a week or two as your gut adjusts.",
+          "To see how a smoothie fits your day, compare it with your target on [how much fiber per day](/how-much-fiber-per-day). For other breakfast ideas, see [high-fiber breakfast](/high-fiber-breakfast)."
         ]
       }
     ],
     "calculatorCta": "Estimate this smoothie",
     "articleCta": "Estimate your blend",
-    "updated": "2026-11-24",
+    "updated": "2026-12-04",
     "sources": [
       {
         "label": "USDA FoodData Central (SR Legacy)",
@@ -963,8 +926,8 @@
         ],
         [
           "Bean–berry: Raspberries",
-          "1 cup (123 g)",
-          "8.0 g"
+          "1/2 cup (62 g)",
+          "4.0 g"
         ],
         [
           "Bean–berry: Chia seeds, dried",
@@ -977,9 +940,14 @@
           "3.1 g"
         ],
         [
+          "Bean–berry: Plain nonfat Greek yogurt",
+          "170 g",
+          "0 g"
+        ],
+        [
           "Bean–berry total",
           "",
-          "≈22.7 g (+ yogurt ≈0 g)"
+          "≈18.7 g"
         ]
       ],
       "note": "Computed from USDA per-100 g values at the gram weights shown. Liquid, plain yogurt, and protein powder add little or no fiber; check labels for fortified products."
@@ -1170,37 +1138,27 @@
     "answer": {
       "value": "~15",
       "unit": "g",
-      "detail": "fiber in a cup of cooked lentils or black beans — top everyday picks below",
-      "note": "Figures below use this site's USDA-based references"
+      "detail": "fiber in a cup of cooked lentils or black beans, the biggest everyday sources",
+      "note": "Scaled from USDA FoodData Central"
     },
     "intro": [
-      "Reference portions for legumes, grains, seeds, fruit, and vegetables. Paste a mix into the calculator—a sample meal is prefilled—then edit amounts to match your plate."
+      "A short list of 20 foods that do most of the work in a high-fiber week: what to buy, how much fiber each portion gives, and where each fits in the day."
     ],
     "facts": [
       {
         "label": "Lentils, 1 cup cooked",
         "value": "~15.6g",
-        "note": "USDA-based on this site"
+        "note": "USDA FoodData Central"
       },
       {
         "label": "Black beans, 1 cup cooked",
         "value": "~15g",
-        "note": "USDA-based on this site"
-      },
-      {
-        "label": "Chia, 1 tbsp (~12g)",
-        "value": "~4.1g",
-        "note": "Dried chia density on this site"
-      },
-      {
-        "label": "Oatmeal, 1 cup cooked",
-        "value": "~4g",
-        "note": "234 g cooked reference"
+        "note": "USDA FoodData Central"
       },
       {
         "label": "Raspberries, 1 cup",
         "value": "~8g",
-        "note": "USDA-based on this site"
+        "note": "USDA FoodData Central"
       }
     ],
     "defaultSex": "female",
@@ -1216,27 +1174,19 @@
     "faqs": [
       {
         "q": "What foods are best for fibermaxxing?",
-        "a": "Cooked beans and lentils, chia or ground flax, berries, pears/apples with skin, oats, broccoli, and whole-grain bread are reliable starting points. Rank by the portion you will actually eat, then check grams in the calculator."
+        "a": "Cooked beans and lentils first, then berries, chia or flax, pears and apples with skin, oats, barley, and whole-grain bread."
       },
       {
         "q": "Is meat high in fiber?",
-        "a": "No. Fiber comes from plants. Build the gram total from legumes, grains, produce, nuts, and seeds."
+        "a": "No. Meat, fish, eggs, and dairy have no fiber. Fiber comes only from plants."
       },
       {
-        "q": "How do I use this list in the calculator?",
-        "a": "Paste several foods with portions into one meal (the sample above is a start), press Estimate, then edit matches. For a deeper look at one staple, open the oatmeal or chia guide."
+        "q": "Are canned beans as good as dried?",
+        "a": "For fiber, yes. Rinse canned beans to reduce sodium."
       },
       {
-        "q": "Can supplements replace this list?",
-        "a": "Powders and gummies can add grams but skip many nutrients in whole foods. If you use them, still estimate the rest of the day against your Standard target."
-      },
-      {
-        "q": "Where are smoothies and breakfast ideas?",
-        "a": "See the fibermaxxing smoothie guide for blended recipes and the high-fiber breakfast guide for bowls and toast."
-      },
-      {
-        "q": "Is the ~15 g per cup of beans for dry or cooked beans?",
-        "a": "Cooked. On this site, 1 cup cooked lentils is about 15.6 g and 1 cup cooked black beans is about 15 g. A cup of dry beans is a different portion—log the cooked amount you ate, or enter grams."
+        "q": "Can supplements replace these foods?",
+        "a": "They can add grams, but whole foods also bring protein, vitamins, and different fiber types. Treat powders as a top-up."
       }
     ],
     "related": [
@@ -1249,41 +1199,38 @@
     ],
     "sections": [
       {
-        "heading": "Legumes (usually the biggest jumps)",
+        "heading": "The big four: beans, lentils, split peas, chickpeas",
         "paragraphs": [
-          "A cup of cooked lentils is about 15.6 g of fiber on this site; a cup of cooked black beans is about 15 g. They are often the fastest way to move a short day toward the target.",
-          "For a cup of beans, this list uses cooked cups: about 15.6 g for 1 cup cooked lentils and about 15 g for 1 cup cooked black beans. A cup of dry beans is not the same portion. If you cooked from dry, log the cooked amount you ate, or enter grams.",
-          "Rinse canned beans if you use them, and increase portions gradually if legumes are new for you.",
-          "Treat the figures as a shopping checklist. Build a real plate, then paste the named foods and amounts into the calculator instead of guessing.",
-          "For a drinkable combo, see the [fibermaxxing smoothie](/fibermaxxing-smoothie) guide (berry–chia ~12g+; bean–berry ~15g+). For morning bowls and toast, see the [high-fiber breakfast](/high-fiber-breakfast) guide (oat bowl ~10 g, chia pudding ~11 g, avocado toast ~10 g)."
+          "Legumes are the backbone of a high-fiber diet. A cup of cooked lentils, black beans, or split peas gives 15–16 g, more than half of a 25 g day, and they bring protein with it. (For a wider reference of 50 foods by serving, weight, and calories, see [fiber in foods](/fiber-in-foods).)",
+          "Canned beans count. Rinse them to cut sodium. If you cook from dry, a cup of dry beans becomes about two and a half cups cooked, so count the cooked portion you eat.",
+          "If beans give you gas, start with a quarter cup a day and build up over two to three weeks. Lentils and split peas are often easier than larger beans."
         ]
       },
       {
-        "heading": "Seeds, oats, and fruit",
+        "heading": "Daily add-ons: berries, seeds, and fruit with skin",
         "paragraphs": [
-          "One tablespoon of dried chia (~12 g) is about 4.1 g of fiber here; one cup of cooked oatmeal is about 4 g; one cup of raspberries is about 8 g. More detail on those staples is on the [chia seeds](/chia-seeds) and [oatmeal](/oatmeal) guides (a dry cup of oats is about 8.5 g, not the cooked-cup 4 g).",
-          "Stack small adds—chia on oats, berries on yogurt—then recalculate rather than assuming a \"healthy\" bowl is automatically high-fiber."
+          "These are small portions that stack: a cup of raspberries (about 8 g), an apple with skin (about 4.4 g), a tablespoon of chia (about 4.1 g). One with each meal adds 10–15 g without changing what you cook.",
+          "Psyllium husk is in the table because it is the most concentrated item, but it is a supplement, not a food. Follow the label and take it apart from medicines."
         ]
       },
       {
-        "heading": "Per portion vs per 100 g",
+        "heading": "Swaps for grains and snacks",
         "paragraphs": [
-          "The table sorts by fiber per portion, because that is what lands on your plate. Per 100 g tells a different story: psyllium husk (78 g per 100 g) and chia (34.4 g) are far denser than beans, but you eat them by the spoonful, so a cup of cooked beans still moves the day further.",
-          "Air-popped popcorn is a good example of density hiding behind volume: 15.1 g per 100 g, but three cups weigh only about 24 g, so the portion gives about 3.6 g.",
-          "Cooked grains and legumes absorb water, which lowers fiber per 100 g without changing the fiber in the original dry amount. Log the form you actually ate (cooked or dry), not both."
+          "Grains are where swaps pay off: a cup of cooked barley has about 6 g of fiber against well under 1 g in a cup of white rice. Whole-wheat bread, quinoa, and oats work the same way.",
+          "For snacks, air-popped popcorn (about 3.6 g in 3 cups) and almonds (about 3.5 g per ounce) beat chips and crackers."
         ]
       },
       {
-        "heading": "How to estimate from this list",
+        "heading": "A sample weekly shopping list",
         "paragraphs": [
-          "The calculator totals one meal at a time. Pick two or three items you ate, type them with portions in a single box, and compare the result with your daily target.",
-          "Need more detail on a staple serving? Use the oatmeal or chia guides. This list is for building combinations with clear reference grams."
+          "Enough for one person to add about 15 g a day: 3 cans of beans or lentils, 2 cups frozen raspberries or blackberries, a bag of chia or ground flax, 5 apples or pears, a box of rolled oats, a loaf of whole-wheat bread, a bag of frozen broccoli, and a bag of popcorn kernels or almonds.",
+          "Use one item at each meal: oats with berries at breakfast, beans in a lunch bowl or soup, broccoli at dinner, fruit or popcorn as a snack. For breakfast combinations, see [high-fiber breakfast](/high-fiber-breakfast)."
         ]
       }
     ],
     "calculatorCta": "Estimate a sample meal",
     "articleCta": "Estimate your mixed meal",
-    "updated": "2026-11-24",
+    "updated": "2026-12-04",
     "sources": [
       {
         "label": "USDA FoodData Central (SR Legacy)",
@@ -1431,7 +1378,7 @@
           "12.5 g"
         ]
       ],
-      "note": "Fiber per portion = USDA fiber per 100 g × portion weight, rounded to 0.1 g. Sorted by fiber per portion. Paste any row into the calculator to combine foods."
+      "note": "Fiber per portion = USDA fiber per 100 g × portion weight, rounded to 0.1 g. Sorted by fiber per portion."
     }
   }
 ]
