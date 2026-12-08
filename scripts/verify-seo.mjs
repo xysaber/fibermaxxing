@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
-import { inSitemap } from './sitemap-scope.mjs'
+import { inSitemap, isFoodPage } from './sitemap-scope.mjs'
 
 function parseJsonLd(html) {
   return [...html.matchAll(/<script type="application\/ld\+json"[^>]*>(.*?)<\/script>/g)].map((m) =>
@@ -86,6 +86,16 @@ assert.doesNotMatch(sitemap, /my-plan|30-day-plan-thanks|7-day-plan/)
   assert.match(html, /content="index, follow"/)
   assert.match(html, /fdc.nal.usda.gov/)
   console.log('Static HTML verified: about')
+}
+{
+  const food = pages.filter((p) => isFoodPage(p.slug))
+  assert.equal(food.length, 50, 'food pages: 50')
+  for (const page of pages) {
+    const html = readFileSync(`dist/${page.slug}.html`, 'utf8')
+    const robots = isFoodPage(page.slug) ? 'noindex, follow' : 'index, follow'
+    assert.match(html, new RegExp(`<meta name="robots" content="${robots}"`), `${page.slug}: robots ${robots}`)
+  }
+  console.log('Static HTML verified: robots (50 food pages noindex, others index)')
 }
 for (const page of pages) {
   if (!page.sources?.length) continue

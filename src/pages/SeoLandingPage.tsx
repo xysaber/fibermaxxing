@@ -294,6 +294,8 @@ export function SeoLandingPage() {
         description={page.description}
         path={`/${page.slug}`}
         faqs={page.faqs}
+        // Templated food pages: noindex, follow (keep in sync with scripts/sitemap-scope.mjs)
+        noindex={page.slug.startsWith('fiber-in-') && page.slug !== 'fiber-in-foods'}
       />
       <SiteHeader />
 
