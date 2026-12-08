@@ -6,7 +6,7 @@ import { createServer } from 'vite'
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { inSitemap } from './sitemap-scope.mjs'
+import { inSitemap, isNoindex } from './sitemap-scope.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const dist = join(root, 'dist')
@@ -168,6 +168,7 @@ for (const page of pages) {
     path: `/${page.slug}`,
     faqs: FAQ_SCHEMA_SLUGS.has(page.slug) ? page.faqs : [],
     article: page.updated ? page : undefined,
+    noindex: isNoindex(page.slug),
   }).replace('<div id="root"></div>', `<div id="root">${renderPage(`/${page.slug}`)}</div>`)
   writePageHtml(page.slug, html)
   console.log('prerender', `/${page.slug}`)
