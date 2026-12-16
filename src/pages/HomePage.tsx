@@ -26,8 +26,11 @@ export function HomePage() {
   useEffect(() => {
     trackPageView('/')
     // Links from the 7-day plan (emails and /7-day-plan) prefill the calculator.
-    const meal = new URLSearchParams(window.location.search).get('meal')?.trim()
-    if (meal) calcRef.current?.loadMeal(meal.slice(0, 300), 'plan7')
+    // Guides link here too, with ?from=<guide slug>.
+    const params = new URLSearchParams(window.location.search)
+    const meal = params.get('meal')?.trim()
+    const from = params.get('from')?.replace(/[^a-z0-9-]/g, '').slice(0, 60)
+    if (meal) calcRef.current?.loadMeal(meal.slice(0, 300), from ? `guide-${from}` : 'plan7')
   }, [])
   useReveal()
 

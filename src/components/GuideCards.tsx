@@ -32,7 +32,7 @@ export function GuideCards({ id, title, subtitle, items }: Props) {
             <Link className="guide-card" to={g.to}>
               {g.stat ? <span className="guide-card-stat">{g.stat}</span> : null}
               <strong>{g.title}</strong>
-              <span>{g.blurb}</span>
+              {g.blurb ? <span>{g.blurb}</span> : null}
             </Link>
           </li>
         ))}
