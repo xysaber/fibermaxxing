@@ -19,7 +19,6 @@ for (const p of longTail) {
 }
 const legalSlugs = ['privacy', 'terms']
 const homeSchema = JSON.parse(readFileSync('src/content/schema/home.json', 'utf8'))
-const oatmealSchema = JSON.parse(readFileSync('src/content/schema/oatmeal.json', 'utf8'))
 for (const path of ['index', ...pages.map(p => p.slug)]) {
   const html = readFileSync(`dist/${path}.html`, 'utf8')
   assert.match(html, /<div id="root"><div class="app( home-v3)?">/)
@@ -165,13 +164,10 @@ console.log('Home entity schema verified: Organization + WebSite + WebApplicatio
 const oatmealHtml = readFileSync('dist/oatmeal.html', 'utf8')
 const oatmealBlocks = parseJsonLd(oatmealHtml)
 assert.equal(oatmealBlocks.filter((b) => b['@type'] === 'FAQPage').length, 1, 'oatmeal FAQPage must stay')
-assert.equal(oatmealBlocks.filter((b) => b['@type'] === 'WebApplication').length, 1)
-assert.deepEqual(
-  oatmealBlocks.find((b) => b['@type'] === 'WebApplication'),
-  oatmealSchema,
-)
-assert.equal((oatmealHtml.match(/<script type="application\/ld\+json"/g) || []).length, 3) // FAQPage + WebApplication + Article
-console.log('Oatmeal entity schema verified: WebApplication + FAQPage')
+// Guides no longer embed the calculator (2026-12-15), so no WebApplication block there.
+assert.equal(oatmealBlocks.filter((b) => b['@type'] === 'WebApplication').length, 0)
+assert.equal((oatmealHtml.match(/<script type="application\/ld\+json"/g) || []).length, 2) // FAQPage + Article
+console.log('Oatmeal schema verified: FAQPage + Article, no WebApplication')
 
 for (const file of ['index.html', 'oatmeal.html', ...pages.map((p) => `${p.slug}.html`), 'privacy.html', 'terms.html', '404.html']) {
   const html = readFileSync(`dist/${file}`, 'utf8')

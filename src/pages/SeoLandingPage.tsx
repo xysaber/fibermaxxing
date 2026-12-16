@@ -1,9 +1,8 @@
-import { useEffect, useState, type MouseEvent } from 'react'
+import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { DocumentMeta } from '../components/DocumentMeta'
 import { EmailSignup } from '../components/EmailSignup'
 import { FaqBlock } from '../components/FaqBlock'
-import { FiberCalculator } from '../components/FiberCalculator'
 import { FoodHeroPhoto, FoodThumb, PhotoCredits } from '../components/FoodPhoto'
 import { GuideCards } from '../components/GuideCards'
 import { HOME_GUIDES } from '../components/GuidesStrip'
@@ -30,12 +29,13 @@ function shortBlurb(text: string, max = 96) {
   return `${t.slice(0, max - 1).trimEnd()}…`
 }
 
-function focusCalculator(e: MouseEvent<HTMLAnchorElement>) {
-  e.preventDefault()
-  const panel = document.getElementById('calculator')
-  const meal = document.getElementById('meal') as HTMLTextAreaElement | null
-  panel?.scrollIntoView({ behavior: 'smooth', block: 'start' })
-  window.setTimeout(() => meal?.focus({ preventScroll: true }), 280)
+/** Guides link to the home calculator with this page's example meal prefilled
+ *  (no embedded calculator: its UI copy was repeated on every guide). */
+function calculatorHref(meal: string | undefined, slug: string) {
+  const q = new URLSearchParams()
+  if (meal) q.set('meal', meal)
+  q.set('from', slug)
+  return `/?${q.toString()}#calculator`
 }
 
 function cellNumber(text: string) {
@@ -155,17 +155,6 @@ function CategoryPanel({ id, title, items }: { id: string; title: string; items:
   )
 }
 
-const CALC_CHECKS = [
-  'Prefilled with an example you can edit',
-  'Matches each food to USDA FoodData Central',
-  'Same target and calculator as the home page',
-]
-
-function calculatorHeading(h1: string) {
-  const m = h1.match(/^How much fiber is in (.+)\?$/i)
-  return m ? `Add ${m[1]} to a meal and see your total` : 'Estimate a meal and see your total'
-}
-
 export function SeoLandingPage() {
   const { slug } = useParams<{ slug: string }>()
   const page = slug ? getSeoPage(slug) : undefined
@@ -223,10 +212,11 @@ export function SeoLandingPage() {
   const heroPhoto = page.kind === 'hub' ? undefined : foodPhotoFor(page.slug)
 
   const wideHero = page.kind === 'hub' || facts.length > 4 || Boolean(page.callout)
+  const calcHref = calculatorHref(page.defaultMeal, page.slug)
   const calculatorJump = (
     <div className="hero-cta-row">
-      <a className="btn btn-ghost hero-cta" href="#calculator" onClick={focusCalculator}>
-        {page.calculatorCta ?? 'Estimate this meal'} <span aria-hidden="true">↓</span>
+      <a className="btn btn-ghost hero-cta" href={calcHref}>
+        {page.calculatorCta ?? 'Estimate this meal'} <span aria-hidden="true">→</span>
       </a>
       {page.calculatorCtaNote ? <p className="hero-cta-note">{page.calculatorCtaNote}</p> : null}
     </div>
@@ -244,48 +234,12 @@ export function SeoLandingPage() {
         photo: foodPhotoFor(g.slug),
       }))
 
-  // Calculator: same width and style as the home page, in its own band (design boards 21–22).
-  // The hub keeps its food list first (board 16), so its calculator follows the table.
-  const calcBand = (
-      <section className="calc-band" aria-labelledby="calc-band-heading">
-        <div className="calc-band-copy">
-          <p className="hero-kicker">Free fiber calculator · no signup</p>
-          <h2 id="calc-band-heading">{calculatorHeading(page.h1)}</h2>
-          <p className="lede">
-            Type what you ate the way you’d say it. Edit any portion before you trust the total.
-          </p>
-          <ul className="hero-proof">
-            {CALC_CHECKS.map((c) => (
-              <li key={c}>{c}</li>
-            ))}
-          </ul>
-        </div>
-
-        <FiberCalculator
-          key={page.slug}
-          initialSex={page.defaultSex}
-          initialAge={page.defaultAge}
-          initialMode={page.defaultMode}
-          initialMeal={page.defaultMeal}
-          examples={page.examples?.length ? page.examples : [page.defaultMeal]}
-          starters={page.quickPills}
-          panelLabel="Estimate this meal"
-        />
-      </section>
-  )
-
-  const relatedCards = [
-    ...page.related
-      .map(cardFor)
-      .filter((c): c is NonNullable<typeof c> => Boolean(c))
-      .slice(0, 3),
-    {
-      to: '/',
-      title: 'Daily fiber calculator',
-      blurb: 'Paste any meal and compare to your daily target.',
-      stat: '25 g',
-    },
-  ]
+  // Titles only: the blurbs repeated the same summaries on every guide.
+  const relatedCards = page.related
+    .map(cardFor)
+    .filter((c): c is NonNullable<typeof c> => Boolean(c))
+    .slice(0, 4)
+    .map((c) => ({ ...c, blurb: '' }))
 
   return (
     <div className="app">
@@ -299,6 +253,7 @@ export function SeoLandingPage() {
       />
       <SiteHeader />
 
+      <main id="main">
       <section
         className={['hero', useBands ? 'seo-split' : '', 'seo-hero', wideHero ? 'seo-hero--wide' : '']
           .filter(Boolean)
@@ -353,8 +308,6 @@ export function SeoLandingPage() {
         ) : null}
       </section>
 
-      {page.kind !== 'hub' ? calcBand : null}
-
       {page.guideGroups?.length ? (
         <section className="seo-hub-groups" aria-labelledby="hub-groups-heading">
           <div className="hub-groups-head">
@@ -399,8 +352,6 @@ export function SeoLandingPage() {
         </div>
       ) : null}
 
-      {page.kind === 'hub' ? calcBand : null}
-
       {(() => {
         const faq = <FaqBlock title="Questions" faqs={page.faqs} />
         const sources =
@@ -422,9 +373,8 @@ export function SeoLandingPage() {
             sections={page.sections}
             showContents
             ctaAfter={2}
-            ctaHref="#calculator"
+            ctaHref={calcHref}
             ctaLabel={page.articleCta ?? 'Estimate your bowl in the calculator'}
-            onCtaClick={focusCalculator}
             after={
               <>
                 {faq}
@@ -450,6 +400,7 @@ export function SeoLandingPage() {
         title="Keep reading"
         items={relatedCards}
       />
+      </main>
 
       <SiteFooter />
     </div>
