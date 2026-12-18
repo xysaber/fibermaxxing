@@ -526,7 +526,7 @@
     "how-much-fiber-per-day",
     "fiber-for-weight-loss"
   ],
-  "updated": "2026-11-25",
+  "updated": "2026-12-18",
   "sources": [
     {
       "label": "USDA FoodData Central (SR Legacy)",
@@ -539,9 +539,9 @@
       "note": "28 g Daily Value"
     },
     {
-      "label": "Dietary Guidelines for Americans, 2020–2025 (USDA/HHS)",
-      "url": "https://www.dietaryguidelines.gov/sites/default/files/2020-12/Dietary_Guidelines_for_Americans_2020-2025.pdf",
-      "note": "fiber targets by age and sex"
+      "label": "National Academies, Dietary Reference Intakes for Energy, Carbohydrate, Fiber (2005)",
+      "url": "https://nap.nationalacademies.org/catalog/10490/dietary-reference-intakes-for-energy-carbohydrate-fiber-fat-fatty-acids-cholesterol-protein-and-amino-acids",
+      "note": "Adequate Intake for fiber by age and sex"
     }
   ]
 }

@@ -20,6 +20,7 @@ import { AUDIENCE } from './audience.mjs'
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..')
 const outDir = join(root, 'src/content/pages')
 const UPDATED = '2026-11-25'
+const HUB_UPDATED = '2026-12-18'
 const DV = 28
 
 const usda = JSON.parse(readFileSync(join(root, 'src/data/usda-foods.json'), 'utf8')).foods
@@ -369,7 +370,7 @@ function hubPage() {
       },
     ],
     related: ['fibermaxxing-foods', 'how-much-fiber-per-day', 'fiber-for-weight-loss'],
-    updated: UPDATED,
+    updated: HUB_UPDATED,
     sources: [
       { label: 'USDA FoodData Central (SR Legacy)', url: 'https://fdc.nal.usda.gov/', note: 'fiber and calories per 100 g for every food' },
       {
@@ -378,9 +379,9 @@ function hubPage() {
         note: `${DV} g Daily Value`,
       },
       {
-        label: 'Dietary Guidelines for Americans, 2020–2025 (USDA/HHS)',
-        url: 'https://www.dietaryguidelines.gov/sites/default/files/2020-12/Dietary_Guidelines_for_Americans_2020-2025.pdf',
-        note: 'fiber targets by age and sex',
+        label: 'National Academies, Dietary Reference Intakes for Energy, Carbohydrate, Fiber (2005)',
+        url: 'https://nap.nationalacademies.org/catalog/10490/dietary-reference-intakes-for-energy-carbohydrate-fiber-fat-fatty-acids-cholesterol-protein-and-amino-acids',
+        note: 'Adequate Intake for fiber by age and sex',
       },
     ],
   }

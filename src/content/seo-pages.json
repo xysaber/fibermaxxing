@@ -1142,7 +1142,7 @@
       "note": "Scaled from USDA FoodData Central"
     },
     "intro": [
-      "A short list of 20 foods that do most of the work in a high-fiber week: what to buy, how much fiber each portion gives, and where each fits in the day."
+      "The foods that do most of the work in a high-fiber week, plus a one-week shopping list with the math: what to buy, how it gets eaten, and how many grams it adds up to each day."
     ],
     "facts": [
       {
@@ -1202,15 +1202,15 @@
         "heading": "The big four: beans, lentils, split peas, chickpeas",
         "paragraphs": [
           "Legumes are the backbone of a high-fiber diet. A cup of cooked lentils, black beans, or split peas gives 15–16 g, more than half of a 25 g day, and they bring protein with it. (For a wider reference of 50 foods by serving, weight, and calories, see [fiber in foods](/fiber-in-foods).)",
-          "Canned beans count. Rinse them to cut sodium. If you cook from dry, a cup of dry beans becomes about two and a half cups cooked, so count the cooked portion you eat.",
+          "Canned beans count. Rinse them to cut sodium. A 15-oz can of chickpeas drains to about 253 g, roughly 16 g of fiber. Per cup, drained canned chickpeas give about 10.5 g and chickpeas cooked from dry about 12.5 g, because canned beans hold more water. If you cook from dry, a cup of dry beans becomes about two and a half cups cooked, so count the cooked portion you eat.",
           "If beans give you gas, start with a quarter cup a day and build up over two to three weeks. Lentils and split peas are often easier than larger beans."
         ]
       },
       {
         "heading": "Daily add-ons: berries, seeds, and fruit with skin",
         "paragraphs": [
-          "These are small portions that stack: a cup of raspberries (about 8 g), an apple with skin (about 4.4 g), a tablespoon of chia (about 4.1 g). One with each meal adds 10–15 g without changing what you cook.",
-          "Psyllium husk is in the table because it is the most concentrated item, but it is a supplement, not a food. Follow the label and take it apart from medicines."
+          "These are small portions that stack: a cup of raspberries (about 8 g), an apple with skin (about 4.4 g), a tablespoon of chia (about 4.1 g). One with each meal adds about 16 g without changing what you cook.",
+          "Psyllium husk is the most concentrated source (about 7 g per tablespoon), but it is a supplement, not a food. Follow the label and take it apart from medicines."
         ]
       },
       {
@@ -1221,16 +1221,17 @@
         ]
       },
       {
-        "heading": "A sample weekly shopping list",
+        "heading": "What the shopping list adds up to",
         "paragraphs": [
-          "Enough for one person to add about 15 g a day: 3 cans of beans or lentils, 2 cups frozen raspberries or blackberries, a bag of chia or ground flax, 5 apples or pears, a box of rolled oats, a loaf of whole-wheat bread, a bag of frozen broccoli, and a bag of popcorn kernels or almonds.",
+          "The table above is one person's week. Together it comes to about 171 g of fiber, or about 24 g a day, close to the 25 g Adequate Intake for women aged 19–50 before counting anything else you eat. The three cans of chickpeas carry the most, about 7 g a day on their own.",
+          "Swap within a row as you like: black beans or lentils give more per cup than canned chickpeas, fresh raspberries have more fiber per 100 g than frozen (6.5 g vs 4.3 g in USDA data), and an ounce of almonds (about 3.5 g) can stand in for 3 cups of popcorn. If the bread and oats replace white bread or a refined cereal you already eat, count only the difference.",
           "Use one item at each meal: oats with berries at breakfast, beans in a lunch bowl or soup, broccoli at dinner, fruit or popcorn as a snack. For breakfast combinations, see [high-fiber breakfast](/high-fiber-breakfast)."
         ]
       }
     ],
     "calculatorCta": "Estimate a sample meal",
     "articleCta": "Estimate your mixed meal",
-    "updated": "2026-12-04",
+    "updated": "2026-12-18",
     "sources": [
       {
         "label": "USDA FoodData Central (SR Legacy)",
@@ -1249,136 +1250,64 @@
       }
     ],
     "dataTable": {
-      "caption": "Fiber in 20 common foods, by portion",
+      "caption": "One person's high-fiber week: what to buy and what it adds up to",
       "columns": [
-        "Food",
+        "Buy for the week",
         "Portion",
         "Fiber",
-        "Per 100 g"
+        "Per day"
       ],
       "rows": [
         [
-          "Navy beans, cooked",
-          "1 cup (182 g)",
-          "19.1 g",
-          "10.5 g"
+          "Canned chickpeas or beans",
+          "3 cans, drained (759 g)",
+          "48.6 g",
+          "6.9 g"
         ],
         [
-          "Split peas, cooked",
-          "1 cup (196 g)",
-          "16.3 g",
-          "8.3 g"
-        ],
-        [
-          "Lentils, cooked",
-          "1 cup (198 g)",
-          "15.6 g",
-          "7.9 g"
-        ],
-        [
-          "Black beans, cooked",
-          "1 cup (172 g)",
-          "15.0 g",
-          "8.7 g"
-        ],
-        [
-          "Kidney beans, cooked",
-          "1 cup (177 g)",
-          "11.3 g",
-          "6.4 g"
-        ],
-        [
-          "Chickpeas, canned, drained",
-          "1 cup (164 g)",
-          "10.5 g",
-          "6.4 g"
-        ],
-        [
-          "Avocado",
-          "1 medium (150 g)",
-          "10.1 g",
-          "6.7 g"
-        ],
-        [
-          "Edamame, prepared",
-          "1 cup (155 g)",
-          "8.1 g",
-          "5.2 g"
-        ],
-        [
-          "Raspberries",
-          "1 cup (123 g)",
-          "8.0 g",
-          "6.5 g"
-        ],
-        [
-          "Blackberries",
-          "1 cup (144 g)",
-          "7.6 g",
-          "5.3 g"
-        ],
-        [
-          "Psyllium husk",
-          "1 tbsp (9 g)",
-          "7.0 g",
-          "78 g"
-        ],
-        [
-          "Sweet potato, baked in skin",
-          "1 cup (200 g)",
-          "6.6 g",
-          "3.3 g"
-        ],
-        [
-          "Barley, pearled, cooked",
-          "1 cup (157 g)",
-          "6.0 g",
-          "3.8 g"
-        ],
-        [
-          "Quinoa, cooked",
-          "1 cup (185 g)",
-          "5.2 g",
-          "2.8 g"
-        ],
-        [
-          "Apple, with skin",
-          "1 medium (182 g)",
-          "4.4 g",
-          "2.4 g"
-        ],
-        [
-          "Oats, dry",
-          "1/2 cup (40 g)",
-          "4.2 g",
-          "10.6 g"
-        ],
-        [
-          "Chia seeds, dried",
-          "1 tbsp (12 g)",
-          "4.1 g",
-          "34.4 g"
-        ],
-        [
-          "Oatmeal, cooked",
-          "1 cup (234 g)",
-          "4.0 g",
+          "Frozen raspberries",
+          "2 cups (280 g)",
+          "12.0 g",
           "1.7 g"
         ],
         [
-          "Popcorn, air-popped",
-          "3 cups (24 g)",
-          "3.6 g",
-          "15.1 g"
+          "Chia seeds",
+          "7 tbsp (84 g)",
+          "28.9 g",
+          "4.1 g"
         ],
         [
-          "Almonds",
-          "1 oz (28 g)",
-          "3.5 g",
-          "12.5 g"
+          "Apples, medium",
+          "5 apples (910 g)",
+          "21.8 g",
+          "3.1 g"
+        ],
+        [
+          "Rolled oats",
+          "2 1/2 cups dry (200 g)",
+          "21.2 g",
+          "3.0 g"
+        ],
+        [
+          "Whole-wheat bread",
+          "7 slices (224 g)",
+          "13.4 g",
+          "1.9 g"
+        ],
+        [
+          "Frozen broccoli",
+          "12 oz bag (340 g)",
+          "10.2 g",
+          "1.5 g"
+        ],
+        [
+          "Popcorn, air-popped",
+          "12 cups (96 g)",
+          "14.5 g",
+          "2.1 g"
         ]
       ],
-      "note": "Fiber per portion = USDA fiber per 100 g × portion weight, rounded to 0.1 g. Sorted by fiber per portion."
+      "note": "Fiber = the week's total: USDA fiber per 100 g × weight bought (canned chickpeas, drained 6.4 g; frozen unsweetened raspberries 4.3 g; chia 34.4 g; apple with skin 2.4 g; dry oats 10.6 g; whole-wheat bread 6.0 g; frozen broccoli 3.0 g; air-popped popcorn 15.1 g). Per day = weekly total ÷ 7. All eight rows: about 171 g a week, 24.4 g a day."
     }
   }
 ]
