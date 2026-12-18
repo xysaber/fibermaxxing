@@ -323,10 +323,6 @@ export function SeoLandingPage() {
           {page.guideGroups.map((group, i) => (
             <CategoryPanel key={group.title} id={`group-${i}`} title={group.title} items={hubItems(group.items)} />
           ))}
-          <PhotoCredits
-            className="photo-credits hub-photo-credits"
-            photos={page.guideGroups.flatMap((g) => hubItems(g.items).flatMap((it) => (it.photo ? [it.photo] : [])))}
-          />
         </section>
       ) : null}
 
@@ -402,7 +398,16 @@ export function SeoLandingPage() {
       />
       </main>
 
-      <SiteFooter />
+      <SiteFooter
+        credits={
+          page.guideGroups?.length ? (
+            <PhotoCredits
+              className="photo-credits hub-photo-credits"
+              photos={page.guideGroups.flatMap((g) => hubItems(g.items).flatMap((it) => (it.photo ? [it.photo] : [])))}
+            />
+          ) : undefined
+        }
+      />
     </div>
   )
 }

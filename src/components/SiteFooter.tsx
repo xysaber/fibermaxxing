@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 
 const GUIDE_LINKS = [
@@ -12,7 +13,8 @@ const GUIDE_LINKS = [
 
 const YEAR = 2026
 
-export function SiteFooter() {
+/** `credits`: optional attribution line (e.g. photo credits) kept out of <main> so it isn't read as page content. */
+export function SiteFooter({ credits }: { credits?: ReactNode } = {}) {
   return (
     <footer className="footer">
       <div className="footer-top">
@@ -58,6 +60,7 @@ export function SiteFooter() {
           Food fiber values are approximate (USDA FoodData Central and curated staples) and are not a
           substitute for professional medical advice.
         </p>
+        {credits}
       </div>
     </footer>
   )
