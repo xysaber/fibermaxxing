@@ -57,7 +57,7 @@
 }
 
 @media (max-width: 960px) {
-  .app > .topbar {
+  .app > .topbar, .app > :where(main) > .topbar {
     gap: 8px;
   }
 
