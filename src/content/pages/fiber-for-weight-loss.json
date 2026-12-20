@@ -22,19 +22,19 @@
       "note": "Ann Intern Med, 2015"
     },
     {
-      "label": "Women 19–50",
-      "value": "25 g/day",
-      "note": "U.S. Adequate Intake"
+      "label": "Trial loss",
+      "value": "2–3 kg",
+      "note": "after 12 months, either diet"
     },
     {
-      "label": "Men 19–50",
-      "value": "38 g/day",
-      "note": "U.S. Adequate Intake"
+      "label": "Berries",
+      "value": "12.5 g",
+      "note": "fiber per 100 kcal"
     },
     {
-      "label": "By calories",
-      "value": "14 g",
-      "note": "per 1,000 kcal"
+      "label": "Almonds",
+      "value": "2.2 g",
+      "note": "fiber per 100 kcal"
     }
   ],
   "sections": [
@@ -56,13 +56,15 @@
       "heading": "Highest-fiber foods per calorie",
       "paragraphs": [
         "For a calorie deficit, fiber per 100 calories is a useful lens. Among the 50 foods on this site, the top ten by that measure are: [wheat bran](/fiber-in-wheat-bran) (19.8 g), [raspberries](/fiber-in-raspberries) (12.5 g), [blackberries](/fiber-in-blackberries) (12.3 g), [artichoke](/fiber-in-artichoke) (11.5 g), [kale](/fiber-in-kale) (11.1 g), [spinach](/fiber-in-spinach) (10.4 g), [broccoli](/fiber-in-broccoli) (9.4 g), [green beans](/fiber-in-green-beans) (9.1 g), [butternut squash](/fiber-in-butternut-squash) (8 g), [guava](/fiber-in-guava) (7.9 g).",
-        "Calorie-dense high-fiber foods still have a place. Nuts, seeds, avocado, and dried fruit have real fiber, but portions matter: [almonds](/fiber-in-almonds) (3.5 g, 1 oz (about 23 almonds)) comes with about 160 calories per ounce."
+        "Calorie-dense high-fiber foods still have a place. Nuts, seeds, avocado, and dried fruit have real fiber, but portions matter: [almonds](/fiber-in-almonds) (3.5 g, 1 oz, about 23 almonds) come with about 160 calories per ounce.",
+        "The gap is large. Getting 30 g of fiber from raspberries alone would take about 460 g (just under 4 cups) and roughly 240 calories. Getting it from almonds alone would take about 240 g and roughly 1,390 calories, close to a full day’s budget for many people trying to lose weight."
       ]
     },
     {
       "heading": "Building a high-fiber, lower-calorie day",
       "paragraphs": [
-        "Breakfast: oatmeal with berries and a spoon of chia or ground flax. Lunch: a big bowl of vegetables with half a cup of beans or lentils. Dinner: a palm of protein, two cups of cooked vegetables, and a modest serving of a whole grain. Snacks: fruit, raw vegetables with hummus, or air-popped popcorn.",
+        "Here is one way to reach the 30 g trial goal, counting only the fiber foods. Breakfast: 1 cup cooked oatmeal (about 4 g, 165 kcal) with 1 cup raspberries (8 g, 64 kcal). Lunch: half a cup of cooked lentils in soup or a salad (7.8 g, 115 kcal). Snack: 1 medium pear (5.5 g, about 100 kcal). Dinner: 1 cup chopped, cooked broccoli (5.1 g, 55 kcal) beside your protein.",
+        "That comes to about 30 g of fiber for roughly 500 calories. On a 1,500-calorie day, that leaves about 1,000 calories for protein, dairy, cooking oil, and everything else, which is why a fiber goal fits inside a deficit without much counting.",
         "Increase fiber gradually over two or three weeks and drink water with it. Jumping from 12 g to 40 g in a day is a reliable way to end up bloated."
       ]
     }
@@ -111,9 +113,9 @@
       "note": "fiber, fullness, and food sources"
     },
     {
-      "label": "Dietary Guidelines for Americans, 2020–2025 (USDA/HHS)",
-      "url": "https://www.dietaryguidelines.gov/sites/default/files/2020-12/Dietary_Guidelines_for_Americans_2020-2025.pdf",
-      "note": "fiber targets by age, sex, pregnancy and lactation (Appendix 1)"
+      "label": "National Academies, Dietary Reference Intakes for Energy, Carbohydrate, Fiber (2005)",
+      "url": "https://nap.nationalacademies.org/catalog/10490/dietary-reference-intakes-for-energy-carbohydrate-fiber-fat-fatty-acids-cholesterol-protein-and-amino-acids",
+      "note": "Adequate Intake for fiber by age, sex, pregnancy and lactation"
     },
     {
       "label": "Mayo Clinic, Dietary fiber: Essential for a healthy diet",
@@ -126,7 +128,7 @@
       "note": "fiber per 100 g behind every food figure on this page"
     }
   ],
-  "updated": "2026-11-25",
+  "updated": "2026-12-20",
   "kind": "audience",
   "publish": true,
   "layout": "bands",

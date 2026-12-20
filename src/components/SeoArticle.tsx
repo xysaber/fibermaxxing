@@ -22,9 +22,9 @@ type Props = {
   asideExtra?: ReactNode
 }
 
-/** [label](/slug) in a paragraph becomes an in-site anchor. Plain paragraphs stay text. */
+/** [label](/slug) or [label](/) in a paragraph becomes an in-site anchor. Plain paragraphs stay text. */
 function renderParagraph(text: string): ReactNode {
-  const re = /\[([^\]\n]+)\]\((\/[a-z0-9]+(?:-[a-z0-9]+)*)\)/g
+  const re = /\[([^\]\n]+)\]\((\/(?:[a-z0-9]+(?:-[a-z0-9]+)*)?)\)/g
   const nodes: ReactNode[] = []
   let last = 0
   let i = 0

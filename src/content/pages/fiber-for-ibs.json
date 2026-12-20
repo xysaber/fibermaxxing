@@ -62,7 +62,7 @@
       "heading": "How to add fiber without a flare",
       "paragraphs": [
         "NIDDK suggests adding fiber slowly, by 2 to 3 g a day, to reduce gas and bloating. Spread fiber across meals instead of one large high-fiber dinner, and drink water through the day.",
-        "Keep a simple log of what you ate and how you felt. The calculator on this page can total fiber per meal; a symptom note beside it makes patterns easier to spot over a couple of weeks."
+        "Keep a simple log of what you ate and how you felt. The [fiber calculator](/) can total fiber per meal; a symptom note beside it makes patterns easier to spot over a couple of weeks."
       ]
     }
   ],
@@ -120,7 +120,7 @@
       "note": "fiber per 100 g behind every food figure on this page"
     }
   ],
-  "updated": "2026-11-25",
+  "updated": "2026-12-20",
   "kind": "audience",
   "publish": true,
   "layout": "bands",
