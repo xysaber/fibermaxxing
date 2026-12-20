@@ -213,6 +213,17 @@
   color: var(--ink-soft);
 }
 
+/* At the end of the article, above Sources: a quiet note, not a warning box */
+.seo-callout--end {
+  margin: var(--space-6) 0 var(--space-5);
+  padding: var(--space-4) 0 0;
+  max-width: 46rem;
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  background: none;
+}
+
 /* Hub: food link groups stay two-up on phones so 50 cards are not one long column */
 .seo-hub-groups .guide-cards-strip {
   margin-bottom: var(--space-6);

@@ -211,7 +211,7 @@ export function SeoLandingPage() {
   const heroLede = page.intro?.[0]?.trim() || null
   const heroPhoto = page.kind === 'hub' ? undefined : foodPhotoFor(page.slug)
 
-  const wideHero = page.kind === 'hub' || facts.length > 4 || Boolean(page.callout)
+  const wideHero = page.kind === 'hub' || facts.length > 4
   const calcHref = calculatorHref(page.defaultMeal, page.slug)
   const calculatorJump = (
     <div className="hero-cta-row">
@@ -272,13 +272,6 @@ export function SeoLandingPage() {
           {page.updated ? <GuideByline updated={page.updated} /> : null}
 
           {heroLede ? <p className="lede">{heroLede}</p> : null}
-
-          {page.callout ? (
-            <aside className="seo-callout" role="note" aria-label={page.callout.title}>
-              <strong>{page.callout.title}</strong>
-              <p>{page.callout.text}</p>
-            </aside>
-          ) : null}
 
           {calculatorJump}
         </div>
@@ -374,6 +367,13 @@ export function SeoLandingPage() {
             after={
               <>
                 {faq}
+                {/* Safety note: kept on the page, out of the first screen (Saber 2026-12-19) */}
+                {page.callout ? (
+                  <aside className="seo-callout seo-callout--end" role="note" aria-label={page.callout.title}>
+                    <strong>{page.callout.title}</strong>
+                    <p>{page.callout.text}</p>
+                  </aside>
+                ) : null}
                 {sources}
               </>
             }
