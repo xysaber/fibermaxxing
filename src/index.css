@@ -4249,7 +4249,7 @@ body {
 }
 
 /* ---------- Header ---------- */
-.app > .topbar {
+.app > .topbar, .app > :where(main) > .topbar {
   position: relative;
   height: 72px;
   margin: 0;
@@ -4264,7 +4264,7 @@ body {
   clip-path: inset(0 -100vmax);
 }
 
-.app > .topbar {
+.app > .topbar, .app > :where(main) > .topbar {
   border-bottom: 1px solid transparent;
   border-image: linear-gradient(var(--line), var(--line)) 0 0 1 0 / 0 0 1px 0 / 0 100vmax 0 100vmax;
 }
@@ -4337,7 +4337,7 @@ body {
 }
 
 @media (max-width: 960px) {
-  .app > .topbar {
+  .app > .topbar, .app > :where(main) > .topbar {
     height: 60px;
   }
 
@@ -4404,7 +4404,7 @@ body {
 }
 
 /* ---------- Hero (home + guides) ---------- */
-.app > .hero {
+.app > .hero, .app > :where(main) > .hero {
   margin: 0;
   padding: 56px 0 64px;
   display: grid;
@@ -4413,7 +4413,7 @@ body {
   align-items: start;
 }
 
-.app > .hero > .hero-copy {
+.app > .hero > .hero-copy, .app > :where(main) > .hero > .hero-copy {
   display: flex;
   flex-direction: column;
   gap: 24px;
@@ -4430,7 +4430,7 @@ body {
   color: var(--leaf);
 }
 
-.app > .hero .hero-copy h1 {
+.app > .hero .hero-copy h1, .app > :where(main) > .hero .hero-copy h1 {
   margin: 0;
   max-width: none;
   font-family: var(--font-display);
@@ -4441,12 +4441,12 @@ body {
   color: var(--ink);
 }
 
-.app > .hero .hero-copy h1 em {
+.app > .hero .hero-copy h1 em, .app > :where(main) > .hero .hero-copy h1 em {
   color: inherit;
   font-weight: inherit;
 }
 
-.app > .hero .hero-copy .lede {
+.app > .hero .hero-copy .lede, .app > :where(main) > .hero .hero-copy .lede {
   margin: 0;
   max-width: none;
   font-size: 18px;
@@ -4454,7 +4454,7 @@ body {
   color: var(--ink-soft);
 }
 
-.app > .hero .hero-proof {
+.app > .hero .hero-proof, .app > :where(main) > .hero .hero-proof {
   margin: 0;
   padding: 0;
   list-style: none;
@@ -4465,14 +4465,14 @@ body {
   color: var(--ink);
 }
 
-.app > .hero .hero-proof li {
+.app > .hero .hero-proof li, .app > :where(main) > .hero .hero-proof li {
   display: flex;
   align-items: center;
   gap: 10px;
   padding: 0;
 }
 
-.app > .hero .hero-proof li::before {
+.app > .hero .hero-proof li::before, .app > :where(main) > .hero .hero-proof li::before {
   content: '';
   flex: none;
   width: 20px;
@@ -4485,14 +4485,14 @@ body {
   transform: none;
 }
 
-.app > .hero .hero-reviewed {
+.app > .hero .hero-reviewed, .app > :where(main) > .hero .hero-reviewed {
   margin: 0;
   font-size: 13px;
   color: var(--ink-faint);
 }
 
 /* ---------- Calculator card ---------- */
-.app > .hero > .panel-calc {
+.app > .hero > .panel-calc, .app > :where(main) > .hero > .panel-calc {
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: 20px;
@@ -4774,13 +4774,13 @@ body {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .app > .hero > .panel-calc {
+  .app > .hero > .panel-calc, .app > :where(main) > .hero > .panel-calc {
     padding: 20px;
   }
 }
 
 /* ---------- Results ---------- */
-.app > .hero > .results {
+.app > .hero > .results, .app > :where(main) > .hero > .results {
   grid-column: 1 / -1;
   margin: 8px 0 0;
   display: grid;
@@ -5046,30 +5046,32 @@ body {
 
 @media (max-width: 960px) {
   .app > .hero,
-  .app > .hero > .results {
+.app > :where(main) > .hero,
+.app > .hero > .results,
+.app > :where(main) > .hero > .results {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .app > .hero {
+  .app > .hero, .app > :where(main) > .hero {
     padding: 32px 0 40px;
   }
 
-  .app > .hero .hero-copy h1 {
+  .app > .hero .hero-copy h1, .app > :where(main) > .hero .hero-copy h1 {
     font-size: 40px;
   }
 }
 
 @media (max-width: 520px) {
-  .app > .hero .hero-copy {
+  .app > .hero .hero-copy, .app > :where(main) > .hero .hero-copy {
     gap: 16px;
     padding-top: 0;
   }
 
-  .app > .hero .hero-copy h1 {
+  .app > .hero .hero-copy h1, .app > :where(main) > .hero .hero-copy h1 {
     font-size: 34px;
   }
 
-  .app > .hero .hero-copy .lede {
+  .app > .hero .hero-copy .lede, .app > :where(main) > .hero .hero-copy .lede {
     font-size: 16px;
   }
 
@@ -5117,13 +5119,13 @@ body {
 }
 
 /* ---------- Foods ---------- */
-.app > .food-table-section {
+.app > .food-table-section, .app > :where(main) > .food-table-section {
   margin: 0;
   padding: 80px 0;
 }
 
 /* ---------- Guides band ---------- */
-.app > .guide-groups {
+.app > .guide-groups, .app > :where(main) > .guide-groups {
   margin: 0;
   padding: 80px 0;
 }
@@ -5184,7 +5186,7 @@ body {
 }
 
 /* ---------- Plan cards ---------- */
-.app > .plan-band {
+.app > .plan-band, .app > :where(main) > .plan-band {
   margin: 0;
   padding: 80px 0;
   display: grid;
@@ -5338,13 +5340,15 @@ body {
 }
 
 @media (max-width: 960px) {
-  .app > .plan-band {
+  .app > .plan-band, .app > :where(main) > .plan-band {
     grid-template-columns: minmax(0, 1fr);
     padding: 56px 0;
   }
 
   .app > .food-table-section,
-  .app > .guide-groups {
+.app > :where(main) > .food-table-section,
+.app > .guide-groups,
+.app > :where(main) > .guide-groups {
     padding: 56px 0;
   }
 
@@ -5366,11 +5370,11 @@ body {
 }
 
 /* ---------- How it works / FAQ spacing ---------- */
-.app > .method-strip {
+.app > .method-strip, .app > :where(main) > .method-strip {
   margin: 0;
 }
 
-.app > #faq {
+.app > #faq, .app > :where(main) > #faq {
   margin: 0 auto;
   padding: 80px 0;
   max-width: 880px;
@@ -5378,7 +5382,7 @@ body {
 }
 
 /* ---------- Footer (dark) ---------- */
-.app > .footer {
+.app > .footer, .app > :where(main) > .footer {
   margin: 0;
   padding: 56px 0 40px;
   border: 0;
@@ -5428,18 +5432,18 @@ body {
 }
 
 /* ---------- Guide pages ---------- */
-.app > .hero.seo-split {
+.app > .hero.seo-split, .app > :where(main) > .hero.seo-split {
   grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
   gap: 24px 48px;
   padding: 32px 0 48px;
 }
 
-.app > .hero.seo-split .hero-copy {
+.app > .hero.seo-split .hero-copy, .app > :where(main) > .hero.seo-split .hero-copy {
   gap: 20px;
   padding-top: 0;
 }
 
-.app > .hero.seo-split .breadcrumb {
+.app > .hero.seo-split .breadcrumb, .app > :where(main) > .hero.seo-split .breadcrumb {
   margin: 0;
   font-size: 14px;
   color: var(--ink-faint);
@@ -5448,13 +5452,13 @@ body {
   gap: 6px;
 }
 
-.app > .hero.seo-split .hero-copy h1 {
+.app > .hero.seo-split .hero-copy h1, .app > :where(main) > .hero.seo-split .hero-copy h1 {
   font-size: 48px;
   line-height: 1.06;
   max-width: none;
 }
 
-.app > .hero.seo-split .guide-byline {
+.app > .hero.seo-split .guide-byline, .app > :where(main) > .hero.seo-split .guide-byline {
   margin: 0;
   font-size: 14px;
   color: var(--ink-soft);
@@ -5550,22 +5554,24 @@ body {
   color: var(--ink-faint);
 }
 
-.app > .hero.seo-split .lede {
+.app > .hero.seo-split .lede, .app > :where(main) > .hero.seo-split .lede {
   font-size: 16px;
 }
 
 .app > .hero.seo-split .hero-method-link,
-.app > .hero.seo-split .hero-cta-row {
+.app > :where(main) > .hero.seo-split .hero-method-link,
+.app > .hero.seo-split .hero-cta-row,
+.app > :where(main) > .hero.seo-split .hero-cta-row {
   margin: 0;
 }
 
 @media (max-width: 960px) {
-  .app > .hero.seo-split {
+  .app > .hero.seo-split, .app > :where(main) > .hero.seo-split {
     grid-template-columns: minmax(0, 1fr);
     padding: 24px 0 40px;
   }
 
-  .app > .hero.seo-split .hero-copy h1 {
+  .app > .hero.seo-split .hero-copy h1, .app > :where(main) > .hero.seo-split .hero-copy h1 {
     font-size: 36px;
   }
 
@@ -5575,7 +5581,7 @@ body {
 }
 
 /* Guide body: article column + sidebar on the right */
-.app > .seo-article.seo-article-with-contents {
+.app > .seo-article.seo-article-with-contents, .app > :where(main) > .seo-article.seo-article-with-contents {
   margin: 0;
   padding: 16px 0 80px;
   display: grid;
@@ -5721,7 +5727,7 @@ body {
 }
 
 @media (max-width: 960px) {
-  .app > .seo-article.seo-article-with-contents {
+  .app > .seo-article.seo-article-with-contents, .app > :where(main) > .seo-article.seo-article-with-contents {
     grid-template-columns: minmax(0, 1fr);
     gap: 32px;
     padding-bottom: 56px;
@@ -5740,7 +5746,7 @@ body {
 }
 
 /* Keep reading band */
-.app > .guide-cards-strip {
+.app > .guide-cards-strip, .app > :where(main) > .guide-cards-strip {
   margin: 0;
   padding: 64px 0;
 }
@@ -5824,11 +5830,13 @@ body {
 /* ---------- Phone layout (matches board 04) ---------- */
 @media (max-width: 520px) {
   .app > .hero.hero-home .hero-kicker,
-  .app > .hero.hero-home .hero-proof {
+.app > :where(main) > .hero.hero-home .hero-kicker,
+.app > .hero.hero-home .hero-proof,
+.app > :where(main) > .hero.hero-home .hero-proof {
     display: none;
   }
 
-  .app > .hero.hero-home .hero-reviewed {
+  .app > .hero.hero-home .hero-reviewed, .app > :where(main) > .hero.hero-home .hero-reviewed {
     font-size: 12px;
   }
 
@@ -5869,7 +5877,7 @@ body {
     flex: none;
   }
 
-  .app > .hero > .panel-calc {
+  .app > .hero > .panel-calc, .app > :where(main) > .hero > .panel-calc {
     gap: 16px;
   }
 
@@ -5940,7 +5948,7 @@ body {
   }
 
   /* Plans */
-  .app > .plan-band {
+  .app > .plan-band, .app > :where(main) > .plan-band {
     gap: 16px;
   }
 
@@ -5959,11 +5967,13 @@ body {
   }
 
   .app > .method-strip,
-  .app > #faq {
+.app > :where(main) > .method-strip,
+.app > #faq,
+.app > :where(main) > #faq {
     padding: 48px 0;
   }
 
-  .app > .footer {
+  .app > .footer, .app > :where(main) > .footer {
     padding: 40px 0 32px;
   }
 
@@ -5975,7 +5985,7 @@ body {
 }
 
 /* ---------- About / legal ---------- */
-.app > .legal-page {
+.app > .legal-page, .app > :where(main) > .legal-page {
   margin: 0 auto;
   padding: 0 0 80px;
 }
@@ -6032,7 +6042,7 @@ body {
   }
 }
 
-.app > .seo-landing-hero {
+.app > .seo-landing-hero, .app > :where(main) > .seo-landing-hero {
   margin: 0;
   padding: 64px 0 80px;
   background: var(--paper);
@@ -6040,7 +6050,7 @@ body {
   clip-path: inset(0 -100vmax);
 }
 
-.app > .seo-landing-hero h1 {
+.app > .seo-landing-hero h1, .app > :where(main) > .seo-landing-hero h1 {
   margin: 0 0 12px;
   font-family: var(--font-display);
   font-size: 48px;
