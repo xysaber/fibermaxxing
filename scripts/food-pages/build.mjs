@@ -80,7 +80,9 @@ function tokens(text) {
         return `[${e.label}](${e.href}) (${e.text})`
       }
       const f = need(s)
-      return `[${f.name.replace(/^an? /, '')}](/${f.pageSlug}) (${fmt(f.primary.fiber)} g, ${f.primary.label})`
+      // Inner parentheses in a serving label ("baked (flesh)") would nest inside ours.
+      const label = f.primary.label.replace(/\s*\(([^)]*)\)/g, ', $1')
+      return `[${f.name.replace(/^an? /, '')}](/${f.pageSlug}) (${fmt(f.primary.fiber)} g, ${label})`
     })
     .replace(/\{\{top-density\}\}/g, () =>
       [...FOODS]

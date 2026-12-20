@@ -3,17 +3,17 @@
  * wording is deliberately conservative. Tokens: {{slug}} → "about X g per <portion>",
  * {{link:slug}} → markdown link to that food page with its number.
  */
-const UPDATED = '2026-11-25'
+const UPDATED = '2026-12-20'
 
 const MAYO = {
   label: 'Mayo Clinic, Dietary fiber: Essential for a healthy diet',
   url: 'https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/fiber/art-20043983',
   note: 'increase fiber gradually and drink enough water',
 }
-const DGA = {
-  label: 'Dietary Guidelines for Americans, 2020–2025 (USDA/HHS)',
-  url: 'https://www.dietaryguidelines.gov/sites/default/files/2020-12/Dietary_Guidelines_for_Americans_2020-2025.pdf',
-  note: 'fiber targets by age, sex, pregnancy and lactation (Appendix 1)',
+const DRI = {
+  label: 'National Academies, Dietary Reference Intakes for Energy, Carbohydrate, Fiber (2005)',
+  url: 'https://nap.nationalacademies.org/catalog/10490/dietary-reference-intakes-for-energy-carbohydrate-fiber-fat-fatty-acids-cholesterol-protein-and-amino-acids',
+  note: 'Adequate Intake for fiber by age, sex, pregnancy and lactation',
 }
 const FDC = {
   label: 'USDA FoodData Central (SR Legacy)',
@@ -58,15 +58,16 @@ export const AUDIENCE = [
         heading: 'How much fiber to aim for',
         paragraphs: [
           'The U.S. Adequate Intake is 25 g a day for women and 38 g for men aged 19–50, a little lower after 50. It is also expressed as 14 g per 1,000 calories. If you are eating around 1,400 calories a day, the calorie-based figure is about 20 g, which is a more realistic first goal for many people on a GLP-1.',
-          'The calculator on this page has a “by calories” option under More options. Enter what you ate yesterday to see where you are now, then build up by a few grams every few days rather than all at once.',
+          'To see where you are now, enter what you ate yesterday in the [fiber calculator](/) and pick “By calories” under More options. Then build up by a few grams every few days rather than all at once.',
         ],
       },
       {
         heading: 'Fiber-dense foods for small appetites',
         paragraphs: [
           'When every bite counts, choose foods with a lot of fiber for their size and calories. Berries are a good start: {{link:raspberries}} and {{link:blackberries}}. Cooked vegetables pack more fiber per cup than raw salads: {{link:broccoli}}, {{link:spinach}}.',
-          'Seeds add fiber in a spoonful: {{link:chia-seeds}} or ground {{link:flaxseed}} stirred into yogurt. Legumes are the strongest single foods, so even a quarter or half cup helps: {{link:lentils}}, {{link:black-beans}}.',
+          'Seeds add fiber in a spoonful: {{link:chia-seeds}} or {{link:flaxseed}} stirred into yogurt. Legumes are the strongest single foods, so even a quarter or half cup helps: {{link:lentils}}, {{link:black-beans}}.',
           'Some people find liquids or soft foods easier when full quickly. A small smoothie with berries, Greek yogurt, and a tablespoon of chia, or a cup of lentil soup, can be easier than a large salad.',
+          'A small-appetite day can still reach about 20 g with three modest portions. Breakfast: Greek yogurt with half a cup of raspberries (4 g) and 1 tablespoon of chia (4.1 g). Lunch: half a cup of cooked lentils in soup (7.8 g). Dinner: 1 cup of chopped, cooked broccoli next to your protein (5.1 g). That is about 21 g, in line with the calorie-based goal above, without one large high-fiber meal.',
         ],
       },
       {
@@ -123,7 +124,7 @@ export const AUDIENCE = [
         url: 'https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/eating-diet-nutrition',
         note: 'fiber, fluids, and adding fiber gradually',
       },
-      DGA,
+      DRI,
       MAYO,
       FDC,
     ],
@@ -148,9 +149,9 @@ export const AUDIENCE = [
     },
     facts: [
       { label: 'Trial goal', value: '30 g/day', note: 'Ann Intern Med, 2015' },
-      { label: 'Women 19–50', value: '25 g/day', note: 'U.S. Adequate Intake' },
-      { label: 'Men 19–50', value: '38 g/day', note: 'U.S. Adequate Intake' },
-      { label: 'By calories', value: '14 g', note: 'per 1,000 kcal' },
+      { label: 'Trial loss', value: '2–3 kg', note: 'after 12 months, either diet' },
+      { label: 'Berries', value: '12.5 g', note: 'fiber per 100 kcal' },
+      { label: 'Almonds', value: '2.2 g', note: 'fiber per 100 kcal' },
     ],
     sections: [
       {
@@ -171,13 +172,15 @@ export const AUDIENCE = [
         heading: 'Highest-fiber foods per calorie',
         paragraphs: [
           'For a calorie deficit, fiber per 100 calories is a useful lens. Among the 50 foods on this site, the top ten by that measure are: {{top-density}}.',
-          'Calorie-dense high-fiber foods still have a place. Nuts, seeds, avocado, and dried fruit have real fiber, but portions matter: {{link:almonds}} comes with about 160 calories per ounce.',
+          'Calorie-dense high-fiber foods still have a place. Nuts, seeds, avocado, and dried fruit have real fiber, but portions matter: {{link:almonds}} come with about 160 calories per ounce.',
+          'The gap is large. Getting 30 g of fiber from raspberries alone would take about 460 g (just under 4 cups) and roughly 240 calories. Getting it from almonds alone would take about 240 g and roughly 1,390 calories, close to a full day’s budget for many people trying to lose weight.',
         ],
       },
       {
         heading: 'Building a high-fiber, lower-calorie day',
         paragraphs: [
-          'Breakfast: oatmeal with berries and a spoon of chia or ground flax. Lunch: a big bowl of vegetables with half a cup of beans or lentils. Dinner: a palm of protein, two cups of cooked vegetables, and a modest serving of a whole grain. Snacks: fruit, raw vegetables with hummus, or air-popped popcorn.',
+          'Here is one way to reach the 30 g trial goal, counting only the fiber foods. Breakfast: 1 cup cooked oatmeal (about 4 g, 165 kcal) with 1 cup raspberries (8 g, 64 kcal). Lunch: half a cup of cooked lentils in soup or a salad (7.8 g, 115 kcal). Snack: 1 medium pear (5.5 g, about 100 kcal). Dinner: 1 cup chopped, cooked broccoli (5.1 g, 55 kcal) beside your protein.',
+          'That comes to about 30 g of fiber for roughly 500 calories. On a 1,500-calorie day, that leaves about 1,000 calories for protein, dairy, cooking oil, and everything else, which is why a fiber goal fits inside a deficit without much counting.',
           'Increase fiber gradually over two or three weeks and drink water with it. Jumping from 12 g to 40 g in a day is a reliable way to end up bloated.',
         ],
       },
@@ -221,7 +224,7 @@ export const AUDIENCE = [
         url: 'https://nutritionsource.hsph.harvard.edu/carbohydrates/fiber/',
         note: 'fiber, fullness, and food sources',
       },
-      DGA,
+      DRI,
       MAYO,
       FDC,
     ],
@@ -275,7 +278,7 @@ export const AUDIENCE = [
         heading: 'How to add fiber without a flare',
         paragraphs: [
           'NIDDK suggests adding fiber slowly, by 2 to 3 g a day, to reduce gas and bloating. Spread fiber across meals instead of one large high-fiber dinner, and drink water through the day.',
-          'Keep a simple log of what you ate and how you felt. The calculator on this page can total fiber per meal; a symptom note beside it makes patterns easier to spot over a couple of weeks.',
+          'Keep a simple log of what you ate and how you felt. The [fiber calculator](/) can total fiber per meal; a symptom note beside it makes patterns easier to spot over a couple of weeks.',
         ],
       },
     ],
@@ -354,8 +357,8 @@ export const AUDIENCE = [
       {
         heading: 'Why the target is higher',
         paragraphs: [
-          'U.S. fiber targets are based on 14 g per 1,000 calories. Energy needs rise in pregnancy, especially in the second and third trimesters, so the Adequate Intake rises to 28 g a day, and 29 g while breastfeeding. The Dietary Guidelines for Americans list these values for ages 14 to 50.',
-          'The calculator on this page includes pregnancy and breastfeeding targets under More options.',
+          'U.S. fiber targets are based on 14 g per 1,000 calories. Energy needs rise in pregnancy, especially in the second and third trimesters, so the Adequate Intake rises to 28 g a day, and 29 g while breastfeeding. These Adequate Intakes come from the National Academies and apply from age 14 to 50.',
+          'The [fiber calculator](/) includes pregnancy and breastfeeding targets under More options.',
         ],
       },
       {
@@ -369,7 +372,7 @@ export const AUDIENCE = [
         heading: 'Easy high-fiber foods in pregnancy',
         paragraphs: [
           'Fruit you can eat without much prep helps on low-energy days: {{link:pear}}, {{link:raspberries}}, and {{link:kiwi}}. Two kiwifruit a day and a few {{link:prunes}} are traditional options; studies in non-pregnant adults found both helped constipation.',
-          'For meals: {{link:lentils}} in soup, {{link:black-beans}} in a bowl, {{link:sweet-potato}} or {{link:potato}} with the skin, and whole grains like {{link:barley}} or whole wheat bread.',
+          'For meals: {{link:lentils}} in soup, {{link:black-beans}} in a bowl, {{link:sweet-potato}} or a {{link:potato}}, and whole grains like {{link:barley}} or whole wheat bread.',
           'During nausea in early pregnancy, plain whole-grain crackers, toast, or oatmeal may be easier than beans or raw vegetables. Do what you can and build up as appetite returns.',
         ],
       },
@@ -414,7 +417,7 @@ export const AUDIENCE = [
         url: 'https://www.acog.org/womens-health/faqs/nutrition-during-pregnancy',
         note: 'healthy eating and food safety in pregnancy',
       },
-      DGA,
+      DRI,
       {
         label: 'NIDDK, Eating, Diet, & Nutrition for Constipation',
         url: 'https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/eating-diet-nutrition',
