@@ -215,7 +215,7 @@
 
 /* At the end of the article, above Sources: a quiet note, not a warning box */
 .seo-callout--end {
-  margin: var(--space-6) 0 var(--space-5);
+  margin: 0;
   padding: var(--space-4) 0 0;
   max-width: 46rem;
   border: 0;
