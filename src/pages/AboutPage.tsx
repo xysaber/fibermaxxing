@@ -12,7 +12,7 @@ export const ABOUT_META = {
   title: 'About GetFibermaxxing & Editorial Standards',
   description:
     'Who runs GetFibermaxxing, where the fiber numbers come from (USDA FoodData Central), how guides are reviewed, and what this site is not.',
-  updated: '2026-11-24',
+  updated: '2026-12-20',
 }
 
 export function AboutPage() {
@@ -99,6 +99,28 @@ export function AboutPage() {
             The site does not currently carry ads or affiliate links. If we add them, they will be
             labeled on the page, and they will not change the fiber numbers or which foods we list.
           </p>
+
+          <h2 id="updates">Corrections and updates</h2>
+          <p>Recent changes to the guides, newest first:</p>
+          <ul>
+            <li>
+              <strong>December 20, 2026.</strong> Added worked example days with gram counts to the
+              GLP-1, weight-loss, IBS and pregnancy guides. Removed outdated lines that pointed to a
+              calculator no longer on those pages. Daily targets now cite the National Academies
+              Dietary Reference Intakes directly.
+            </li>
+            <li>
+              <strong>December 17, 2026.</strong> Replaced the food table on{' '}
+              <Link to="/fibermaxxing-foods">Fibermaxxing foods</Link> with a one-week shopping list,
+              so it no longer repeats the <Link to="/fiber-in-foods">50-food table</Link>. Fixed a
+              stated range that did not match its own example.
+            </li>
+            <li>
+              <strong>December 4, 2026.</strong> Rewrote the seven core guides. Fixed smoothie totals
+              that did not match their ingredient tables, filled in missing oatmeal rows, and removed
+              repeated content between guides.
+            </li>
+          </ul>
 
           <h2>Contact and corrections</h2>
           <p>

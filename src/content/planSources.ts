@@ -7,7 +7,6 @@ export const PLAN_SOURCES: { topic: string; items: { label: string; url: string 
     topic: 'Daily target (about 14 g per 1,000 kcal; 25 g women, 38 g men aged 19–50)',
     items: [
       { label: 'National Academies, Dietary Reference Intakes for Energy, Carbohydrate, Fiber (2005)', url: 'https://nap.nationalacademies.org/catalog/10490/dietary-reference-intakes-for-energy-carbohydrate-fiber-fat-fatty-acids-cholesterol-protein-and-amino-acids' },
-      { label: 'Dietary Guidelines for Americans, 2020–2025 (USDA/HHS)', url: 'https://www.dietaryguidelines.gov/sites/default/files/2020-12/Dietary_Guidelines_for_Americans_2020-2025.pdf' },
     ],
   },
   {

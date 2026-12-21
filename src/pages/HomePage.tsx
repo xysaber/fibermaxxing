@@ -55,7 +55,7 @@ export function HomePage() {
               </div>
               <div>
                 <dt>Adult targets by age and sex</dt>
-                <dd>25–38 g</dd>
+                <dd>21–38 g</dd>
               </div>
               <div>
                 <dt>No account needed</dt>
@@ -63,7 +63,7 @@ export function HomePage() {
               </div>
             </dl>
             <p className="hero-reviewed">
-              Updated November 24, 2026 · <a href="#method">Method and sources</a> ·{' '}
+              Updated December 20, 2026 · <a href="#method">Method and sources</a> ·{' '}
               <Link to="/about">Editorial standards</Link>
             </p>
           </div>
