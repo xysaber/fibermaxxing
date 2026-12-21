@@ -45,16 +45,16 @@ export function AboutPage() {
 
           <h2 id="editor">Who runs it</h2>
           <p>
-            GetFibermaxxing is built and run by <strong>Mira Xin</strong>, an independent developer.
-            There is no company, investor or food brand behind the site. Mira built the calculator and
-            its food-matching on USDA FoodData Central, and writes and edits every guide.
+            GetFibermaxxing is built and run by <strong>Mira Xin</strong>, an independent developer who
+            maintains the calculator’s food database and writes and edits every guide. Because the
+            site is independent, no food brand pays for placement, and rankings follow the data alone.
           </p>
           <p>
-            Mira is not a dietitian or clinician, so the guides do not give personal medical advice.
-            Instead, each gram figure is checked against USDA FoodData Central, each target against the
-            National Academies reference values, and the sources are listed on the page. The review
-            date changes whenever a figure does, and the{' '}
-            <a href="#updates">corrections list</a> below records what changed.
+            Every number on the site can be traced: gram figures come from USDA FoodData Central,
+            daily targets from the National Academies Dietary Reference Intakes, and each guide lists
+            its sources and the date it was last reviewed. When a figure changes, the review date
+            changes with it, and the <a href="#updates">corrections list</a> below records what
+            changed and when.
           </p>
 
           <h2>Where the numbers come from</h2>
