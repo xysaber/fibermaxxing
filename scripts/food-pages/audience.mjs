@@ -272,6 +272,7 @@ export const AUDIENCE = [
         paragraphs: [
           'Monash lists several fiber sources as low-FODMAP at standard servings, including oats, quinoa, brown rice, chia seeds, green kiwifruit, oranges, strawberries, blueberries, carrots, and spinach. On this site: {{link:quinoa}}, {{link:kiwi}}, {{link:carrots}}, {{link:spinach}}.',
           'Canned, rinsed lentils and chickpeas are lower in FODMAPs than beans cooked from dry, because some of the fermentable carbohydrates move into the canning liquid. Small servings are often tolerated. Serving size matters: check the Monash app for current thresholds, since they are updated as foods are retested.',
+          'Here is how those foods add up across one day, using small portions commonly listed as low-FODMAP serves (confirm each in the Monash app). Breakfast: half a cup of dry oats, cooked (4.2 g), with 1 tablespoon of chia (4.1 g) and 2 green kiwifruit (4.1 g). Lunch: 1 cup of cooked quinoa (5.2 g) with a medium carrot (1.7 g). Dinner: a quarter cup of canned, rinsed chickpeas (2.6 g), and an orange for dessert (3.1 g). That is about 25 g, spread over three meals instead of one large bean dish. If you eat far less fiber today, work toward a day like this over a few weeks.',
         ],
       },
       {
@@ -374,6 +375,7 @@ export const AUDIENCE = [
           'Fruit you can eat without much prep helps on low-energy days: {{link:pear}}, {{link:raspberries}}, and {{link:kiwi}}. Two kiwifruit a day and a few {{link:prunes}} are traditional options; studies in non-pregnant adults found both helped constipation.',
           'For meals: {{link:lentils}} in soup, {{link:black-beans}} in a bowl, {{link:sweet-potato}} or a {{link:potato}}, and whole grains like {{link:barley}} or whole wheat bread.',
           'During nausea in early pregnancy, plain whole-grain crackers, toast, or oatmeal may be easier than beans or raw vegetables. Do what you can and build up as appetite returns.',
+          'Put together, a 28 g day can be ordinary food. Breakfast: 1 cup of cooked oatmeal (4 g) with half a cup of raspberries (4 g). Snack: a medium pear (5.5 g). Lunch: half a cup of cooked lentils in soup (7.8 g) with 2 slices of whole wheat bread (3.8 g). Dinner: a medium baked potato with the skin (3.8 g) beside your usual protein. That is about 29 g, just over the pregnancy target, with no supplement.',
         ],
       },
       {
