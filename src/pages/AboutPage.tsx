@@ -12,7 +12,7 @@ export const ABOUT_META = {
   title: 'About GetFibermaxxing & Editorial Standards',
   description:
     'Who runs GetFibermaxxing, where the fiber numbers come from (USDA FoodData Central), how guides are reviewed, and what this site is not.',
-  updated: '2026-11-24',
+  updated: '2026-12-20',
 }
 
 export function AboutPage() {
@@ -45,10 +45,16 @@ export function AboutPage() {
 
           <h2 id="editor">Who runs it</h2>
           <p>
-            GetFibermaxxing was founded by <strong>Mira Xin</strong>, who writes and edits every guide.
-            Mira checks each gram figure against USDA FoodData Central, lists the sources on the page,
-            and updates the review date when anything changes. Guides stick to published reference
-            data and say so when a number is an estimate.
+            GetFibermaxxing is built and run by <strong>Mira Xin</strong>, an independent developer who
+            maintains the calculator’s food database and writes and edits every guide. Because the
+            site is independent, no food brand pays for placement, and rankings follow the data alone.
+          </p>
+          <p>
+            Every number on the site can be traced: gram figures come from USDA FoodData Central,
+            daily targets from the National Academies Dietary Reference Intakes, and each guide lists
+            its sources and the date it was last reviewed. When a figure changes, the review date
+            changes with it, and the <a href="#updates">corrections list</a> below records what
+            changed and when.
           </p>
 
           <h2>Where the numbers come from</h2>
@@ -99,6 +105,28 @@ export function AboutPage() {
             The site does not currently carry ads or affiliate links. If we add them, they will be
             labeled on the page, and they will not change the fiber numbers or which foods we list.
           </p>
+
+          <h2 id="updates">Corrections and updates</h2>
+          <p>Recent changes to the guides, newest first:</p>
+          <ul>
+            <li>
+              <strong>December 20, 2026.</strong> Added worked example days with gram counts to the
+              GLP-1, weight-loss, IBS and pregnancy guides. Removed outdated lines that pointed to a
+              calculator no longer on those pages. Daily targets now cite the National Academies
+              Dietary Reference Intakes directly.
+            </li>
+            <li>
+              <strong>December 17, 2026.</strong> Replaced the food table on{' '}
+              <Link to="/fibermaxxing-foods">Fibermaxxing foods</Link> with a one-week shopping list,
+              so it no longer repeats the <Link to="/fiber-in-foods">50-food table</Link>. Fixed a
+              stated range that did not match its own example.
+            </li>
+            <li>
+              <strong>December 4, 2026.</strong> Rewrote the seven core guides. Fixed smoothie totals
+              that did not match their ingredient tables, filled in missing oatmeal rows, and removed
+              repeated content between guides.
+            </li>
+          </ul>
 
           <h2>Contact and corrections</h2>
           <p>

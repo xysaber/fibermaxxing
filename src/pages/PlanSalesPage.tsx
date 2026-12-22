@@ -219,7 +219,7 @@ export function PlanSalesPage() {
       <section className="pl-section">
         <div className="pl-section-head">
           <h2>One plan, three versions</h2>
-          <p>Pick a version when you open the plan. You can switch any time; the menus and weekly goals change with it.</p>
+          <p>Most free 30-day menus give everyone the same days. This plan starts from how much fiber you eat now and steps up each week, and every gram count can be checked in the free calculator. Pick a version when you open the plan. You can switch any time; the menus and weekly goals change with it.</p>
         </div>
         <div className="pl-grid3">
           {VERSIONS.map((v) => (
