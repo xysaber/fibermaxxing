@@ -16,6 +16,8 @@ type Props = {
   path?: string
   faqs?: FaqItem[]
   noindex?: boolean
+  /** Keep the page out of Google only; other engines still index it. */
+  googleNoindex?: boolean
 }
 
 function setMeta(attr: 'name' | 'property', key: string, content: string) {
@@ -55,6 +57,7 @@ export function DocumentMeta({
   path = '/',
   faqs,
   noindex = false,
+  googleNoindex = false,
 }: Props) {
   useEffect(() => {
     const url = absoluteUrl(path)
@@ -63,6 +66,8 @@ export function DocumentMeta({
     document.title = title
     setMeta('name', 'description', description)
     setMeta('name', 'robots', noindex ? 'noindex, follow' : 'index, follow')
+    if (googleNoindex) setMeta('name', 'googlebot', 'noindex, follow')
+    else document.head.querySelector('meta[name="googlebot"]')?.remove()
     setCanonical(url)
     setMeta('property', 'og:type', 'website')
     setMeta('property', 'og:url', url)
@@ -102,7 +107,7 @@ export function DocumentMeta({
     } else {
       document.getElementById(PAGE_JSON_LD_ID)?.remove()
     }
-  }, [title, description, path, faqs, noindex])
+  }, [title, description, path, faqs, noindex, googleNoindex])
 
   return null
 }

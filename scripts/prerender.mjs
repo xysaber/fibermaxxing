@@ -6,7 +6,7 @@ import { createServer } from 'vite'
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { inSitemap, isNoindex } from './sitemap-scope.mjs'
+import { inSitemap, isGoogleNoindex } from './sitemap-scope.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const dist = join(root, 'dist')
@@ -52,7 +52,7 @@ function articleLd(page, url) {
   }
 }
 
-function injectHead(html, { title, description, path, faqs, noindex = false, article }) {
+function injectHead(html, { title, description, path, faqs, noindex = false, googleNoindex = false, article }) {
   const url = path === '/' ? `${siteUrl}/` : `${siteUrl}${path}`
   const ogImage = `${siteUrl}/og.png`
   const faqLd =
@@ -112,7 +112,9 @@ function injectHead(html, { title, description, path, faqs, noindex = false, art
 
   const robots = noindex
     ? `<meta name="robots" content="noindex, follow" />`
-    : `<meta name="robots" content="index, follow" />`
+    : `<meta name="robots" content="index, follow" />${
+        googleNoindex ? '\n    <meta name="googlebot" content="noindex, follow" />' : ''
+      }`
   out = out.replace(/<meta\s+name="robots"\s+content="[^"]*"\s*\/>/, robots)
 
   if (!out.includes('property="og:image"')) {
@@ -168,7 +170,7 @@ for (const page of pages) {
     path: `/${page.slug}`,
     faqs: FAQ_SCHEMA_SLUGS.has(page.slug) ? page.faqs : [],
     article: page.updated ? page : undefined,
-    noindex: isNoindex(page.slug),
+    googleNoindex: isGoogleNoindex(page.slug),
   }).replace('<div id="root"></div>', `<div id="root">${renderPage(`/${page.slug}`)}</div>`)
   writePageHtml(page.slug, html)
   console.log('prerender', `/${page.slug}`)

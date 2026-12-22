@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
-import { inSitemap, isFoodPage } from './sitemap-scope.mjs'
+import { inSitemap, isGoogleNoindex } from './sitemap-scope.mjs'
 
 function parseJsonLd(html) {
   return [...html.matchAll(/<script type="application\/ld\+json"[^>]*>(.*?)<\/script>/g)].map((m) =>
@@ -87,14 +87,16 @@ assert.doesNotMatch(sitemap, /my-plan|30-day-plan-thanks|7-day-plan/)
   console.log('Static HTML verified: about')
 }
 {
-  const food = pages.filter((p) => isFoodPage(p.slug))
+  const food = pages.filter((p) => isGoogleNoindex(p.slug))
   assert.equal(food.length, 50, 'food pages: 50')
   for (const page of pages) {
     const html = readFileSync(`dist/${page.slug}.html`, 'utf8')
-    const robots = isFoodPage(page.slug) ? 'noindex, follow' : 'index, follow'
-    assert.match(html, new RegExp(`<meta name="robots" content="${robots}"`), `${page.slug}: robots ${robots}`)
+    assert.match(html, /<meta name="robots" content="index, follow"/, `${page.slug}: robots index`)
+    const googlebot = html.match(/<meta name="googlebot" content="[^"]*"/g) || []
+    const expected = isGoogleNoindex(page.slug) ? ['<meta name="googlebot" content="noindex, follow"'] : []
+    assert.deepEqual(googlebot, expected, `${page.slug}: googlebot`)
   }
-  console.log('Static HTML verified: robots (50 food pages noindex, others index)')
+  console.log('Static HTML verified: robots (all guides index; 50 food pages noindex for Google only)')
 }
 for (const page of pages) {
   if (!page.sources?.length) continue
