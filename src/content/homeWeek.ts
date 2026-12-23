@@ -62,10 +62,10 @@ export const HOME_WEEK: WeekDay[] = [
     day: 'Day 6',
     subject: 'Go slow and drink water',
     adds: '',
-    heading: 'Comfort check',
+    heading: 'Spread it out',
     move: 'Spread today’s fiber across meals, and drink water through the day.',
-    why: 'Some gas is common when you add fiber quickly. If something feels off, stay at today’s level for a few days.',
-    tip: 'One huge high-fiber bowl is harder on your gut than the same fiber over three meals.',
+    why: 'Fiber is easier to keep up when every meal carries some. If this week feels fast, stay at today’s level for a few days.',
+    tip: 'One huge high-fiber bowl is harder to repeat than the same fiber over three meals.',
   },
   {
     day: 'Day 7',

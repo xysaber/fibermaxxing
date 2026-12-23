@@ -14,7 +14,7 @@ export function FirstWeek() {
           <br />
           one email at a time.
         </h2>
-        <p className="hv-intro">One small change each morning, sized so your gut keeps up. Tap a day to read it.</p>
+        <p className="hv-intro">One small change each morning, with the grams it adds. Tap a day to read it.</p>
       </div>
       <div className="hv-week-grid">
         <div className="hv-week-days" role="tablist" aria-label="Starter plan days">

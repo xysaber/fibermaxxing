@@ -56,7 +56,7 @@
       },
       {
         "q": "Can you eat too much fiber?",
-        "a": "There is no set upper limit from food, but jumping up quickly causes gas and bloating. Very high intakes from supplements can also interfere with some medicines."
+        "a": "The National Academies did not set an upper limit for fiber. There is no need to aim past your standard target, and the optional stretch goal in our calculator stops at 50 g."
       },
       {
         "q": "Why does the target drop after 50?",
@@ -81,7 +81,7 @@
       {
         "heading": "Where the numbers come from",
         "paragraphs": [
-          "The U.S. targets are Adequate Intakes set by the National Academies in 2005. They are based on 14 g of fiber for every 1,000 calories, the amount linked with lower heart-disease risk in the studies the panel reviewed.",
+          "The U.S. targets are Adequate Intakes set by the National Academies in 2005. They are based on 14 g of fiber for every 1,000 calories.",
           "That is why men’s targets are higher and why targets drop after 50: they follow typical calorie needs. If you eat about 1,600 calories a day, 14 g per 1,000 works out to about 22 g; at 2,000 calories, 28 g; at 2,600 calories, about 36 g.",
           "The 28 g Daily Value on Nutrition Facts labels is a single number for comparing products. It is not your personal target."
         ]
@@ -96,8 +96,8 @@
       {
         "heading": "How fast to increase",
         "paragraphs": [
-          "Raising fiber quickly can cause gas, bloating, and cramps. NIDDK suggests adding it gradually, and many dietitians suggest a few grams a day or a few more grams each week, with more water as intake rises.",
-          "Some people are told to limit fiber, for example during a Crohn’s flare, after some bowel surgeries, or with gastroparesis. Follow your clinician’s advice in those cases. For pregnancy, IBS, or GLP-1 medicines, see [fiber during pregnancy](/fiber-during-pregnancy), [fiber for IBS](/fiber-for-ibs), and [fiber on GLP-1](/fiber-on-glp-1)."
+          "A steady pace is easier to keep than a big jump. Our [30-day plan](/30-day-plan) steps up about 5 g a week: from 15 g a day, that reaches 25 g in two weeks.",
+          "In food terms, 5 g is about one medium pear (5.5 g) or a little over half a cup of raspberries (4 g per half cup). Add one item like that, keep it for a week, then add the next."
         ]
       },
       {
@@ -109,7 +109,7 @@
     ],
     "calculatorCta": "Estimate your daily intake",
     "articleCta": "Estimate your day in the calculator",
-    "updated": "2026-12-04",
+    "updated": "2026-12-22",
     "sources": [
       {
         "label": "National Academies, Dietary Reference Intakes for Energy, Carbohydrate, Fiber (2005)",
@@ -122,24 +122,9 @@
         "note": "dietary fiber is a nutrient most U.S. adults under-consume"
       },
       {
-        "label": "Reynolds et al., Carbohydrate quality and human health, The Lancet (2019)",
-        "url": "https://doi.org/10.1016/S0140-6736(18)31809-9",
-        "note": "meta-analyses linking 25–29 g/day with lower disease risk"
-      },
-      {
         "label": "USDA FoodData Central (SR Legacy)",
         "url": "https://fdc.nal.usda.gov/",
         "note": "fiber per 100 g behind every food figure on this page"
-      },
-      {
-        "label": "Mayo Clinic, Dietary fiber: Essential for a healthy diet",
-        "url": "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/fiber/art-20043983",
-        "note": "increase fiber gradually and drink enough water"
-      },
-      {
-        "label": "NIDDK, Eating, Diet, & Nutrition for Constipation",
-        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/eating-diet-nutrition",
-        "note": "add fiber gradually"
       }
     ],
     "dataTable": {
@@ -249,9 +234,9 @@
       {
         "heading": "Oats and soluble fiber (beta-glucan)",
         "paragraphs": [
-          "Much of the fiber in oats is beta-glucan, a soluble fiber that thickens into a gel. It is the reason oatmeal turns creamy, and it is the basis of an FDA-authorized heart-health claim: 3 g a day of beta-glucan from whole-oat foods, as part of a diet low in saturated fat and cholesterol, may reduce the risk of heart disease.",
-          "The FDA rule treats rolled oats as at least 4% beta-glucan by dry weight. Half a cup of dry oats (40 g) therefore gives roughly 1.6 g, so reaching 3 g from oats alone takes about two such servings a day, or oats plus oat bran.",
-          "Soluble fiber also tends to be gentler than coarse wheat bran when you are raising your intake, which makes oatmeal a common first step."
+          "Much of the fiber in oats is beta-glucan, a soluble fiber that thickens into a gel. It is the reason oatmeal turns creamy as it cooks.",
+          "USDA’s standard entries list total fiber only, so the figures on this page do not split soluble from insoluble fiber.",
+          "Oat bran cooks up thicker than rolled oats for the same reason: it has more fiber in each spoonful."
         ]
       },
       {
@@ -259,7 +244,7 @@
         "paragraphs": [
           "The oats are only part of the bowl. A cup of raspberries adds about 8 g, a medium pear about 5.5 g, and a tablespoon of ground flaxseed about 1.9 g. Blueberries are lower: about 1.8 g per half cup.",
           "Example: 1 cup cooked oatmeal, 1 cup raspberries, and 1 tablespoon ground flaxseed come to about 14 g, more than half of a 25 g day. For other breakfast ideas, see [high-fiber breakfast](/high-fiber-breakfast); for seeds, see [chia seeds](/chia-seeds).",
-          "If you usually eat little fiber, add one topping at a time over a week or two and drink water with it."
+          "If you usually eat little fiber, add one topping at a time over a week or two."
         ]
       }
     ],
@@ -292,7 +277,7 @@
       },
       {
         "q": "Is oatmeal soluble or insoluble fiber?",
-        "a": "Both, but oats are known for beta-glucan, a soluble fiber that makes oatmeal creamy and is the basis of the FDA heart-health claim for whole oats."
+        "a": "Both, but oats are known for beta-glucan, a soluble fiber that makes oatmeal creamy."
       }
     ],
     "related": [
@@ -361,7 +346,7 @@
         ]
       ]
     },
-    "updated": "2026-12-04",
+    "updated": "2026-12-22",
     "sources": [
       {
         "label": "USDA FoodData Central (SR Legacy)",
@@ -377,11 +362,6 @@
         "label": "Harvard T.H. Chan School of Public Health, The Nutrition Source: Fiber",
         "url": "https://nutritionsource.hsph.harvard.edu/carbohydrates/fiber/",
         "note": "soluble vs insoluble fiber and food sources"
-      },
-      {
-        "label": "21 CFR 101.81, Health claims: soluble fiber from certain foods and risk of coronary heart disease",
-        "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-E/section-101.81",
-        "note": "3 g/day beta-glucan from whole oats; rolled oats at least 4% beta-glucan"
       }
     ]
   },
@@ -437,8 +417,8 @@
         "a": "No. Soaking adds water, not fiber. Count the dry seeds you started with."
       },
       {
-        "q": "Is it safe to eat chia seeds dry?",
-        "a": "Sprinkled on moist food, usually yes. Avoid eating a spoonful of dry seeds and then drinking water, because the seeds swell quickly."
+        "q": "What is the best way to eat chia seeds?",
+        "a": "Stirred into liquid or moist food, ideally after soaking. Do not eat them dry by the spoonful, because they swell quickly once wet."
       },
       {
         "q": "How much fiber is in chia pudding?",
@@ -464,8 +444,8 @@
       {
         "heading": "Why chia turns into gel, and why to soak it",
         "paragraphs": [
-          "Chia seeds are coated in soluble fiber that absorbs liquid and forms a gel within minutes. That is what sets chia pudding, and it is why chia feels filling.",
-          "It is also why dry seeds need care. At the American College of Gastroenterology’s 2014 meeting, doctors described a man who ate a spoonful of dry chia and then drank water; the seeds swelled in his esophagus and had to be removed. Mix chia into a liquid or moist food, or let it soak first, especially if you have trouble swallowing.",
+          "Chia seeds are coated in soluble fiber that absorbs liquid and forms a gel within minutes. That is what sets chia pudding, and it is why a chia drink thickens as it stands.",
+          "The seeds swell to several times their size, so mix chia into a liquid or moist food and let it soak before eating. Do not eat it dry by the spoonful.",
           "Soaking does not add or remove fiber. Count chia by the dry weight you started with."
         ]
       },
@@ -481,14 +461,14 @@
         "heading": "How much chia a day?",
         "paragraphs": [
           "There is no official chia serving. One to two tablespoons a day is a common amount and adds about 4–8 g, or 16–33% of a 25 g target.",
-          "Start with one tablespoon if you eat little fiber now, and drink water with it. Chia is a helpful add-on, but beans, whole grains, vegetables, and fruit bring other nutrients and should make up most of the day. See the [fibermaxxing foods](/fibermaxxing-foods) list for those.",
+          "Start with one tablespoon if you eat little fiber now. Chia is a helpful add-on, but beans, whole grains, vegetables, and fruit bring other nutrients and should make up most of the day. See the [fibermaxxing foods](/fibermaxxing-foods) list for those.",
           "Chia and psyllium are not interchangeable by the spoon. Psyllium husk is much more concentrated, so follow its label."
         ]
       }
     ],
     "calculatorCta": "Estimate this meal",
     "articleCta": "Estimate your chia meal in the calculator",
-    "updated": "2026-12-04",
+    "updated": "2026-12-22",
     "sources": [
       {
         "label": "USDA FoodData Central (SR Legacy)",
@@ -496,19 +476,14 @@
         "note": "fiber per 100 g behind every food figure on this page"
       },
       {
+        "label": "National Academies, Dietary Reference Intakes for Energy, Carbohydrate, Fiber (2005)",
+        "url": "https://nap.nationalacademies.org/catalog/10490/dietary-reference-intakes-for-energy-carbohydrate-fiber-fat-fatty-acids-cholesterol-protein-and-amino-acids",
+        "note": "Adequate Intake of 14 g fiber per 1,000 kcal"
+      },
+      {
         "label": "Harvard T.H. Chan School of Public Health, The Nutrition Source: Fiber",
         "url": "https://nutritionsource.hsph.harvard.edu/carbohydrates/fiber/",
         "note": "soluble vs insoluble fiber and food sources"
-      },
-      {
-        "label": "Mayo Clinic, Dietary fiber: Essential for a healthy diet",
-        "url": "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/fiber/art-20043983",
-        "note": "increase fiber gradually and drink enough water"
-      },
-      {
-        "label": "American College of Gastroenterology, Watch It Grow: Esophageal Impaction With Chia Seeds (2014)",
-        "url": "https://gi.org/journals-publications/acg-blog/watch-it-grow-esophageal-impaction-with-chia-seeds/",
-        "note": "case of dry chia swelling in the esophagus"
       }
     ]
   },
@@ -614,13 +589,13 @@
         "heading": "How breakfast fits your day",
         "paragraphs": [
           "There is no official breakfast quota. A 10 g breakfast covers about 40% of a 25 g day and about a quarter of a 38 g day, leaving the rest for lunch, dinner, and snacks. See [how much fiber per day](/how-much-fiber-per-day) for your target.",
-          "If these are much more fiber than you eat now, start with half portions of the fruit or seeds for a week, then build up. Drinking water with a high-fiber breakfast helps."
+          "If these are much more fiber than you eat now, start with half portions of the fruit or seeds for a week, then build up."
         ]
       }
     ],
     "calculatorCta": "Estimate this breakfast",
     "articleCta": "Estimate your breakfast in the calculator",
-    "updated": "2026-12-04",
+    "updated": "2026-12-22",
     "sources": [
       {
         "label": "USDA FoodData Central (SR Legacy)",
@@ -631,11 +606,6 @@
         "label": "National Academies, Dietary Reference Intakes for Energy, Carbohydrate, Fiber (2005)",
         "url": "https://nap.nationalacademies.org/catalog/10490/dietary-reference-intakes-for-energy-carbohydrate-fiber-fat-fatty-acids-cholesterol-protein-and-amino-acids",
         "note": "Adequate Intake of 14 g fiber per 1,000 kcal"
-      },
-      {
-        "label": "Mayo Clinic, Dietary fiber: Essential for a healthy diet",
-        "url": "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/fiber/art-20043983",
-        "note": "increase fiber gradually and drink enough water"
       }
     ]
   },
@@ -650,10 +620,10 @@
       "value": "Eat enough fiber",
       "unit": "",
       "detail": "Reach your daily fiber target on purpose, mostly from plants",
-      "note": "A TikTok-era name for a simple habit, not a medical diagnosis"
+      "note": "A TikTok-era name for a simple habit"
     },
     "intro": [
-      "Fibermaxxing is a social-media name for eating enough fiber on purpose. It is a habit, not a medical diet."
+      "Fibermaxxing is a social-media name for eating enough fiber on purpose. It is an everyday eating habit, not a special diet."
     ],
     "facts": [
       {
@@ -669,7 +639,7 @@
       {
         "label": "Pace",
         "value": "Gradual",
-        "note": "Over 2–3 weeks, with water"
+        "note": "Over 2–3 weeks"
       }
     ],
     "defaultSex": "female",
@@ -685,11 +655,11 @@
     "faqs": [
       {
         "q": "What does fibermaxxing mean?",
-        "a": "Eating enough fiber on purpose, mainly from plants, to reach the daily target most adults miss. It is a trend name, not a clinical diet."
+        "a": "Eating enough fiber on purpose, mainly from plants, to reach the daily target most adults miss. It is a trend name, not a formal diet."
       },
       {
-        "q": "Is fibermaxxing safe?",
-        "a": "For most healthy adults, moving toward the recommended intake with food and enough water is reasonable. Go slowly, and check with a clinician if you have a bowel condition."
+        "q": "How do I start fibermaxxing?",
+        "a": "Check what you eat now in the calculator, then add one high-fiber food at a time over two to three weeks until you reach your standard target."
       },
       {
         "q": "Does fibermaxxing mean eating 50 g of fiber a day?",
@@ -697,7 +667,7 @@
       },
       {
         "q": "Do I need fiber supplements?",
-        "a": "Usually not. Food covers it for most people. Supplements can help with constipation but should be spaced from medicines."
+        "a": "Usually not. A few high-fiber foods a day can cover the target, and they bring other nutrients with them."
       }
     ],
     "related": [
@@ -720,34 +690,27 @@
         "heading": "Why it caught on",
         "paragraphs": [
           "Fiber is one of the nutrients the U.S. Dietary Guidelines have long flagged as under-consumed: most adults eat well short of the target. Fibermaxxing spread on TikTok and Instagram in 2025 and became a mainstream food trend in 2026, with brands adding fiber claims to snacks and drinks.",
-          "The interest has evidence behind it. A 2019 set of meta-analyses in The Lancet found that people eating about 25–29 g of fiber a day had lower rates of heart disease, type 2 diabetes, and colorectal cancer than people eating less, with further benefit at higher intakes. These are observational links, not guarantees.",
-          "Rising use of GLP-1 medicines added another reason: smaller meals make it easy for fiber to drop, and constipation is a common side effect. See [fiber on GLP-1](/fiber-on-glp-1)."
+          "Part of the appeal is that it is easy to count. A cup of cooked lentils (about 15.6 g) and a cup of raspberries (about 8 g) already come to about 24 g, close to the 25 g target for women aged 19–50."
         ]
       },
       {
         "heading": "Food first, supplements second",
         "paragraphs": [
           "Whole foods bring a mix of soluble and insoluble fiber along with protein, vitamins, and minerals. That is why most guidance favors beans, whole grains, and produce over gummies and powders.",
-          "Supplements such as psyllium have a place, especially for constipation, but they can change how some medicines are absorbed. Take them a couple of hours apart from medication and ask your pharmacist."
+          "This site counts food. If you use a fiber powder or gummy, go by the grams on its label."
         ]
       },
       {
         "heading": "How to start without overdoing it",
         "paragraphs": [
-          "Add one high-fiber food per meal for a week: berries or chia at breakfast, beans or lentils at lunch, a vegetable at dinner. Drink more water as you go. The [fibermaxxing foods](/fibermaxxing-foods) list has a shopping list to start from.",
-          "Expect some extra gas for the first week or two. If it is uncomfortable, slow down rather than stop."
-        ]
-      },
-      {
-        "heading": "Who should be careful",
-        "paragraphs": [
-          "Talk to a clinician first if you have inflammatory bowel disease, a history of bowel obstruction, gastroparesis, or have been told to follow a low-residue diet. People with IBS often do better with specific fiber types; see [fiber for IBS](/fiber-for-ibs)."
+          "Add one high-fiber food per meal for a week: berries or chia at breakfast, beans or lentils at lunch, a vegetable at dinner. The [fibermaxxing foods](/fibermaxxing-foods) list has a shopping list to start from.",
+          "If a step feels like too much, stay at that level for a few more days before adding the next food."
         ]
       }
     ],
     "calculatorCta": "Estimate today's fiber",
     "articleCta": "Estimate your meals in the calculator",
-    "updated": "2026-12-04",
+    "updated": "2026-12-22",
     "sources": [
       {
         "label": "National Academies, Dietary Reference Intakes for Energy, Carbohydrate, Fiber (2005)",
@@ -760,17 +723,7 @@
         "note": "dietary fiber is a nutrient most U.S. adults under-consume"
       },
       {
-        "label": "Reynolds et al., Carbohydrate quality and human health, The Lancet (2019)",
-        "url": "https://doi.org/10.1016/S0140-6736(18)31809-9",
-        "note": "meta-analyses linking 25–29 g/day with lower disease risk"
-      },
-      {
-        "label": "Mayo Clinic, Dietary fiber: Essential for a healthy diet",
-        "url": "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/fiber/art-20043983",
-        "note": "increase fiber gradually and drink enough water"
-      },
-      {
-        "label": "NPR, The “fibermaxxing” trend has health benefits worth the hype (May 2026)",
+        "label": "NPR, on the “fibermaxxing” trend (May 2026)",
         "url": "https://www.npr.org/2026/05/18/nx-s1-5821598/fibermaxxing-healthy-fiber-foods-diet-benefits",
         "note": "background on the trend"
       }
@@ -829,7 +782,7 @@
       },
       {
         "q": "Can a smoothie alone hit 25 g of fiber?",
-        "a": "It can, with beans, berries, and seeds, but a single drink that big is hard on most stomachs. Spreading fiber across the day is easier."
+        "a": "It can, with beans, berries, and seeds, but that is a very large drink. Spreading fiber across the day is easier."
       }
     ],
     "related": [
@@ -866,24 +819,19 @@
       {
         "heading": "Easing in",
         "paragraphs": [
-          "Both blends are a big jump for someone who usually eats 10–15 g of fiber a day. Start with half the chia or beans for the first week, drink water through the day, and expect some extra gas for a week or two as your gut adjusts.",
+          "Both blends are a big jump for someone who usually eats 10–15 g of fiber a day. Start with half the chia or beans for the first week, then move to the full recipe.",
           "To see how a smoothie fits your day, compare it with your target on [how much fiber per day](/how-much-fiber-per-day). For other breakfast ideas, see [high-fiber breakfast](/high-fiber-breakfast)."
         ]
       }
     ],
     "calculatorCta": "Estimate this smoothie",
     "articleCta": "Estimate your blend",
-    "updated": "2026-12-04",
+    "updated": "2026-12-22",
     "sources": [
       {
         "label": "USDA FoodData Central (SR Legacy)",
         "url": "https://fdc.nal.usda.gov/",
         "note": "fiber per 100 g behind every food figure on this page"
-      },
-      {
-        "label": "Mayo Clinic, Dietary fiber: Essential for a healthy diet",
-        "url": "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/fiber/art-20043983",
-        "note": "increase fiber gradually and drink enough water"
       },
       {
         "label": "Harvard T.H. Chan School of Public Health, The Nutrition Source: Fiber",
@@ -1203,14 +1151,14 @@
         "paragraphs": [
           "Legumes are the backbone of a high-fiber diet. A cup of cooked lentils, black beans, or split peas gives 15–16 g, more than half of a 25 g day, and they bring protein with it. (For a wider reference of 50 foods by serving, weight, and calories, see [fiber in foods](/fiber-in-foods).)",
           "Canned beans count. Rinse them to cut sodium. A 15-oz can of chickpeas drains to about 253 g, roughly 16 g of fiber. Per cup, drained canned chickpeas give about 10.5 g and chickpeas cooked from dry about 12.5 g, because canned beans hold more water. If you cook from dry, a cup of dry beans becomes about two and a half cups cooked, so count the cooked portion you eat.",
-          "If beans give you gas, start with a quarter cup a day and build up over two to three weeks. Lentils and split peas are often easier than larger beans."
+          "If you rarely eat beans, start with a quarter cup a day and build up over two to three weeks. Lentils and split peas cook fastest and need no soaking."
         ]
       },
       {
         "heading": "Daily add-ons: berries, seeds, and fruit with skin",
         "paragraphs": [
           "These are small portions that stack: a cup of raspberries (about 8 g), an apple with skin (about 4.4 g), a tablespoon of chia (about 4.1 g). One with each meal adds about 16 g without changing what you cook.",
-          "Psyllium husk is the most concentrated source (about 7 g per tablespoon), but it is a supplement, not a food. Follow the label and take it apart from medicines."
+          "Psyllium husk is the most concentrated source (about 7 g per tablespoon), but it is a supplement, not a food. Follow the label if you use it."
         ]
       },
       {
@@ -1231,7 +1179,7 @@
     ],
     "calculatorCta": "Estimate a sample meal",
     "articleCta": "Estimate your mixed meal",
-    "updated": "2026-12-18",
+    "updated": "2026-12-22",
     "sources": [
       {
         "label": "USDA FoodData Central (SR Legacy)",

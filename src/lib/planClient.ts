@@ -4,11 +4,12 @@
  * Plan content itself is only served by the Worker to a valid access key.
  */
 
+// Track ids are stored in buyers' saved plan state, so they stay even though the labels changed.
 export type Track = 'std' | 'glp1' | 'gentle'
 export const TRACKS: { id: Track; label: string }[] = [
   { id: 'std', label: 'Standard' },
-  { id: 'glp1', label: 'GLP-1' },
-  { id: 'gentle', label: 'Gentle gut' },
+  { id: 'glp1', label: 'Small plates' },
+  { id: 'gentle', label: 'Slow start' },
 ]
 
 export type PlanItem = { t: string; g: number; shop: string; cat: string }
@@ -32,7 +33,7 @@ export type PlanContent = {
     weeks: WeekGuide[]
     tracks: Record<Track, { intro: string; step: number; weekFocus: Record<string, string>; extraTips: string[] }>
     days2930: WeekGuide
-    bloating: string
+    slowDown: string
     sources: { topic: string; items: { label: string; url: string }[] }[]
     disclaimer: string
   }

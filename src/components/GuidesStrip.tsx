@@ -5,7 +5,7 @@ export const HOME_GUIDES = [
   {
     to: '/what-is-fibermaxxing',
     title: 'What is fibermaxxing?',
-    blurb: 'What the trend means, why it caught on, and how to start without the bloating.',
+    blurb: 'What the trend means, why it caught on, and how to start in small steps.',
     stat: '101',
     group: 'start',
   },
@@ -13,7 +13,7 @@ export const HOME_GUIDES = [
     to: '/how-much-fiber-per-day',
     title: 'How much fiber per day?',
     blurb: 'Targets for every age and life stage, and what 25 g looks like in a day.',
-    stat: '25–38 g',
+    stat: '21–38 g',
     group: 'start',
   },
   {

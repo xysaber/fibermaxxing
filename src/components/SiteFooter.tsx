@@ -30,13 +30,6 @@ export function SiteFooter({ credits }: { credits?: ReactNode } = {}) {
             <Link to="/30-day-plan">30-day plan</Link>
           </div>
           <div>
-            <h2>By goal</h2>
-            <Link to="/fiber-on-glp-1">Fiber on GLP-1 meds</Link>
-            <Link to="/fiber-for-weight-loss">Fiber for weight loss</Link>
-            <Link to="/fiber-for-ibs">Fiber for IBS</Link>
-            <Link to="/fiber-during-pregnancy">Fiber in pregnancy</Link>
-          </div>
-          <div>
             <h2>Guides</h2>
             {GUIDE_LINKS.map((l) => (
               <Link key={l.to} to={l.to}>

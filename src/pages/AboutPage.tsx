@@ -12,7 +12,7 @@ export const ABOUT_META = {
   title: 'About GetFibermaxxing & Editorial Standards',
   description:
     'Who runs GetFibermaxxing, where the fiber numbers come from (USDA FoodData Central), how guides are reviewed, and what this site is not.',
-  updated: '2026-12-20',
+  updated: '2026-12-22',
 }
 
 export function AboutPage() {
@@ -94,10 +94,9 @@ export function AboutPage() {
 
           <h2>What this site is not</h2>
           <p>
-            GetFibermaxxing is for education and self-tracking. It is not medical advice and is not
-            written or reviewed by a clinician. If you have a digestive condition, are pregnant, take
-            medication (including GLP-1 drugs), or plan a large diet change, talk to a doctor or
-            registered dietitian first.
+            GetFibermaxxing is for education and self-tracking. It covers food and fiber numbers only: no
+            health conditions, medicines, or symptoms. It is not medical advice, so take questions
+            about your own health to a qualified professional.
           </p>
 
           <h2>Advertising and affiliate links</h2>
@@ -110,9 +109,12 @@ export function AboutPage() {
           <p>Recent changes to the guides, newest first:</p>
           <ul>
             <li>
-              <strong>December 20, 2026.</strong> Added worked example days with gram counts to the
-              GLP-1, weight-loss, IBS and pregnancy guides. Removed outdated lines that pointed to a
-              calculator no longer on those pages. Daily targets now cite the National Academies
+              <strong>December 22, 2026.</strong> Narrowed the site to food and fiber numbers. Removed
+              four guides and other passages that touched on health conditions, medicines, or symptoms,
+              and renamed two versions of the 30-day plan.
+            </li>
+            <li>
+              <strong>December 20, 2026.</strong> Daily targets now cite the National Academies
               Dietary Reference Intakes directly.
             </li>
             <li>

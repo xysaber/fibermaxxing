@@ -83,7 +83,7 @@
     {
       "heading": "Green vs ripe bananas",
       "paragraphs": [
-        "Less ripe, greener bananas contain more resistant starch, which behaves somewhat like fiber in the gut. As bananas ripen, that starch turns to sugar. Standard fiber figures, including USDA’s, do not fully capture this difference, so treat the table as a ripe-banana estimate.",
+        "Less ripe, greener bananas contain more resistant starch, which is not counted as fiber in most food tables. As bananas ripen, that starch turns to sugar. Standard fiber figures, including USDA’s, do not fully capture this difference, so treat the table as a ripe-banana estimate.",
         "Banana chips are fried and sweetened; a handful is mostly fat and sugar with little fiber."
       ]
     },
@@ -125,8 +125,8 @@
       "a": "Moderately. A medium banana is about 11% of the Daily Value."
     },
     {
-      "q": "Do bananas cause constipation?",
-      "a": "Not for most people. Some people notice firmer stools with very unripe bananas, but the evidence is mixed. Bananas also contain fiber that supports regularity."
+      "q": "How can I add fiber to a banana snack?",
+      "a": "Pair it with something denser: a tablespoon of chia adds about 4.1 g, and half a cup of raspberries about 4 g."
     }
   ],
   "related": [
@@ -134,7 +134,7 @@
     "fiber-in-guava",
     "fiber-in-foods"
   ],
-  "updated": "2026-11-25",
+  "updated": "2026-12-22",
   "sources": [
     {
       "label": "USDA FoodData Central: Bananas, raw (FDC 173944)",
@@ -147,9 +147,9 @@
       "note": "28 g Daily Value used for the % figures"
     },
     {
-      "label": "Mayo Clinic, Dietary fiber: Essential for a healthy diet",
-      "url": "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/fiber/art-20043983",
-      "note": "increase fiber gradually and drink enough water"
+      "label": "National Academies, Dietary Reference Intakes for Energy, Carbohydrate, Fiber (2005)",
+      "url": "https://nap.nationalacademies.org/catalog/10490/dietary-reference-intakes-for-energy-carbohydrate-fiber-fat-fatty-acids-cholesterol-protein-and-amino-acids",
+      "note": "25 g and 38 g daily Adequate Intakes for women and men aged 19–50"
     }
   ]
 }

@@ -48,7 +48,7 @@ export const VEG_NUTS = [
       heading: 'Roasted, shaved, or boiled',
       paragraphs: [
         'Roasting and boiling do not change the fiber much; shredding them raw into a salad gives a lighter, lower-fiber cup because it is less tightly packed.',
-        'Like other cruciferous vegetables, Brussels sprouts can cause gas for some people. Smaller portions more often tend to work better than one large serving.',
+        'Pick sprouts of similar size so they cook evenly, and halve the large ones. Count by cooked cup or by weight, since sprouts vary a lot in size.',
       ],
     },
     tips: 'Roast halved sprouts with olive oil until browned, then toss with a little balsamic or mustard. A cup alongside beans or whole grains makes a high-fiber dinner.',
@@ -59,8 +59,8 @@ export const VEG_NUTS = [
         a: 'Close. Cooked Brussels sprouts are {{brussels-sprouts}}; cooked broccoli is {{broccoli}}.',
       },
       {
-        q: 'Why do Brussels sprouts cause gas?',
-        a: 'They contain fermentable carbohydrates and sulfur compounds. Building up gradually usually helps.',
+        q: 'Do frozen Brussels sprouts have as much fiber?',
+        a: 'They are close. Freezing does not remove fiber, so differences mostly come from water and how tightly the cup is packed.',
       },
     ],
   },
@@ -91,8 +91,8 @@ export const VEG_NUTS = [
         a: 'About 2.8 g per 100 g raw, the same as whole carrots. Ten baby carrots weigh roughly 100 g.',
       },
       {
-        q: 'Are carrots low-FODMAP?',
-        a: 'Monash University lists carrots as low-FODMAP at typical servings, so they are often a comfortable choice for people with IBS.',
+        q: 'Does peeling carrots remove the fiber?',
+        a: 'Only a little. The peel is thin, so most of the fiber stays in the carrot. Scrubbing instead of peeling keeps all of it.',
       },
     ],
   },
@@ -143,7 +143,7 @@ export const VEG_NUTS = [
       heading: 'Why the skin matters',
       paragraphs: [
         'USDA’s potato skin entry is about five times higher in fiber per 100 g than the flesh alone. Mashed potatoes made from peeled potatoes lose much of that.',
-        'Cooled potatoes, as in potato salad, form some resistant starch, which acts somewhat like fiber in the gut. Standard fiber figures do not count it fully.',
+        'Cooled potatoes, as in potato salad, form some resistant starch, which acts somewhat like fiber. Standard fiber figures do not count it fully.',
       ],
     },
     tips: 'Keep the skin on for baked, roasted, and smashed potatoes. Top with beans, broccoli, or chili rather than only cheese and sour cream.',
@@ -234,7 +234,7 @@ export const VEG_NUTS = [
       ['1 medium artichoke, cooked', 120, '168386'],
       ['1 cup artichoke hearts, cooked', 168, '168386'],
     ],
-    why: 'A whole globe artichoke is one of the highest-fiber vegetables per serving. Part of its fiber is inulin, a soluble fiber that feeds gut bacteria.',
+    why: 'A whole globe artichoke is one of the highest-fiber vegetables per serving. Part of its fiber is inulin, a soluble fiber also found in onions and garlic.',
     prep: {
       heading: 'Whole artichokes vs canned hearts',
       paragraphs: [
@@ -246,8 +246,8 @@ export const VEG_NUTS = [
     meal: '1 artichoke, 1/2 cup navy beans, 1 slice whole wheat bread',
     faqs: [
       {
-        q: 'Do artichokes cause gas?',
-        a: 'They can. Inulin is fermented by gut bacteria, and artichokes are high-FODMAP. People with IBS often tolerate only small amounts.',
+        q: 'Which part of the artichoke do you eat?',
+        a: 'The tender base of each leaf and the heart. Scoop out the fuzzy choke in the center and discard it.',
       },
       {
         q: 'Are Jerusalem artichokes the same?',
@@ -367,11 +367,11 @@ export const VEG_NUTS = [
     prep: {
       heading: 'Whole vs ground flax',
       paragraphs: [
-        'Whole flaxseeds often pass through the gut intact, so grinding is recommended to absorb the fats. For fiber, both forms count. A tablespoon of ground flax weighs less than a tablespoon of whole seeds, so it has less fiber per spoon.',
+        'Whole flaxseeds are small and slippery, so many go unchewed; ground flax mixes into food more evenly. For fiber, both forms count. A tablespoon of ground flax weighs less than a tablespoon of whole seeds, so it has less fiber per spoon.',
         'Ground flax goes rancid faster. Store it in the fridge or freezer, or grind small batches.',
       ],
     },
-    tips: 'Stir 1–2 tablespoons of ground flax into oatmeal, yogurt, smoothies, or pancake batter. Increase gradually and drink water.',
+    tips: 'Stir 1–2 tablespoons of ground flax into oatmeal, yogurt, smoothies, or pancake batter. Increase gradually.',
     meal: '2 tbsp ground flaxseed, 1 cup oatmeal, 1/2 cup raspberries',
     faqs: [
       {
@@ -380,7 +380,7 @@ export const VEG_NUTS = [
       },
       {
         q: 'How much flaxseed a day?',
-        a: 'Many people use 1–2 tablespoons of ground flax a day. If you take medications, ask your pharmacist, since large amounts of fiber can affect absorption timing.',
+        a: 'Many people use 1–2 tablespoons of ground flax a day. There is no official serving, so count what you add toward your daily total.',
       },
     ],
   },

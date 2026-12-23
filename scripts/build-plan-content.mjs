@@ -3,7 +3,7 @@
  *
  * 1. Runs every library item through parseMeal (the free calculator's engine) so gram
  *    counts in the plan match what a buyer would see if they typed the meal in.
- * 2. For each version (Standard / GLP-1 / Gentle gut), each daily-goal tier and each of
+ * 2. For each version (Standard / Small plates / Slow start), each daily-goal tier and each of
  *    the 4 weeks, picks 7 daily menus whose total lands near the tier.
  *
  * The reader picks the tier closest to the buyer's goal for that week, so the 28 days a
@@ -72,7 +72,7 @@ function combos(track, week) {
   }
   const out = []
   for (const b of B) for (const l of L) for (const d of D) {
-    // Gentle gut: at most one legume meal a day.
+    // Slow start: at most one legume meal a day.
     const legumes = [b, l, d].filter((m) => m.legume).length
     if (track === 'gentle' && legumes > 1) continue
     for (const s of snackSets) {
@@ -91,7 +91,7 @@ function pickWeek(track, tier, week, all) {
   for (let day = 0; day < 7; day++) {
     let best = null
     let bestScore = Infinity
-    // If no menu reaches this tier with this version's foods (e.g. Gentle gut, week 1,
+    // If no menu reaches this tier with this version's foods (e.g. Slow start, week 1,
     // 35 g), fall back to the closest totals; the reader then suggests add-ons.
     const reachable = all.some((c) => c.total - tier >= -1.5 && c.total - tier <= 2.5)
     for (const c of all) {

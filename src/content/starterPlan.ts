@@ -2,7 +2,7 @@
  * Free 7-day starter plan: one shared source for the daily emails (worker/emails.ts)
  * and the public plan page (/7-day-plan).
  *
- * Tone: suggest, don't prescribe. Each day offers a few realistic options the
+ * Tone: suggest, never instruct. Each day offers a few realistic options the
  * reader can pick from. Gram figures come from the calculator itself
  * (USDA FoodData Central SR Legacy × USDA household weights); `meal` is the
  * exact text that reproduces them in the calculator.
@@ -46,7 +46,7 @@ export const STARTER_DAYS: StarterDay[] = [
     options: [],
     paragraphs: [
       'Most U.S. adults eat about half the fiber they need. Knowing your own number makes the rest of the week easier to judge.',
-      'Over the next six days we’ll suggest one small addition a day, about 3–8 g each. Going gradually gives your gut time to adjust, which is how most people avoid bloating.',
+      'Over the next six days we’ll suggest one small addition a day, about 3–8 g each. Small steps are easier to keep than one big change.',
     ],
     tip: 'Write it the way you’d say it, like “oatmeal, apple, turkey sandwich, pasta with tomato sauce”. You can adjust any portion afterwards.',
     cta: 'Check today’s total',
@@ -130,16 +130,16 @@ export const STARTER_DAYS: StarterDay[] = [
   },
   {
     day: 6,
-    subject: 'Day 6: keeping it comfortable',
-    preheader: 'A little gas is normal. A few things that help.',
-    heading: 'Comfort check',
-    idea: 'If you’ve been adding fiber this week, some gas or bloating is common. A few things that usually help:',
+    subject: 'Day 6: spread it out',
+    preheader: 'A lighter day: no new foods, just better spacing.',
+    heading: 'Spread it out',
+    idea: 'No new food today. Look at where this week’s fiber landed, and move some of it if one meal is doing all the work.',
     options: [],
     paragraphs: [
-      'Spreading fiber across meals tends to be easier on your gut than one big high-fiber bowl. Drinking water through the day helps too.',
-      'If something feels off, it’s fine to stay at your current level for a few days before adding more. If you have a digestive condition, are pregnant, or take GLP-1 or other medication, your clinician’s advice comes first.',
+      'For example, 24 g can be 8 g at each of three meals instead of one very large bowl. Berries at breakfast, beans at lunch and a vegetable at dinner is one way to do it.',
+      'If the week felt fast, it’s fine to stay at your current level for a few days before adding more.',
     ],
-    tip: 'Notice which of this week’s foods felt best. Those are good ones to keep.',
+    tip: 'Notice which of this week’s foods you liked most. Those are good ones to keep.',
     cta: 'Review the week',
   },
   {

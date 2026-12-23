@@ -77,7 +77,7 @@
       "heading": "How much fiber is in an artichoke?",
       "paragraphs": [
         "USDA FoodData Central lists artichokes, (globe or french), raw at 5.4 g of fiber per 100 g. One serving (1 medium globe artichoke, raw (edible part); 128 g) therefore has about 6.9 g of fiber and 60 calories. That is 25% of the 28 g Daily Value on U.S. Nutrition Facts labels, or 28% of a 25 g day and 18% of a 38 g day.",
-        "A whole globe artichoke is one of the highest-fiber vegetables per serving. Part of its fiber is inulin, a soluble fiber that feeds gut bacteria."
+        "A whole globe artichoke is one of the highest-fiber vegetables per serving. Part of its fiber is inulin, a soluble fiber also found in onions and garlic."
       ]
     },
     {
@@ -121,8 +121,8 @@
       "a": "About 6.8 g (Artichokes, (globe or french), cooked, boiled, drained, without salt), for 120 g. Weigh your portion or edit grams in the calculator for a closer estimate."
     },
     {
-      "q": "Do artichokes cause gas?",
-      "a": "They can. Inulin is fermented by gut bacteria, and artichokes are high-FODMAP. People with IBS often tolerate only small amounts."
+      "q": "Which part of the artichoke do you eat?",
+      "a": "The tender base of each leaf and the heart. Scoop out the fuzzy choke in the center and discard it."
     },
     {
       "q": "Are Jerusalem artichokes the same?",
@@ -134,7 +134,7 @@
     "fiber-in-broccoli",
     "fiber-in-foods"
   ],
-  "updated": "2026-11-25",
+  "updated": "2026-12-22",
   "sources": [
     {
       "label": "USDA FoodData Central: Artichokes, (globe or french), raw (FDC 169205)",
@@ -152,9 +152,9 @@
       "note": "28 g Daily Value used for the % figures"
     },
     {
-      "label": "Mayo Clinic, Dietary fiber: Essential for a healthy diet",
-      "url": "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/fiber/art-20043983",
-      "note": "increase fiber gradually and drink enough water"
+      "label": "National Academies, Dietary Reference Intakes for Energy, Carbohydrate, Fiber (2005)",
+      "url": "https://nap.nationalacademies.org/catalog/10490/dietary-reference-intakes-for-energy-carbohydrate-fiber-fat-fatty-acids-cholesterol-protein-and-amino-acids",
+      "note": "25 g and 38 g daily Adequate Intakes for women and men aged 19–50"
     }
   ]
 }

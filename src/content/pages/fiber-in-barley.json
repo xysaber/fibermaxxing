@@ -70,7 +70,7 @@
       "heading": "How much fiber is in barley?",
       "paragraphs": [
         "USDA FoodData Central lists barley, pearled, cooked at 3.8 g of fiber per 100 g. One serving (1 cup, cooked (pearled); 157 g) therefore has about 6 g of fiber and 193 calories. That is 21% of the 28 g Daily Value on U.S. Nutrition Facts labels, or 24% of a 25 g day and 16% of a 38 g day.",
-        "Barley is one of the few grains, along with oats, that is naturally rich in beta-glucan, a soluble fiber. The FDA allows a heart-health claim for foods with enough beta-glucan from barley or oats, as part of a diet low in saturated fat and cholesterol. Even pearled barley, which has had some bran polished off, is one of the higher-fiber grains per cooked cup."
+        "Barley is one of the few grains, along with oats, that is naturally rich in beta-glucan, a soluble fiber. Even pearled barley, which has had some bran polished off, is one of the higher-fiber grains per cooked cup."
       ]
     },
     {
@@ -119,7 +119,7 @@
     },
     {
       "q": "Does barley contain gluten?",
-      "a": "Yes. Barley contains gluten and is not suitable for people with celiac disease."
+      "a": "Yes. Barley contains gluten, as do wheat and rye."
     }
   ],
   "related": [
@@ -127,7 +127,7 @@
     "fiber-in-quinoa",
     "fiber-in-foods"
   ],
-  "updated": "2026-11-25",
+  "updated": "2026-12-22",
   "sources": [
     {
       "label": "USDA FoodData Central: Barley, pearled, cooked (FDC 170285)",
@@ -140,9 +140,9 @@
       "note": "28 g Daily Value used for the % figures"
     },
     {
-      "label": "Mayo Clinic, Dietary fiber: Essential for a healthy diet",
-      "url": "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/fiber/art-20043983",
-      "note": "increase fiber gradually and drink enough water"
+      "label": "National Academies, Dietary Reference Intakes for Energy, Carbohydrate, Fiber (2005)",
+      "url": "https://nap.nationalacademies.org/catalog/10490/dietary-reference-intakes-for-energy-carbohydrate-fiber-fat-fatty-acids-cholesterol-protein-and-amino-acids",
+      "note": "25 g and 38 g daily Adequate Intakes for women and men aged 19–50"
     }
   ]
 }

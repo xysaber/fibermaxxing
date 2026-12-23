@@ -259,6 +259,11 @@ async function handleMealLogList(request: Request, env: Env): Promise<Response> 
 /** Short URLs still hit by posts and analytics. Destination is the no-slash canonical. */
 const LEGACY_PATH_REDIRECTS: Record<string, string> = {
   '/how-much': '/how-much-fiber-per-day',
+  // Health-topic guides removed 2026-12-22: the site carries no medical content (Saber).
+  '/fiber-on-glp-1': '/fiber-in-foods',
+  '/fiber-for-ibs': '/fiber-in-foods',
+  '/fiber-for-weight-loss': '/fiber-in-foods',
+  '/fiber-during-pregnancy': '/how-much-fiber-per-day',
 }
 
 export default {

@@ -29,11 +29,6 @@
   line-height: 1.6;
 }
 
-.app > .hero.seo-hero .seo-callout, .app > :where(main) > .hero.seo-hero .seo-callout {
-  margin: 0;
-  max-width: none;
-}
-
 .app > .hero.seo-hero .hero-cta-row, .app > :where(main) > .hero.seo-hero .hero-cta-row {
   margin: 4px 0 0;
 }
@@ -735,7 +730,6 @@
   .app > .hero.seo-hero .guide-byline, .app > :where(main) > .hero.seo-hero .guide-byline { order: 3; }
   .app > .hero.seo-hero .quick-answer, .app > :where(main) > .hero.seo-hero .quick-answer { order: 4; }
   .app > .hero.seo-hero .lede, .app > :where(main) > .hero.seo-hero .lede { order: 5; }
-  .app > .hero.seo-hero .seo-callout, .app > :where(main) > .hero.seo-hero .seo-callout { order: 6; }
 
   /* The calculator is right below the hero on phones; no jump button needed */
   .app > .hero.seo-hero .hero-cta-row, .app > :where(main) > .hero.seo-hero .hero-cta-row {

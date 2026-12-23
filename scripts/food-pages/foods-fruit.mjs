@@ -172,25 +172,22 @@ export const FRUIT = [
     ],
     why: 'Pears are one of the highest-fiber everyday fruits per piece, ahead of an apple of similar size. Like apples, much of their fiber is in the skin, and their gritty “stone cells” are part of the fiber too.',
     prep: {
-      heading: 'Pears and sensitive stomachs',
+      heading: 'Fresh vs canned pears',
       paragraphs: [
-        'Pears are high in fructose and sorbitol, which is one reason they are effective for some people with constipation. The same sugars are high-FODMAP and can trigger bloating in people with IBS. See the [IBS page](/fiber-for-ibs) if that applies to you.',
+        'A fresh pear keeps its skin, where much of the fiber sits. Pears ripen after picking, so buy them firm and leave them on the counter for a few days; the fiber figure is for the raw fruit with skin.',
         'Canned pears in juice or syrup are peeled and softer. Their fiber is lower per piece than a fresh pear with skin.',
       ],
     },
     tips: 'Eat pears with the skin, sliced into salads, baked with oats, or paired with a handful of almonds.',
     meal: '1 pear, 1 oz almonds',
-    extraSources: [
-      { label: 'Monash University, About FODMAPs and IBS', url: 'https://www.monashfodmap.com/about-fodmap-and-ibs/', note: 'fructose and sorbitol as FODMAPs' },
-    ],
     faqs: [
       {
         q: 'Pear vs apple: which has more fiber?',
         a: 'A medium pear is {{pear}}; a medium apple is {{apple}}.',
       },
       {
-        q: 'Do pears help with constipation?',
-        a: 'For some people. Their fiber plus naturally occurring sorbitol and fructose draws water into the bowel. If constipation is persistent or new, talk with a clinician.',
+        q: 'Should you peel a pear?',
+        a: 'Not if you are counting fiber. Much of it is in the skin, so wash the pear and eat it whole. The figures here are for pears with skin.',
       },
     ],
   },
@@ -209,7 +206,7 @@ export const FRUIT = [
     prep: {
       heading: 'Green vs ripe bananas',
       paragraphs: [
-        'Less ripe, greener bananas contain more resistant starch, which behaves somewhat like fiber in the gut. As bananas ripen, that starch turns to sugar. Standard fiber figures, including USDA’s, do not fully capture this difference, so treat the table as a ripe-banana estimate.',
+        'Less ripe, greener bananas contain more resistant starch, which is not counted as fiber in most food tables. As bananas ripen, that starch turns to sugar. Standard fiber figures, including USDA’s, do not fully capture this difference, so treat the table as a ripe-banana estimate.',
         'Banana chips are fried and sweetened; a handful is mostly fat and sugar with little fiber.',
       ],
     },
@@ -221,8 +218,8 @@ export const FRUIT = [
         a: 'Moderately. A medium banana is about 11% of the Daily Value.',
       },
       {
-        q: 'Do bananas cause constipation?',
-        a: 'Not for most people. Some people notice firmer stools with very unripe bananas, but the evidence is mixed. Bananas also contain fiber that supports regularity.',
+        q: 'How can I add fiber to a banana snack?',
+        a: 'Pair it with something denser: a tablespoon of chia adds about 4.1 g, and half a cup of raspberries about 4 g.',
       },
     ],
   },
@@ -303,27 +300,24 @@ export const FRUIT = [
       ['2 kiwifruit', 138],
       ['1 cup, sliced', 180],
     ],
-    why: 'Kiwifruit is small, so one fruit gives a couple of grams of fiber. It has drawn research interest because, in clinical trials, eating two green kiwifruit a day improved bowel movement frequency in people with chronic constipation.',
+    why: 'Kiwifruit is small, so one fruit gives a couple of grams of fiber. Two make a more useful serving, and they are easy to eat with a spoon.',
     prep: {
-      heading: 'Kiwi skin and the “two a day” habit',
+      heading: 'Kiwi skin, green and gold',
       paragraphs: [
         'The fuzzy skin of green kiwi is edible and adds fiber, although USDA’s entry is for peeled fruit. If the texture is fine for you, washing and eating the skin gives a bit more.',
-        'Studies on kiwifruit and constipation typically used two green kiwifruit per day for several weeks. If you try it, give it time and keep fluids up; for ongoing constipation, a clinician can check for other causes.',
+        'Gold kiwi has smoother skin and a sweeter taste. This page uses USDA’s green kiwifruit entry, so treat it as an estimate if you buy gold.',
       ],
     },
     tips: 'Two kiwis with breakfast is a simple routine. They also work sliced into yogurt or blended into a green smoothie.',
     meal: '2 kiwifruit, 170g greek yogurt, 2 tbsp wheat bran',
-    extraSources: [
-      { label: 'American College of Gastroenterology, Evidence-Based GI: Kiwifruit to improve stool frequency in mild constipation (2023)', url: 'https://gi.org/journals-publications/ebgi/schoenfeld_aug2023/', note: 'summary of the two-kiwifruit-a-day trial' },
-    ],
     faqs: [
       {
         q: 'Can you eat kiwi skin?',
         a: 'Yes, the skin of green and gold kiwi is edible. Wash it well. It adds some fiber and texture.',
       },
       {
-        q: 'Is kiwi good for constipation?',
-        a: 'Several clinical trials found two green kiwifruit a day improved stool frequency in adults with constipation. It is a reasonable food-first option, not a replacement for medical advice.',
+        q: 'How many kiwis make a serving?',
+        a: 'One kiwifruit weighs about 69 g without skin. Two are close to a cup of other fruit by weight, which is why the table lists both.',
       },
     ],
   },
@@ -369,23 +363,20 @@ export const FRUIT = [
       ['1 prune', 9.5],
       ['1/4 cup, pitted', 43.5],
     ],
-    why: 'Prunes (dried plums) are the classic food remedy for constipation, and the evidence supports it: in a randomized trial, 50 g of prunes twice a day worked at least as well as psyllium for mild to moderate constipation. They combine fiber with sorbitol, a sugar alcohol that draws water into the bowel.',
+    why: 'Prunes are dried plums. Drying removes most of the water, so a small handful holds the fiber of several fresh plums. They keep for months in the pantry, which makes them an easy fiber source to have on hand.',
     prep: {
       heading: 'Prunes vs prune juice',
       paragraphs: [
-        'Prune juice keeps the sorbitol but loses most of the fiber, so it can still have a laxative effect with little fiber. Whole prunes give both.',
-        'Because of the sorbitol, a large serving of prunes can cause gas or loose stools. Start with three to five and see how you respond.',
+        'Prune juice loses most of the fiber when the solids are strained out. If you are counting fiber, eat the whole fruit.',
+        'Prunes are sold with and without pits. The figures here are for pitted fruit, so weigh prunes after removing the pit.',
       ],
     },
     tips: 'Chop prunes into oatmeal, eat a few with a handful of walnuts, or simmer them into a stew with lentils.',
     meal: '5 prunes, 1 oz walnuts',
-    extraSources: [
-      { label: 'Attaluri A, et al. Randomised clinical trial: dried plums (prunes) vs. psyllium for constipation. Aliment Pharmacol Ther. 2011', url: 'https://pubmed.ncbi.nlm.nih.gov/21488922/', note: '50 g prunes twice daily vs psyllium' },
-    ],
     faqs: [
       {
-        q: 'How many prunes a day for constipation?',
-        a: 'One well-known trial used 50 g twice a day, roughly five or six prunes each time. Many people do well with less. Start lower, drink water, and talk to a clinician if constipation persists.',
+        q: 'How much fiber is in one prune?',
+        a: 'One pitted prune weighs about 9.5 g and has roughly 0.7 g of fiber, so it takes a handful to make a difference.',
       },
       {
         q: 'Are prunes high in sugar?',
@@ -421,7 +412,7 @@ export const FRUIT = [
       },
       {
         q: 'Dates vs prunes?',
-        a: 'By weight they are similar in fiber. Prunes also contain sorbitol, which is why they have the stronger reputation for constipation.',
+        a: 'By weight they are similar in fiber. Dates are sweeter, while prunes have a tart edge that works in stews as well as oatmeal.',
       },
     ],
   },
@@ -452,8 +443,8 @@ export const FRUIT = [
         a: 'Most dried figs weigh about 8 g and carry close to 1 g of fiber each.',
       },
       {
-        q: 'Do figs help with constipation?',
-        a: 'Their fiber may help some people. The evidence is stronger for prunes and kiwifruit.',
+        q: 'Are dried figs higher in fiber than fresh?',
+        a: 'By weight, yes, because drying removes the water. Per fig the difference is smaller, so compare grams rather than pieces.',
       },
     ],
   },

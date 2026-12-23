@@ -505,33 +505,5 @@
     "title": "Fiber in 50 foods",
     "blurb": "Every food ranked per serving, per 100 g, and per calorie.",
     "stat": "50"
-  },
-  {
-    "slug": "fiber-on-glp-1",
-    "kind": "audience",
-    "title": "Fiber on GLP-1 meds",
-    "blurb": "Targets, small-appetite foods, and constipation tips.",
-    "stat": "25–38 g"
-  },
-  {
-    "slug": "fiber-for-weight-loss",
-    "kind": "audience",
-    "title": "Fiber for weight loss",
-    "blurb": "What a 30 g/day trial found, and the best foods per calorie.",
-    "stat": "30 g"
-  },
-  {
-    "slug": "fiber-for-ibs",
-    "kind": "audience",
-    "title": "Fiber for IBS",
-    "blurb": "Soluble vs insoluble, and lower-FODMAP fiber sources.",
-    "stat": "Soluble"
-  },
-  {
-    "slug": "fiber-during-pregnancy",
-    "kind": "audience",
-    "title": "Fiber in pregnancy",
-    "blurb": "28 g a day, constipation, and easy high-fiber foods.",
-    "stat": "28 g"
   }
 ]

@@ -84,7 +84,7 @@
       "heading": "Roasted, shaved, or boiled",
       "paragraphs": [
         "Roasting and boiling do not change the fiber much; shredding them raw into a salad gives a lighter, lower-fiber cup because it is less tightly packed.",
-        "Like other cruciferous vegetables, Brussels sprouts can cause gas for some people. Smaller portions more often tend to work better than one large serving."
+        "Pick sprouts of similar size so they cook evenly, and halve the large ones. Count by cooked cup or by weight, since sprouts vary a lot in size."
       ]
     },
     {
@@ -125,8 +125,8 @@
       "a": "Close. Cooked Brussels sprouts are about 4.1 g (1 cup, cooked); cooked broccoli is about 5.1 g (1 cup chopped, cooked)."
     },
     {
-      "q": "Why do Brussels sprouts cause gas?",
-      "a": "They contain fermentable carbohydrates and sulfur compounds. Building up gradually usually helps."
+      "q": "Do frozen Brussels sprouts have as much fiber?",
+      "a": "They are close. Freezing does not remove fiber, so differences mostly come from water and how tightly the cup is packed."
     }
   ],
   "related": [
@@ -134,7 +134,7 @@
     "fiber-in-potato",
     "fiber-in-foods"
   ],
-  "updated": "2026-11-25",
+  "updated": "2026-12-22",
   "sources": [
     {
       "label": "USDA FoodData Central: Brussels sprouts, cooked, boiled, drained, without salt (FDC 169971)",
@@ -152,9 +152,9 @@
       "note": "28 g Daily Value used for the % figures"
     },
     {
-      "label": "Mayo Clinic, Dietary fiber: Essential for a healthy diet",
-      "url": "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/fiber/art-20043983",
-      "note": "increase fiber gradually and drink enough water"
+      "label": "National Academies, Dietary Reference Intakes for Energy, Carbohydrate, Fiber (2005)",
+      "url": "https://nap.nationalacademies.org/catalog/10490/dietary-reference-intakes-for-energy-carbohydrate-fiber-fat-fatty-acids-cholesterol-protein-and-amino-acids",
+      "note": "25 g and 38 g daily Adequate Intakes for women and men aged 19–50"
     }
   ]
 }

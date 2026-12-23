@@ -15,7 +15,6 @@ for (const p of longTail) {
   assert.ok(p.title.length <= 62, `${p.slug}: title too long`)
   assert.ok(p.description.length <= 160, `${p.slug}: description too long`)
   assert.ok(p.sources?.length >= 3, `${p.slug}: needs sources`)
-  if (p.kind === 'audience') assert.ok(p.callout?.text?.includes('not medical advice'), `${p.slug}: medical callout`)
 }
 const legalSlugs = ['privacy', 'terms']
 const homeSchema = JSON.parse(readFileSync('src/content/schema/home.json', 'utf8'))
@@ -53,7 +52,7 @@ assert.match(readFileSync('dist/404.html','utf8'), /content="noindex, follow"/)
 const sitemap = readFileSync('dist/sitemap.xml', 'utf8')
 const sitemapPages = pages.filter((p) => inSitemap(p.slug))
 assert.equal((sitemap.match(/<loc>/g) || []).length, sitemapPages.length + 3)
-assert.equal(sitemapPages.length, 12, 'sitemap: 7 core guides + hub + 4 audience pages')
+assert.equal(sitemapPages.length, 8, 'sitemap: 7 core guides + hub')
 assert.doesNotMatch(sitemap, /fiber-in-(?!foods<)/, 'food pages stay out of the sitemap')
 assert.match(sitemap, /<loc>https:\/\/www.getfibermaxxing.com\/about<\/loc>/)
 assert.match(sitemap, /<loc>https:\/\/www.getfibermaxxing.com\/30-day-plan<\/loc>/)
@@ -184,5 +183,23 @@ for (const page of pages) {
 assert.doesNotMatch(readFileSync('dist/privacy.html', 'utf8'), /id="ld-page"/)
 assert.doesNotMatch(readFileSync('dist/terms.html', 'utf8'), /id="ld-page"/)
 assert.doesNotMatch(readFileSync('dist/404.html', 'utf8'), /id="ld-page"/)
+
+// No medical content anywhere on the site (Saber 2026-12-22). "Not medical advice" disclaimers are fine.
+{
+  const MEDICAL =
+    /\b(IBS|irritable bowel|FODMAP|GLP-1|semaglutide|tirzepatide|ozempic|wegovy|constipat\w*|bloat(?:ed|ing)|laxative|diabet\w*|cholesterol(?!-protein)|heart[- ](?:disease|health)|cancer|celiac|crohn\w*|gastro\w*|esophag\w*|clinicians?|doctors?|physicians?|prescri\w*|medicines?|medications?|pharmacist|symptoms?|disease|weight[- ]loss)\b/i
+  // The About page and Terms may name what the site does not cover.
+  const text = (html) => html.replace(/<script(?! type="application\/ld\+json")[^>]*>.*?<\/script>|<style.*?<\/style>/gs, ' ').replace(/href="[^"]*"/g, ' ')
+  const files = readdirSync('dist').filter((f) => f.endsWith('.html') && !['about.html', 'privacy.html', 'terms.html'].includes(f))
+  for (const f of files) {
+    const hit = text(readFileSync(`dist/${f}`, 'utf8')).match(MEDICAL)
+    assert.equal(hit, null, `${f}: medical wording "${hit?.[0]}"`)
+  }
+  for (const f of ['worker/plan/content.json', 'src/content/starterPlan.ts', 'src/content/homeWeek.ts']) {
+    const hit = readFileSync(f, 'utf8').replace(/https?:[^"' ]+/g, ' ').match(MEDICAL)
+    assert.equal(hit, null, `${f}: medical wording "${hit?.[0]}"`)
+  }
+  console.log('No medical wording:', files.length, 'pages + plan content + emails')
+}
 
 console.log('404 and sitemap verified')

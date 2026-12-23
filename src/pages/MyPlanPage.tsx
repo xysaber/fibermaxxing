@@ -403,8 +403,8 @@ export function MyPlanPage() {
             ))}
           </div>
           <div className="pl-warn">
-            <b>Feeling bloated?</b>
-            <p>{guide.bloating}</p>
+            <b>Want to slow down?</b>
+            <p>{guide.slowDown}</p>
           </div>
           <div className="pl-card">
             <h2 className="pl-aside-title">Tips for this week</h2>

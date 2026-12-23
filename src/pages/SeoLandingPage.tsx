@@ -352,7 +352,7 @@ export function SeoLandingPage() {
             source={`guide-${page.slug}`}
             variant="aside"
             kicker=""
-            title="Reach your target without the bloating"
+            title="Reach your target in small steps"
             copy="Free 7-day starter plan, one email a day."
             button="Get the plan"
           />
@@ -367,13 +367,6 @@ export function SeoLandingPage() {
             after={
               <>
                 {faq}
-                {/* Safety note: kept on the page, out of the first screen (Saber 2026-12-19) */}
-                {page.callout ? (
-                  <aside className="seo-callout seo-callout--end" role="note" aria-label={page.callout.title}>
-                    <strong>{page.callout.title}</strong>
-                    <p>{page.callout.text}</p>
-                  </aside>
-                ) : null}
                 {sources}
               </>
             }
