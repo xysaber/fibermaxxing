@@ -29,11 +29,6 @@
   line-height: 1.6;
 }
 
-.app > .hero.seo-hero .seo-callout, .app > :where(main) > .hero.seo-hero .seo-callout {
-  margin: 0;
-  max-width: none;
-}
-
 .app > .hero.seo-hero .hero-cta-row, .app > :where(main) > .hero.seo-hero .hero-cta-row {
   margin: 4px 0 0;
 }
@@ -245,6 +240,11 @@
   max-width: none;
 }
 
+/* Directly under the beige hero band: keep the heading off its edge */
+.app > .hero + .seo-data-table-wrap, .app > :where(main) > .hero + .seo-data-table-wrap {
+  padding-top: 64px;
+}
+
 .data-table-v2 {
   display: flex;
   flex-direction: column;
@@ -277,6 +277,17 @@
   line-height: 1.5;
   color: var(--ink-faint);
   text-align: right;
+}
+
+.data-table-head--stack {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.data-table-head--stack .data-table-note {
+  max-width: 720px;
+  text-align: left;
 }
 
 .data-table-v2 .seo-portion-table-wrap {
@@ -735,7 +746,6 @@
   .app > .hero.seo-hero .guide-byline, .app > :where(main) > .hero.seo-hero .guide-byline { order: 3; }
   .app > .hero.seo-hero .quick-answer, .app > :where(main) > .hero.seo-hero .quick-answer { order: 4; }
   .app > .hero.seo-hero .lede, .app > :where(main) > .hero.seo-hero .lede { order: 5; }
-  .app > .hero.seo-hero .seo-callout, .app > :where(main) > .hero.seo-hero .seo-callout { order: 6; }
 
   /* The calculator is right below the hero on phones; no jump button needed */
   .app > .hero.seo-hero .hero-cta-row, .app > :where(main) > .hero.seo-hero .hero-cta-row {
@@ -881,6 +891,10 @@
 
   .app > .seo-data-table-wrap, .app > :where(main) > .seo-data-table-wrap {
     padding-bottom: 48px;
+  }
+
+  .app > .hero + .seo-data-table-wrap, .app > :where(main) > .hero + .seo-data-table-wrap {
+    padding-top: 32px;
   }
 
   /* Hub */

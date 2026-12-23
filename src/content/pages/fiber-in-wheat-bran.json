@@ -77,14 +77,14 @@
       "heading": "How much fiber is in wheat bran?",
       "paragraphs": [
         "USDA FoodData Central lists wheat bran, crude at 42.8 g of fiber per 100 g. One serving (2 tbsp; 7.3 g) therefore has about 3.1 g of fiber and 16 calories. That is 11% of the 28 g Daily Value on U.S. Nutrition Facts labels, or 12% of a 25 g day and 8% of a 38 g day.",
-        "Wheat bran is the outer layer of the wheat kernel, sold on its own as unprocessed bran or used in bran cereals and muffins. By weight it is one of the most concentrated food sources of fiber, and that fiber is mostly the insoluble kind that adds bulk to stool."
+        "Wheat bran is the outer layer of the wheat kernel, sold on its own as unprocessed bran or used in bran cereals and muffins. By weight it is one of the most concentrated food sources of fiber, and that fiber is mostly the insoluble kind."
       ]
     },
     {
       "heading": "How to use bran without overdoing it",
       "paragraphs": [
-        "Because bran is so concentrated, a small spoonful goes a long way. Start with a tablespoon stirred into oatmeal, yogurt, or batter and increase over a couple of weeks, with plenty of fluids.",
-        "Some people with irritable bowel syndrome find that insoluble fiber such as wheat bran makes bloating or pain worse. Clinical guidelines for IBS favor soluble fiber instead; see the [IBS page](/fiber-for-ibs)."
+        "Because bran is so concentrated, a small spoonful goes a long way. Start with a tablespoon stirred into oatmeal, yogurt, or batter and increase over a couple of weeks.",
+        "Bran soaks up liquid, so add a splash more milk or water to batters and hot cereal. Store it airtight in the fridge or freezer to keep it fresh."
       ]
     },
     {
@@ -122,7 +122,7 @@
     },
     {
       "q": "Is wheat bran soluble or insoluble fiber?",
-      "a": "Mostly insoluble. It adds bulk and speeds transit for many people, which is why it is a traditional remedy for constipation."
+      "a": "Mostly insoluble. It does not dissolve or gel in water, which is why bran keeps its coarse texture in cereal and muffins."
     },
     {
       "q": "Is wheat bran the same as oat bran?",
@@ -134,7 +134,7 @@
     "fiber-in-popcorn",
     "fiber-in-foods"
   ],
-  "updated": "2026-11-25",
+  "updated": "2026-12-22",
   "sources": [
     {
       "label": "USDA FoodData Central: Wheat bran, crude (FDC 169722)",
@@ -147,9 +147,9 @@
       "note": "28 g Daily Value used for the % figures"
     },
     {
-      "label": "Mayo Clinic, Dietary fiber: Essential for a healthy diet",
-      "url": "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/fiber/art-20043983",
-      "note": "increase fiber gradually and drink enough water"
+      "label": "National Academies, Dietary Reference Intakes for Energy, Carbohydrate, Fiber (2005)",
+      "url": "https://nap.nationalacademies.org/catalog/10490/dietary-reference-intakes-for-energy-carbohydrate-fiber-fat-fatty-acids-cholesterol-protein-and-amino-acids",
+      "note": "25 g and 38 g daily Adequate Intakes for women and men aged 19–50"
     }
   ]
 }

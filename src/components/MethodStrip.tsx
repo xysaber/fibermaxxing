@@ -37,8 +37,8 @@ export function MethodStrip() {
       </ol>
       <p className="method-limit">
         Fibermaxxing mode is this site’s optional stretch goal (Standard × 1.5, capped at 50 g), not
-        an official recommendation. For education and self-tracking only. Talk to a clinician before
-        major diet changes. <Link to="/about">Sources and editorial standards</Link>
+        an official recommendation. For education and self-tracking only.{' '}
+        <Link to="/about">Sources and editorial standards</Link>
       </p>
     </section>
   )

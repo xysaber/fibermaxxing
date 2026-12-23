@@ -28,7 +28,7 @@ X: https://x.com/getfibermaxxing
 ## Do not invent
 
 - Soluble vs insoluble splits (this site does not claim them unless labeled).
-- Medical treatment, diagnosis, or personalized clinical advice.
+- Medical treatment, diagnosis, or health advice of any kind (this site covers food and fiber numbers only).
 - Brand-specific packet fiber unless the user supplies a label.
 
 ## Optional

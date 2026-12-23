@@ -77,14 +77,14 @@
       "heading": "How much fiber is in prunes?",
       "paragraphs": [
         "USDA FoodData Central lists plums, dried (prunes), uncooked at 7.1 g of fiber per 100 g. One serving (5 prunes; 47.5 g) therefore has about 3.4 g of fiber and 114 calories. That is 12% of the 28 g Daily Value on U.S. Nutrition Facts labels, or 13% of a 25 g day and 9% of a 38 g day.",
-        "Prunes (dried plums) are the classic food remedy for constipation, and the evidence supports it: in a randomized trial, 50 g of prunes twice a day worked at least as well as psyllium for mild to moderate constipation. They combine fiber with sorbitol, a sugar alcohol that draws water into the bowel."
+        "Prunes are dried plums. Drying removes most of the water, so a small handful holds the fiber of several fresh plums. They keep for months in the pantry, which makes them an easy fiber source to have on hand."
       ]
     },
     {
       "heading": "Prunes vs prune juice",
       "paragraphs": [
-        "Prune juice keeps the sorbitol but loses most of the fiber, so it can still have a laxative effect with little fiber. Whole prunes give both.",
-        "Because of the sorbitol, a large serving of prunes can cause gas or loose stools. Start with three to five and see how you respond."
+        "Prune juice loses most of the fiber when the solids are strained out. If you are counting fiber, eat the whole fruit.",
+        "Prunes are sold with and without pits. The figures here are for pitted fruit, so weigh prunes after removing the pit."
       ]
     },
     {
@@ -121,8 +121,8 @@
       "a": "About 0.7 g, for 9.5 g. Weigh your portion or edit grams in the calculator for a closer estimate."
     },
     {
-      "q": "How many prunes a day for constipation?",
-      "a": "One well-known trial used 50 g twice a day, roughly five or six prunes each time. Many people do well with less. Start lower, drink water, and talk to a clinician if constipation persists."
+      "q": "How much fiber is in one prune?",
+      "a": "One pitted prune weighs about 9.5 g and has roughly 0.7 g of fiber, so it takes a handful to make a difference."
     },
     {
       "q": "Are prunes high in sugar?",
@@ -134,7 +134,7 @@
     "fiber-in-orange",
     "fiber-in-foods"
   ],
-  "updated": "2026-11-25",
+  "updated": "2026-12-22",
   "sources": [
     {
       "label": "USDA FoodData Central: Plums, dried (prunes), uncooked (FDC 168162)",
@@ -147,14 +147,9 @@
       "note": "28 g Daily Value used for the % figures"
     },
     {
-      "label": "Attaluri A, et al. Randomised clinical trial: dried plums (prunes) vs. psyllium for constipation. Aliment Pharmacol Ther. 2011",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/21488922/",
-      "note": "50 g prunes twice daily vs psyllium"
-    },
-    {
-      "label": "Mayo Clinic, Dietary fiber: Essential for a healthy diet",
-      "url": "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/fiber/art-20043983",
-      "note": "increase fiber gradually and drink enough water"
+      "label": "National Academies, Dietary Reference Intakes for Energy, Carbohydrate, Fiber (2005)",
+      "url": "https://nap.nationalacademies.org/catalog/10490/dietary-reference-intakes-for-energy-carbohydrate-fiber-fat-fatty-acids-cholesterol-protein-and-amino-acids",
+      "note": "25 g and 38 g daily Adequate Intakes for women and men aged 19–50"
     }
   ]
 }

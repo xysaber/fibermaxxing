@@ -1,5 +1,5 @@
 /**
- * Generate per-food fiber pages, the /fiber-in-foods hub, and audience pages.
+ * Generate per-food fiber pages, and the /fiber-in-foods hub.
  *
  *   node --import tsx scripts/food-pages/build.mjs
  *
@@ -15,12 +15,11 @@ import { parseMeal } from '../../src/lib/parseMeal.ts'
 import { LEGUMES_GRAINS } from './foods-legumes-grains.mjs'
 import { FRUIT } from './foods-fruit.mjs'
 import { VEG_NUTS } from './foods-veg-nuts.mjs'
-import { AUDIENCE } from './audience.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..')
 const outDir = join(root, 'src/content/pages')
-const UPDATED = '2026-11-25'
-const HUB_UPDATED = '2026-12-18'
+const UPDATED = '2026-12-22'
+const HUB_UPDATED = '2026-12-22'
 const DV = 28
 
 const usda = JSON.parse(readFileSync(join(root, 'src/data/usda-foods.json'), 'utf8')).foods
@@ -217,9 +216,9 @@ function foodPage(f) {
     },
     ...(f.extraSources ?? []),
     {
-      label: 'Mayo Clinic, Dietary fiber: Essential for a healthy diet',
-      url: 'https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/fiber/art-20043983',
-      note: 'increase fiber gradually and drink enough water',
+      label: 'National Academies, Dietary Reference Intakes for Energy, Carbohydrate, Fiber (2005)',
+      url: 'https://nap.nationalacademies.org/catalog/10490/dietary-reference-intakes-for-energy-carbohydrate-fiber-fat-fatty-acids-cholesterol-protein-and-amino-acids',
+      note: '25 g and 38 g daily Adequate Intakes for women and men aged 19–50',
     },
   ].filter(Boolean)
 
@@ -371,7 +370,7 @@ function hubPage() {
         a: 'The U.S. Adequate Intake is about 25 g a day for women and 38 g for men aged 19–50, and 28 g during pregnancy. The how much fiber per day guide lists every age group.',
       },
     ],
-    related: ['fibermaxxing-foods', 'how-much-fiber-per-day', 'fiber-for-weight-loss'],
+    related: ['fibermaxxing-foods', 'how-much-fiber-per-day'],
     updated: HUB_UPDATED,
     sources: [
       { label: 'USDA FoodData Central (SR Legacy)', url: 'https://fdc.nal.usda.gov/', note: 'fiber and calories per 100 g for every food' },
@@ -389,23 +388,10 @@ function hubPage() {
   }
 }
 
-function audiencePage(a) {
-  for (const m of [a.defaultMeal, ...a.examples]) checkMeal(m, a.slug)
-  return {
-    ...a,
-    publish: true,
-    layout: 'bands',
-    calculatorCta: 'Estimate this meal',
-    articleCta: 'Estimate a meal in the calculator',
-    sections: a.sections.map((s) => ({ heading: s.heading, paragraphs: s.paragraphs.map(tokens) })),
-    faqs: a.faqs.map((f) => ({ q: f.q, a: tokens(f.a) })),
-  }
-}
-
 // ——— Write ———
 mkdirSync(outDir, { recursive: true })
 for (const f of readdirSync(outDir)) rmSync(join(outDir, f))
-const pages = [...FOODS.map(foodPage), hubPage(), ...AUDIENCE.map(audiencePage)]
+const pages = [...FOODS.map(foodPage), hubPage()]
 for (const p of pages) {
   const text = JSON.stringify(p)
   const left = text.match(/\{\{[^}]*\}\}/)
@@ -413,12 +399,6 @@ for (const p of pages) {
   writeFileSync(join(outDir, `${p.slug}.json`), `${JSON.stringify(p, null, 2)}\n`)
 }
 
-const AUDIENCE_CARD = {
-  'fiber-on-glp-1': ['Fiber on GLP-1 meds', 'Targets, small-appetite foods, and constipation tips.', '25–38 g'],
-  'fiber-for-weight-loss': ['Fiber for weight loss', 'What a 30 g/day trial found, and the best foods per calorie.', '30 g'],
-  'fiber-for-ibs': ['Fiber for IBS', 'Soluble vs insoluble, and lower-FODMAP fiber sources.', 'Soluble'],
-  'fiber-during-pregnancy': ['Fiber in pregnancy', '28 g a day, constipation, and easy high-fiber foods.', '28 g'],
-}
 const index = [
   ...FOODS.map((f) => ({
     slug: f.pageSlug,
@@ -431,13 +411,6 @@ const index = [
     stat: `${fmt(f.primary.fiber)} g`,
   })),
   { slug: 'fiber-in-foods', kind: 'hub', title: 'Fiber in 50 foods', blurb: 'Every food ranked per serving, per 100 g, and per calorie.', stat: '50' },
-  ...AUDIENCE.map((a) => ({
-    slug: a.slug,
-    kind: 'audience',
-    title: AUDIENCE_CARD[a.slug][0],
-    blurb: AUDIENCE_CARD[a.slug][1],
-    stat: AUDIENCE_CARD[a.slug][2],
-  })),
 ]
 writeFileSync(join(root, 'src/content/guides-index.json'), `${JSON.stringify(index, null, 2)}\n`)
 

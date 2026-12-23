@@ -384,7 +384,7 @@ export function renderPlanLinkEmail(key: string): { subject: string; html: strin
   const font = '-apple-system,BlinkMacSystemFont,Segoe UI,Inter,Helvetica,Arial,sans-serif'
   const steps = [
     'Enter your daily target and about how much you eat now.',
-    'Pick Standard, GLP-1 or Gentle gut.',
+    'Pick Standard, Small plates or Slow start.',
     'Shop from the Week 1 list and start tomorrow morning.',
   ]
   const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>${esc(subject)}</title></head>
@@ -405,7 +405,7 @@ ${steps.map((s, i) => `<p style="margin:0 0 6px;font-size:15px;line-height:1.55;
 <p style="margin:16px 0 0;font-size:14px;line-height:1.6;color:#45524b">Not for you? Reply within 7 days and we will refund you in full. Stripe sends your receipt separately.</p>
 <p style="margin:16px 0 0;font-size:14px;line-height:1.6;color:#45524b">The GetFibermaxxing team</p>
 </div>
-<p style="margin:20px 4px 0;font-size:12px;line-height:1.6;color:#5f6b64">General guidance for healthy adults, not medical advice. If you have a digestive condition, are pregnant, or take GLP-1 medication, check with your clinician first. This is a one-time purchase email.</p>
+<p style="margin:20px 4px 0;font-size:12px;line-height:1.6;color:#5f6b64">A general eating plan for healthy adults, not medical advice. This is a one-time purchase email.</p>
 </div></body></html>`
   const text = [
     'Your 30-day plan is ready',
@@ -420,7 +420,7 @@ ${steps.map((s, i) => `<p style="margin:0 0 6px;font-size:15px;line-height:1.55;
     '',
     'The GetFibermaxxing team',
     '',
-    'General guidance for healthy adults, not medical advice.',
+    'A general eating plan for healthy adults, not medical advice.',
   ].join('\n')
   return { subject, html, text }
 }

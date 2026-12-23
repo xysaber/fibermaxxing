@@ -6,7 +6,7 @@
  * exact gram count the free calculator would show. `with` lists low-fiber parts of the meal
  * (protein, dairy, sauces) that are shown but not counted.
  *
- * Tracks: std = Standard, glp1 = GLP-1 (smaller plates), gentle = Gentle gut
+ * Tracks: std = Standard, glp1 = Small plates, gentle = Slow start (ids kept for saved buyer state)
  * (soluble fiber first; `legume: true` meals only from week 3, in small portions).
  */
 export type Slot = 'breakfast' | 'lunch' | 'dinner' | 'snack'
@@ -90,7 +90,7 @@ export const LIBRARY: LibMeal[] = [
   { id: 'l-quinoa-spinach', slot: 'lunch', name: 'Warm quinoa with spinach', tracks: ['gentle', 'glp1'],
     items: [G('1/2 cup cooked quinoa', 'Quinoa'), P('1/2 cup cooked spinach', 'Baby spinach'), P('1/2 cup cooked carrots', 'Carrots')], with: 'salmon or eggs' },
   { id: 'l-lentil-small', slot: 'lunch', name: 'Small lentil salad', tracks: ['gentle', 'glp1'], legume: true,
-    items: [B('1/4 cup chickpeas', 'Canned chickpeas'), P('1 cup mixed salad greens', 'Salad greens'), P('1 cup cucumber', 'Cucumbers')], with: 'tuna and olive oil', prep: 'Rinse canned chickpeas well; it makes them easier to digest.' },
+    items: [B('1/4 cup chickpeas', 'Canned chickpeas'), P('1 cup mixed salad greens', 'Salad greens'), P('1 cup cucumber', 'Cucumbers')], with: 'tuna and olive oil', prep: 'Rinse and drain canned chickpeas well.' },
   { id: 'l-barley-veg', slot: 'lunch', name: 'Barley vegetable bowl', tracks: ['std', 'gentle'],
     items: [G('1/2 cup cooked barley', 'Pearl barley'), P('1/2 cup cooked carrots', 'Carrots'), P('1/2 cup green beans', 'Green beans')], with: 'chicken' },
 

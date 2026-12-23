@@ -28,8 +28,8 @@ export const LEGUMES_GRAINS = [
     meal: '1 cup black beans, 1 cup brown rice, 1/2 avocado',
     faqs: [
       {
-        q: 'Do black beans cause gas?',
-        a: 'They can, especially if you rarely eat beans. Beans contain fermentable carbohydrates (galacto-oligosaccharides) that gut bacteria break down. Starting with 1/4 to 1/2 cup, rinsing canned beans, and increasing over a few weeks usually helps. Persistent symptoms are worth raising with a clinician.',
+        q: 'How should I start if I rarely eat beans?',
+        a: 'Start with 1/4 to 1/2 cup in a dish you already make, such as soup, rice, or a salad, and build up over a few weeks. Rinse canned beans first.',
       },
       {
         q: 'Black beans or pinto beans: which has more fiber?',
@@ -116,7 +116,7 @@ export const LEGUMES_GRAINS = [
     prep: {
       heading: 'Cook dried kidney beans thoroughly',
       paragraphs: [
-        'Raw or undercooked red kidney beans contain a natural lectin (phytohaemagglutinin) that can cause severe stomach upset. Soak dried beans, then boil them hard for at least 10 minutes before simmering until soft. Slow cookers on low may not get hot enough to do this on their own. Canned kidney beans are already cooked.',
+        'Raw or undercooked red kidney beans contain a natural lectin (phytohaemagglutinin) and should not be eaten. Soak dried beans, then boil them hard for at least 10 minutes before simmering until soft. Slow cookers on low may not get hot enough to do this on their own. Canned kidney beans are already cooked.',
         'USDA’s canned row includes the liquid, which is why it shows less fiber per 100 g than drained cooked beans. If you drain and rinse, the cooked-bean figures are the closer match.',
       ],
     },
@@ -196,7 +196,7 @@ export const LEGUMES_GRAINS = [
       },
       {
         q: 'Is one cup of navy beans too much fiber at once?',
-        a: 'For someone used to beans, many people tolerate it fine. If your usual intake is low, start with a quarter or half cup and drink water with it, then build up over a few weeks.',
+        a: 'It is a large share of a day’s target. If you rarely eat beans, start with a quarter or half cup and build up over a few weeks.',
       },
     ],
   },
@@ -405,7 +405,7 @@ export const LEGUMES_GRAINS = [
       ['1 cup, cooked (pearled)', 157],
       ['1/2 cup, cooked (pearled)', 78.5],
     ],
-    why: 'Barley is one of the few grains, along with oats, that is naturally rich in beta-glucan, a soluble fiber. The FDA allows a heart-health claim for foods with enough beta-glucan from barley or oats, as part of a diet low in saturated fat and cholesterol. Even pearled barley, which has had some bran polished off, is one of the higher-fiber grains per cooked cup.',
+    why: 'Barley is one of the few grains, along with oats, that is naturally rich in beta-glucan, a soluble fiber. Even pearled barley, which has had some bran polished off, is one of the higher-fiber grains per cooked cup.',
     prep: {
       heading: 'Pearled vs hulled barley',
       paragraphs: [
@@ -422,7 +422,7 @@ export const LEGUMES_GRAINS = [
       },
       {
         q: 'Does barley contain gluten?',
-        a: 'Yes. Barley contains gluten and is not suitable for people with celiac disease.',
+        a: 'Yes. Barley contains gluten, as do wheat and rye.',
       },
     ],
   },
@@ -565,12 +565,12 @@ export const LEGUMES_GRAINS = [
       ['1 tbsp', 3.6],
       ['1/4 cup', 14.5],
     ],
-    why: 'Wheat bran is the outer layer of the wheat kernel, sold on its own as unprocessed bran or used in bran cereals and muffins. By weight it is one of the most concentrated food sources of fiber, and that fiber is mostly the insoluble kind that adds bulk to stool.',
+    why: 'Wheat bran is the outer layer of the wheat kernel, sold on its own as unprocessed bran or used in bran cereals and muffins. By weight it is one of the most concentrated food sources of fiber, and that fiber is mostly the insoluble kind.',
     prep: {
       heading: 'How to use bran without overdoing it',
       paragraphs: [
-        'Because bran is so concentrated, a small spoonful goes a long way. Start with a tablespoon stirred into oatmeal, yogurt, or batter and increase over a couple of weeks, with plenty of fluids.',
-        'Some people with irritable bowel syndrome find that insoluble fiber such as wheat bran makes bloating or pain worse. Clinical guidelines for IBS favor soluble fiber instead; see the [IBS page](/fiber-for-ibs).',
+        'Because bran is so concentrated, a small spoonful goes a long way. Start with a tablespoon stirred into oatmeal, yogurt, or batter and increase over a couple of weeks.',
+        'Bran soaks up liquid, so add a splash more milk or water to batters and hot cereal. Store it airtight in the fridge or freezer to keep it fresh.',
       ],
     },
     tips: 'A tablespoon or two in a muffin batter or a bowl of cereal is enough for most people. Bran cereals are another route; the calculator includes several by name.',
@@ -578,7 +578,7 @@ export const LEGUMES_GRAINS = [
     faqs: [
       {
         q: 'Is wheat bran soluble or insoluble fiber?',
-        a: 'Mostly insoluble. It adds bulk and speeds transit for many people, which is why it is a traditional remedy for constipation.',
+        a: 'Mostly insoluble. It does not dissolve or gel in water, which is why bran keeps its coarse texture in cereal and muffins.',
       },
       {
         q: 'Is wheat bran the same as oat bran?',

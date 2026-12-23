@@ -18,7 +18,7 @@ type Phase = 'checking' | 'ready' | 'pending' | 'error'
 
 const STEPS = [
   { title: 'Set your numbers', copy: 'Your daily target and about how much you eat now.' },
-  { title: 'Pick a version', copy: 'Standard, GLP-1 or Gentle gut. You can switch later.' },
+  { title: 'Pick a version', copy: 'Standard, Small plates or Slow start. You can switch later.' },
   { title: 'Shop for Week 1', copy: 'The list is on the Week 1 page. Start tomorrow morning.' },
 ]
 

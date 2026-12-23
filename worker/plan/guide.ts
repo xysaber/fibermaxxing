@@ -7,10 +7,10 @@ export type WeekGuide = { title: string; focus: string; tips: string[] }
 const COMMON: WeekGuide[] = [
   {
     title: 'Start where you are',
-    focus: 'One high-fiber breakfast every day. Notice which foods sit well with you.',
+    focus: 'One high-fiber breakfast every day. Notice which foods you enjoy most.',
     tips: [
-      'Drink a glass of water with each high-fiber meal.',
-      'Some extra gas this week is normal. It usually settles within 1–2 weeks.',
+      'Keep oats, chia or whole-grain bread where you can see them.',
+      'If breakfast is already high in fiber, keep it and move on to lunch early.',
       'Prep two breakfasts the night before so busy mornings still count.',
     ],
   },
@@ -19,8 +19,8 @@ const COMMON: WeekGuide[] = [
     focus: 'Make lunch the second high-fiber meal of the day: a whole grain, beans or lentils, or a big vegetable side.',
     tips: [
       'Cook one pot of grains or lentils on Sunday and use it for 3–4 lunches.',
-      'Canned beans count. Rinse them to cut the salt and some of the gas.',
-      'Feeling bloated? Stay at last week’s goal for 3 more days before moving up.',
+      'Canned beans count. Rinse them to cut the salt.',
+      'Going too fast? Stay at last week’s goal for 3 more days before moving up.',
     ],
   },
   {
@@ -38,7 +38,7 @@ const COMMON: WeekGuide[] = [
     tips: [
       'Write down your 5 favorite meals from this plan. That list is your shopping list from now on.',
       'Eating out? Pick the dish with beans, lentils or vegetables as the base.',
-      'Keep drinking water; your fiber is now much higher than when you started.',
+      'Check one normal day in the free calculator to see how far you have come.',
     ],
   },
 ]
@@ -55,26 +55,26 @@ const TRACK_NOTES: Record<Track, { intro: string; step: number; weekFocus: Parti
     step: 3,
     weekFocus: {
       1: 'Eat protein first, then the fiber part of the meal. Small portions, spread across the day.',
-      2: 'Add a small fiber food to lunch. If you feel full fast, move it to a snack instead.',
+      2: 'Add a small fiber food to lunch. If lunch is already big enough, move it to a snack instead.',
     },
     extraTips: [
-      'GLP-1 medicines slow digestion, so constipation is common. Fiber plus water helps; fiber without water can make it worse.',
-      'If nausea is bad on a given day, skip the step-up and eat what sits well. Pick up the plan tomorrow.',
-      'Ask your prescriber before adding fiber supplements such as psyllium.',
+      'Use small bowls and plates; the menus in this version are built around smaller portions.',
+      'Missed a day? Skip it and pick up the plan tomorrow.',
+      'Leftover half portions make an easy snack or next-day lunch.',
     ],
   },
   gentle: {
-    intro: 'For sensitive stomachs. Steps up about 3 g a week, soluble fiber first (oats, chia, kiwi, cooked vegetables). Beans and lentils start in week 3, in small portions.',
+    intro: 'For a slower ramp. Steps up about 3 g a week, starting with oats, chia, kiwi and cooked vegetables. Beans and lentils start in week 3, in small portions.',
     step: 3,
     weekFocus: {
-      1: 'Soluble fiber first: oats, chia, kiwi, cooked carrots and potatoes with skin. No beans yet.',
-      2: 'Add a whole grain at lunch. Still no beans; keep vegetables cooked if raw ones bother you.',
-      3: 'Try a small portion of canned, rinsed chickpeas. If it goes well, keep it; if not, go back to week 2 foods.',
+      1: 'Start simple: oats, chia, kiwi, cooked carrots and potatoes with skin. No beans yet.',
+      2: 'Add a whole grain at lunch. Still no beans; keep vegetables cooked if you prefer them that way.',
+      3: 'Try a small portion of canned, rinsed chickpeas. If you like it, keep it; if not, stay with week 2 foods.',
     },
     extraTips: [
-      'Cooked vegetables are usually easier than raw. Peel and cook if something bothers you.',
-      'Kiwis (2 a day) and oats are among the gentlest ways to add fiber.',
-      'If you have IBS or another gut condition, your clinician or dietitian may suggest a specific approach such as low-FODMAP. Follow that first.',
+      'Cooked vegetables shrink, so a cup of cooked holds more fiber than a cup of raw.',
+      'Kiwis and oats are easy to repeat: no cooking for one, five minutes for the other.',
+      'Repeat a week if you want more time. The menus stay the same.',
     ],
   },
 }
@@ -91,8 +91,8 @@ export function buildGuide() {
         'If you did not reach it, stay at your current level for another week. Slow is fine.',
       ],
     },
-    bloating: 'Stay on last week’s goal for 3 more days and drink an extra glass of water with each high-fiber meal. Most people adjust within 1–2 weeks. See a clinician if you have pain, blood in your stool, or symptoms that do not settle.',
+    slowDown: 'Stay on last week’s goal for 3 more days, then move up. There is no deadline: a slower ramp gets you to the same target.',
     sources: PLAN_SOURCES,
-    disclaimer: 'General guidance for healthy adults, not medical advice. If you have a digestive condition, are pregnant, or take GLP-1 medication, check with your clinician before changing your diet. Gram counts from USDA FoodData Central (SR Legacy) and typical U.S. nutrition labels.',
+    disclaimer: 'A general eating plan for healthy adults, not medical advice. Gram counts from USDA FoodData Central (SR Legacy) and typical U.S. nutrition labels.',
   }
 }

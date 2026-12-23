@@ -83,7 +83,7 @@
     {
       "heading": "Whole vs ground flax",
       "paragraphs": [
-        "Whole flaxseeds often pass through the gut intact, so grinding is recommended to absorb the fats. For fiber, both forms count. A tablespoon of ground flax weighs less than a tablespoon of whole seeds, so it has less fiber per spoon.",
+        "Whole flaxseeds are small and slippery, so many go unchewed; ground flax mixes into food more evenly. For fiber, both forms count. A tablespoon of ground flax weighs less than a tablespoon of whole seeds, so it has less fiber per spoon.",
         "Ground flax goes rancid faster. Store it in the fridge or freezer, or grind small batches."
       ]
     },
@@ -97,7 +97,7 @@
     {
       "heading": "Adding flaxseed to your day",
       "paragraphs": [
-        "Stir 1–2 tablespoons of ground flax into oatmeal, yogurt, smoothies, or pancake batter. Increase gradually and drink water.",
+        "Stir 1–2 tablespoons of ground flax into oatmeal, yogurt, smoothies, or pancake batter. Increase gradually.",
         "Example: 2 tbsp ground flaxseed, 1 cup oatmeal, 1/2 cup raspberries. Using the same USDA values as the calculator, that comes to about 11.8 g of fiber, with 3.8 g from the flaxseed. Adjust the amounts in the calculator to match your plate."
       ]
     }
@@ -126,7 +126,7 @@
     },
     {
       "q": "How much flaxseed a day?",
-      "a": "Many people use 1–2 tablespoons of ground flax a day. If you take medications, ask your pharmacist, since large amounts of fiber can affect absorption timing."
+      "a": "Many people use 1–2 tablespoons of ground flax a day. There is no official serving, so count what you add toward your daily total."
     }
   ],
   "related": [
@@ -134,7 +134,7 @@
     "fiber-in-dark-chocolate",
     "fiber-in-foods"
   ],
-  "updated": "2026-11-25",
+  "updated": "2026-12-22",
   "sources": [
     {
       "label": "USDA FoodData Central: Seeds, flaxseed (FDC 169414)",
@@ -147,9 +147,9 @@
       "note": "28 g Daily Value used for the % figures"
     },
     {
-      "label": "Mayo Clinic, Dietary fiber: Essential for a healthy diet",
-      "url": "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/fiber/art-20043983",
-      "note": "increase fiber gradually and drink enough water"
+      "label": "National Academies, Dietary Reference Intakes for Energy, Carbohydrate, Fiber (2005)",
+      "url": "https://nap.nationalacademies.org/catalog/10490/dietary-reference-intakes-for-energy-carbohydrate-fiber-fat-fatty-acids-cholesterol-protein-and-amino-acids",
+      "note": "25 g and 38 g daily Adequate Intakes for women and men aged 19–50"
     }
   ]
 }

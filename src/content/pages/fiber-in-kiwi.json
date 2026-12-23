@@ -77,14 +77,14 @@
       "heading": "How much fiber is in kiwi?",
       "paragraphs": [
         "USDA FoodData Central lists kiwifruit, green, raw at 3 g of fiber per 100 g. One serving (1 kiwifruit; 69 g) therefore has about 2.1 g of fiber and 42 calories. That is 7% of the 28 g Daily Value on U.S. Nutrition Facts labels, or 8% of a 25 g day and 5% of a 38 g day.",
-        "Kiwifruit is small, so one fruit gives a couple of grams of fiber. It has drawn research interest because, in clinical trials, eating two green kiwifruit a day improved bowel movement frequency in people with chronic constipation."
+        "Kiwifruit is small, so one fruit gives a couple of grams of fiber. Two make a more useful serving, and they are easy to eat with a spoon."
       ]
     },
     {
-      "heading": "Kiwi skin and the “two a day” habit",
+      "heading": "Kiwi skin, green and gold",
       "paragraphs": [
         "The fuzzy skin of green kiwi is edible and adds fiber, although USDA’s entry is for peeled fruit. If the texture is fine for you, washing and eating the skin gives a bit more.",
-        "Studies on kiwifruit and constipation typically used two green kiwifruit per day for several weeks. If you try it, give it time and keep fluids up; for ongoing constipation, a clinician can check for other causes."
+        "Gold kiwi has smoother skin and a sweeter taste. It also has about half the fiber: USDA lists 1.4 g per 100 g for SunGold kiwifruit and 3 g for green. The figures on this page are for green."
       ]
     },
     {
@@ -125,8 +125,8 @@
       "a": "Yes, the skin of green and gold kiwi is edible. Wash it well. It adds some fiber and texture."
     },
     {
-      "q": "Is kiwi good for constipation?",
-      "a": "Several clinical trials found two green kiwifruit a day improved stool frequency in adults with constipation. It is a reasonable food-first option, not a replacement for medical advice."
+      "q": "How many kiwis make a serving?",
+      "a": "One kiwifruit weighs about 69 g without skin. Two are close to a cup of other fruit by weight, which is why the table lists both."
     }
   ],
   "related": [
@@ -134,7 +134,7 @@
     "fiber-in-mango",
     "fiber-in-foods"
   ],
-  "updated": "2026-11-25",
+  "updated": "2026-12-22",
   "sources": [
     {
       "label": "USDA FoodData Central: Kiwifruit, green, raw (FDC 168153)",
@@ -147,14 +147,9 @@
       "note": "28 g Daily Value used for the % figures"
     },
     {
-      "label": "American College of Gastroenterology, Evidence-Based GI: Kiwifruit to improve stool frequency in mild constipation (2023)",
-      "url": "https://gi.org/journals-publications/ebgi/schoenfeld_aug2023/",
-      "note": "summary of the two-kiwifruit-a-day trial"
-    },
-    {
-      "label": "Mayo Clinic, Dietary fiber: Essential for a healthy diet",
-      "url": "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/fiber/art-20043983",
-      "note": "increase fiber gradually and drink enough water"
+      "label": "National Academies, Dietary Reference Intakes for Energy, Carbohydrate, Fiber (2005)",
+      "url": "https://nap.nationalacademies.org/catalog/10490/dietary-reference-intakes-for-energy-carbohydrate-fiber-fat-fatty-acids-cholesterol-protein-and-amino-acids",
+      "note": "25 g and 38 g daily Adequate Intakes for women and men aged 19–50"
     }
   ]
 }

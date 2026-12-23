@@ -16,7 +16,7 @@ export const PLAN_SALES_META = {
   path: '/30-day-plan',
   title: '30-Day High-Fiber Plan: Daily Menus to Reach Your Target | GetFibermaxxing',
   description:
-    'A week-by-week plan from what you eat now to your daily fiber target: 28 days of menus with gram counts, weekly shopping lists, and GLP-1 and gentle-gut versions. $9 launch price.',
+    'A week-by-week plan from what you eat now to your daily fiber target: 28 days of menus with gram counts, weekly shopping lists, and small-plate and slow-start versions. $9 launch price.',
 }
 
 export const PLAN_FAQS = [
@@ -26,7 +26,7 @@ export const PLAN_FAQS = [
   },
   {
     q: 'How is my weekly goal set?',
-    a: 'Enter your daily target from the calculator and roughly how much fiber you eat now. The plan steps up about 5 g a week (3 g in the GLP-1 and Gentle-gut versions) until you reach your target, and picks menus that land near each week’s goal.',
+    a: 'Enter your daily target from the calculator and roughly how much fiber you eat now. The plan steps up about 5 g a week (3 g in the Small plates and Slow start versions) until you reach your target, and picks menus that land near each week’s goal.',
   },
   {
     q: 'What if it is not for me?',
@@ -34,31 +34,31 @@ export const PLAN_FAQS = [
   },
   {
     q: 'Where do the numbers come from?',
-    a: 'Every gram count comes from USDA FoodData Central, the same data the free calculator uses, so you can type any day into the calculator and get the same total. The targets, pacing and version rules are listed with their sources below.',
+    a: 'Every gram count comes from USDA FoodData Central, the same data the free calculator uses, so you can type any day into the calculator and get the same total. The daily targets are listed with their source below.',
   },
   {
     q: 'Is this medical advice?',
-    a: 'No. It is a general eating plan for healthy adults. If you have a digestive condition, are pregnant, or take GLP-1 medication, follow your clinician’s advice first.',
+    a: 'No. It is a general eating plan for healthy adults: menus, gram counts and shopping lists.',
   },
 ]
 
 const VERSIONS = [
   { name: 'Standard', pace: 'About +5 g a week', copy: 'Beans, whole grains, fruit and seeds, added one meal at a time.' },
   {
-    name: 'GLP-1',
+    name: 'Small plates',
     pace: 'About +3 g a week, smaller plates',
-    copy: 'For smaller appetites. Protein first, fiber in small portions spread across the day, extra water.',
+    copy: 'Protein first, with fiber in small portions spread across the day.',
   },
   {
-    name: 'Gentle gut',
-    pace: 'About +3 g a week, soluble fiber first',
+    name: 'Slow start',
+    pace: 'About +3 g a week, simple foods first',
     copy: 'Oats, chia, kiwi and cooked vegetables first. Beans come in week 3, in small portions.',
   },
 ]
 
 const WEEKS = [
-  { label: 'Week 1', title: 'Start where you are', copy: 'One high-fiber breakfast a day. Find which foods sit well.' },
-  { label: 'Week 2', title: 'Fix lunch', copy: 'Beans, lentils or whole grains at lunch, plus more water.' },
+  { label: 'Week 1', title: 'Start where you are', copy: 'One high-fiber breakfast a day. Find the foods you like.' },
+  { label: 'Week 2', title: 'Fix lunch', copy: 'Beans, lentils or whole grains at lunch.' },
   { label: 'Week 3', title: 'Close the gap', copy: 'Half-plate vegetables at dinner and a fiber snack.' },
   { label: 'Week 4 + days 29–30', title: 'Make it automatic', copy: 'Hold your target and keep your go-to meals.' },
 ]
@@ -66,8 +66,8 @@ const WEEKS = [
 const INSIDE = [
   '28 daily menus, sized to your weekly goal',
   '4 weekly shopping lists',
-  'Standard, GLP-1 and Gentle-gut versions',
-  'What to do if you feel bloated',
+  'Standard, Small plates and Slow start versions',
+  'What to do if you want to slow down',
   'Printable 30-day tracker',
 ]
 
@@ -187,10 +187,10 @@ export function PlanSalesPage() {
       <section className="pl-hero pl-band">
         <div className="pl-hero-copy">
           <p className="pl-kicker pl-kicker-amber">30-day plan · launch price</p>
-          <h1>Reach your fiber target in 30 days, without the bloating</h1>
+          <h1>Reach your fiber target in 30 days, one week at a time</h1>
           <p className="pl-lede">
             A week-by-week ramp from what you eat now to your calculator target. 28 days of meals with gram counts, a
-            shopping list for each week, and versions for GLP-1 users and sensitive stomachs.
+            shopping list for each week, and versions for smaller plates and a slower start.
           </p>
           <ul className="pl-trust">
             <li><Check />Gram counts from USDA FoodData Central</li>
@@ -289,8 +289,8 @@ export function PlanSalesPage() {
         <div className="pl-section-head">
           <h2>Where the plan’s rules come from</h2>
           <p>
-            Targets, pacing and the GLP-1 and Gentle-gut adjustments follow public guidance. Where we made a judgment call,
-            it says so.
+            Daily targets and gram counts come from the public references below. The weekly pace and the three versions are our
+            own editorial choices.
           </p>
         </div>
         <SourceList sources={PLAN_SOURCES} />
@@ -305,8 +305,7 @@ export function PlanSalesPage() {
         </div>
         <BuyButton place="footer" className="pl-buy-inline" />
         <p className="pl-fine pl-final-note">
-          Gram counts from USDA FoodData Central. For education, not medical advice. If you have a digestive condition, are
-          pregnant, or take GLP-1 medication, check with your clinician before changing your diet.
+          Gram counts from USDA FoodData Central. For education, not medical advice.
         </p>
         <RecoverLink />
       </section>

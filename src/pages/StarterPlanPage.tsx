@@ -13,7 +13,7 @@ export const STARTER_PLAN_META = {
   path: '/7-day-plan',
   title: 'Free 7-Day Fiber Plan: Easy Meal Ideas | GetFibermaxxing',
   description:
-    'A free 7-day plan for eating more fiber without the bloating: breakfast, lunch, snack and dinner ideas with gram counts from USDA data.',
+    'A free 7-day plan for eating more fiber one small step at a time: breakfast, lunch, snack and dinner ideas with gram counts from USDA data.',
 }
 
 const UTM = 'utm_source=plan7&utm_medium=web'
@@ -32,7 +32,7 @@ function Arrow() {
 
 function daySub(d: (typeof STARTER_DAYS)[number]): string {
   if (d.day === 1) return 'A 60-second check'
-  if (d.day === 6) return 'Keeping it comfortable'
+  if (d.day === 6) return 'Spread it out'
   if (d.day === 7) return 'Compare with Day 1'
   return `${d.options.length} options · ${(d.adds ?? '').replace('+', '')}`
 }

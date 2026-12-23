@@ -63,7 +63,7 @@ export function HomePage() {
               </div>
             </dl>
             <p className="hero-reviewed">
-              Updated December 20, 2026 · <a href="#method">Method and sources</a> ·{' '}
+              Updated December 22, 2026 · <a href="#method">Method and sources</a> ·{' '}
               <Link to="/about">Editorial standards</Link>
             </p>
           </div>
@@ -82,7 +82,7 @@ export function HomePage() {
           variant="card"
           kicker="Free"
           title="7-day starter plan"
-          copy="Add fiber slowly without the bloating. One short email a day with one easy change, sized so your gut keeps up."
+          copy="Add fiber gradually. One short email a day with one easy step."
           button="Get the plan"
         />
         <div className="plan-card-dark">
@@ -90,7 +90,7 @@ export function HomePage() {
           <h3>30-day Fibermaxxing plan</h3>
           <p>
             A week-by-week ramp to your target, with daily menus, shopping lists, and versions for
-            GLP-1 users and sensitive stomachs.
+            smaller plates and a slower start.
           </p>
           <p className="plan-card-price">
             <strong>$9</strong> <s>$14.99</s> <span>one-time, 7-day refund</span>

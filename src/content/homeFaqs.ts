@@ -2,7 +2,7 @@
 export const HOME_FAQS = [
   {
     q: 'What is fibermaxxing?',
-    a: 'Eating enough fiber on purpose to reach your daily target, mainly from plants such as beans, oats, fruit, vegetables, nuts, and seeds. It is a social-media name for a simple habit, not a medical diet.',
+    a: 'Eating enough fiber on purpose to reach your daily target, mainly from plants such as beans, oats, fruit, vegetables, nuts, and seeds. It is a social-media name for a simple habit, not a special diet.',
   },
   {
     q: 'How much fiber should I eat per day?',
@@ -14,11 +14,11 @@ export const HOME_FAQS = [
   },
   {
     q: 'Is this fibermaxxing calculator medical advice?',
-    a: 'No. Fiber totals are approximate estimates for education and self-tracking only. If you have a digestive condition or take medication, check with a qualified clinician before making large diet changes.',
+    a: 'No. Fiber totals are approximate estimates for education and self-tracking only.',
   },
   {
-    q: 'How do I add fiber without bloating?',
-    a: 'Go slowly. Add one high-fiber food at a time and give your gut a few days to adjust before adding the next. Spread fiber across breakfast, lunch, dinner, and snacks instead of one large meal, and drink enough fluids, because fiber holds water. The NIDDK advises adding fiber gradually to limit gas and bloating. If symptoms persist, talk to a clinician.',
+    q: 'How do I add more fiber to my day?',
+    a: 'Go slowly. Add one high-fiber food at a time and keep it for a few days before adding the next. Spread fiber across breakfast, lunch, dinner, and snacks instead of one large meal. A pear at breakfast (5.5 g) and half a cup of lentils at lunch (7.8 g) already add about 13 g.',
   },
   {
     q: 'Which foods have the most fiber per serving?',
@@ -26,7 +26,7 @@ export const HOME_FAQS = [
   },
   {
     q: 'What is the difference between the 7-day starter plan and the 30-day plan?',
-    a: 'The 7-day starter plan is free: one short email each morning for a week, each with one easy change. The 30-day Fibermaxxing plan is a one-time purchase ($9 launch price, 7-day refund). It ramps you week by week from what you eat now to your daily target, with meal plans, shopping lists, and versions for GLP-1 users and sensitive stomachs.',
+    a: 'The 7-day starter plan is free: one short email each morning for a week, each with one easy change. The 30-day Fibermaxxing plan is a one-time purchase ($9 launch price, 7-day refund). It ramps you week by week from what you eat now to your daily target, with meal plans, shopping lists, and versions for smaller plates and a slower start.',
   },
   {
     q: 'Do I need an account?',

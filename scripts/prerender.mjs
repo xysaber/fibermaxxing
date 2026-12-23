@@ -12,7 +12,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const dist = join(root, 'dist')
 const siteUrl = 'https://www.getfibermaxxing.com'
 const allPages = JSON.parse(readFileSync(join(root, 'src/content/seo-pages.json'), 'utf8'))
-// Long-tail pages (per-food, hub, audience) live one JSON per page; see scripts/food-pages/build.mjs.
+// Long-tail pages (per-food, hub) live one JSON per page; see scripts/food-pages/build.mjs.
 const longTailDir = join(root, 'src/content/pages')
 const longTail = readdirSync(longTailDir)
   .filter((f) => f.endsWith('.json'))
