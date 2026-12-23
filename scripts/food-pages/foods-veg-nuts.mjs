@@ -60,7 +60,7 @@ export const VEG_NUTS = [
       },
       {
         q: 'Do frozen Brussels sprouts have as much fiber?',
-        a: 'They are close. Freezing does not remove fiber, so differences mostly come from water and how tightly the cup is packed.',
+        a: 'At least as much. USDA lists 4.1 g per 100 g for frozen sprouts after boiling, and 2.6 g for fresh sprouts after boiling.',
       },
     ],
   },

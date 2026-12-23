@@ -61,7 +61,8 @@ function PortionComparison({
 
   return (
     <section className={`${className} data-table-v2`} aria-labelledby={headingId}>
-      <div className="data-table-head">
+      {/* A long title leaves no room beside it, so the note goes below, left-aligned. */}
+      <div className={table.caption.length > 36 ? 'data-table-head data-table-head--stack' : 'data-table-head'}>
         <h2 id={headingId}>{table.caption}</h2>
         {table.note ? <p className="data-table-note">{table.note}</p> : null}
       </div>

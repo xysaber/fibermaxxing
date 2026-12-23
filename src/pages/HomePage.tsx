@@ -82,7 +82,7 @@ export function HomePage() {
           variant="card"
           kicker="Free"
           title="7-day starter plan"
-          copy="Add fiber in small steps. One short email a day with one easy change and the grams it adds."
+          copy="Add fiber gradually. One short email a day with one easy step."
           button="Get the plan"
         />
         <div className="plan-card-dark">

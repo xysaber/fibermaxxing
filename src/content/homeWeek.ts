@@ -60,10 +60,10 @@ export const HOME_WEEK: WeekDay[] = [
   },
   {
     day: 'Day 6',
-    subject: 'Go slow and drink water',
+    subject: 'Spread it out',
     adds: '',
     heading: 'Spread it out',
-    move: 'Spread today’s fiber across meals, and drink water through the day.',
+    move: 'Move some of today’s fiber from your biggest meal to a smaller one.',
     why: 'Fiber is easier to keep up when every meal carries some. If this week feels fast, stay at today’s level for a few days.',
     tip: 'One huge high-fiber bowl is harder to repeat than the same fiber over three meals.',
   },

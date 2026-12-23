@@ -268,7 +268,7 @@ export const FRUIT = [
       ['1/3 medium avocado (label serving)', 50],
       ['1 large avocado (flesh)', 201],
     ],
-    why: 'A whole avocado carries more fiber than almost any other fruit, but it is also calorie-dense, so most people eat a third to a half at a time. Avocado fat and fiber together are part of why it is filling.',
+    why: 'A whole avocado carries more fiber than almost any other fruit, but it is also calorie-dense, so most people eat a third to a half at a time.',
     prep: {
       heading: 'Portion sizes and guacamole',
       paragraphs: [
@@ -305,7 +305,7 @@ export const FRUIT = [
       heading: 'Kiwi skin, green and gold',
       paragraphs: [
         'The fuzzy skin of green kiwi is edible and adds fiber, although USDA’s entry is for peeled fruit. If the texture is fine for you, washing and eating the skin gives a bit more.',
-        'Gold kiwi has smoother skin and a sweeter taste. This page uses USDA’s green kiwifruit entry, so treat it as an estimate if you buy gold.',
+        'Gold kiwi has smoother skin and a sweeter taste. It also has about half the fiber: USDA lists 1.4 g per 100 g for SunGold kiwifruit and 3 g for green. The figures on this page are for green.',
       ],
     },
     tips: 'Two kiwis with breakfast is a simple routine. They also work sliced into yogurt or blended into a green smoothie.',

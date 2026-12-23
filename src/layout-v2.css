@@ -240,6 +240,11 @@
   max-width: none;
 }
 
+/* Directly under the beige hero band: keep the heading off its edge */
+.app > .hero + .seo-data-table-wrap, .app > :where(main) > .hero + .seo-data-table-wrap {
+  padding-top: 64px;
+}
+
 .data-table-v2 {
   display: flex;
   flex-direction: column;
@@ -272,6 +277,17 @@
   line-height: 1.5;
   color: var(--ink-faint);
   text-align: right;
+}
+
+.data-table-head--stack {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.data-table-head--stack .data-table-note {
+  max-width: 720px;
+  text-align: left;
 }
 
 .data-table-v2 .seo-portion-table-wrap {
@@ -875,6 +891,10 @@
 
   .app > .seo-data-table-wrap, .app > :where(main) > .seo-data-table-wrap {
     padding-bottom: 48px;
+  }
+
+  .app > .hero + .seo-data-table-wrap, .app > :where(main) > .hero + .seo-data-table-wrap {
+    padding-top: 32px;
   }
 
   /* Hub */

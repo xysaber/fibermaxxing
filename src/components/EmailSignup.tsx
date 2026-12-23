@@ -56,7 +56,7 @@ export function EmailSignup({ source, targetG, gapG, variant = 'section', kicker
   const copyBlock = (
     <p className="email-signup-copy">
       {copy ??
-        'One short email a day with one easy change, with the grams it adds. Unsubscribe anytime.'}
+        'One short email a day with one easy step. Unsubscribe anytime.'}
     </p>
   )
 
