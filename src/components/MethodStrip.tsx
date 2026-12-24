@@ -5,7 +5,7 @@ const USDA_FDC_URL = 'https://fdc.nal.usda.gov/'
 export function MethodStrip() {
   return (
     <section className="method-strip" id="method">
-      <h2>How it works</h2>
+      <h2>How the fiber calculator works</h2>
       <ol className="method-steps">
         <li>
           <span className="method-step-n" aria-hidden="true">1</span>

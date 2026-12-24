@@ -63,7 +63,7 @@ export function HomePage() {
               </div>
             </dl>
             <p className="hero-reviewed">
-              Updated December 22, 2026 · <a href="#method">Method and sources</a> ·{' '}
+              Updated December 23, 2026 · <a href="#method">Method and sources</a> ·{' '}
               <Link to="/about">Editorial standards</Link>
             </p>
           </div>

@@ -142,9 +142,9 @@ function writePageHtml(slug, html) {
 // Homepage
 {
   const html = injectHead(shell, {
-    title: 'Fibermaxxing Calculator & Daily Fiber Tracker | GetFibermaxxing',
+    title: 'Fiber Calculator: Add Up Your Daily Fiber | GetFibermaxxing',
     description:
-      'Free fibermaxxing calculator. Estimate daily fiber from your meals with USDA-based values and U.S. Adequate Intake targets. No signup.',
+      'Free fiber calculator: type what you ate and see your total grams against your daily target. 4,044 USDA foods, editable portions, no signup.',
     path: '/',
     faqs: HOME_FAQS,
   }).replace('<div id="root"></div>', `<div id="root">${renderPage('/')}</div>`)

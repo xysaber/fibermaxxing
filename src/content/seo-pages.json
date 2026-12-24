@@ -880,11 +880,12 @@
       {
         "label": "Harvard T.H. Chan School of Public Health, The Nutrition Source: Fiber",
         "url": "https://nutritionsource.hsph.harvard.edu/carbohydrates/fiber/",
-        "note": "soluble vs insoluble fiber and food sources"
+        "note": "which foods supply fiber"
       }
     ],
     "dataTable": {
       "caption": "Where the fiber comes from in each blend",
+      "wrapOnPhone": true,
       "columns": [
         "Ingredient",
         "Portion",
@@ -1148,7 +1149,7 @@
         "note": "USDA FoodData Central"
       },
       {
-        "label": "Raspberries, 1 cup",
+        "label": "Raspberries, 1 cup fresh",
         "value": "~8g",
         "note": "USDA FoodData Central"
       }
@@ -1174,7 +1175,7 @@
       },
       {
         "q": "Are canned beans as good as dried?",
-        "a": "For fiber, yes. Rinse canned beans to reduce sodium."
+        "a": "Close. A cup of drained canned chickpeas has about 10.5 g of fiber and a cup cooked from dry about 12.5 g, because canned beans hold more water. Rinse canned beans to reduce sodium."
       },
       {
         "q": "Can supplements replace these foods?",
@@ -1201,7 +1202,7 @@
       {
         "heading": "Daily add-ons: berries, seeds, and fruit with skin",
         "paragraphs": [
-          "These are small portions that stack: a cup of raspberries (about 8 g), an apple with skin (about 4.4 g), a tablespoon of chia (about 4.1 g). One with each meal adds about 16 g without changing what you cook.",
+          "These are small portions that stack: a cup of fresh raspberries (about 8 g), an apple with skin (about 4.4 g), a tablespoon of chia (about 4.1 g). One with each meal adds about 16 g without changing what you cook.",
           "Psyllium husk is the most concentrated source (about 7 g per tablespoon), but it is a supplement, not a food. Follow the label if you use it."
         ]
       },
@@ -1223,7 +1224,7 @@
     ],
     "calculatorCta": "Estimate a sample meal",
     "articleCta": "Estimate your mixed meal",
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "sources": [
       {
         "label": "USDA FoodData Central (SR Legacy)",
@@ -1233,16 +1234,17 @@
       {
         "label": "Harvard T.H. Chan School of Public Health, The Nutrition Source: Fiber",
         "url": "https://nutritionsource.hsph.harvard.edu/carbohydrates/fiber/",
-        "note": "soluble vs insoluble fiber and food sources"
+        "note": "which foods supply fiber"
       },
       {
-        "label": "Dietary Guidelines for Americans",
-        "url": "https://www.dietaryguidelines.gov/",
-        "note": "dietary fiber is a nutrient most U.S. adults under-consume"
+        "label": "National Academies, Dietary Reference Intakes for Energy, Carbohydrate, Fiber (2005)",
+        "url": "https://nap.nationalacademies.org/catalog/10490/dietary-reference-intakes-for-energy-carbohydrate-fiber-fat-fatty-acids-cholesterol-protein-and-amino-acids",
+        "note": "25 g Adequate Intake for women aged 19–50"
       }
     ],
     "dataTable": {
       "caption": "One person's high-fiber week: what to buy and what it adds up to",
+      "wrapOnPhone": true,
       "columns": [
         "Buy for the week",
         "Portion",
@@ -1252,49 +1254,49 @@
       "rows": [
         [
           "Canned chickpeas or beans",
-          "3 cans, drained (759 g)",
+          "3 cans, drained (759 g)",
           "48.6 g",
           "6.9 g"
         ],
         [
           "Frozen raspberries",
-          "2 cups (280 g)",
+          "2 cups (280 g)",
           "12.0 g",
           "1.7 g"
         ],
         [
           "Chia seeds",
-          "7 tbsp (84 g)",
+          "7 tbsp (84 g)",
           "28.9 g",
           "4.1 g"
         ],
         [
           "Apples, medium",
-          "5 apples (910 g)",
+          "5 apples (910 g)",
           "21.8 g",
           "3.1 g"
         ],
         [
           "Rolled oats",
-          "2 1/2 cups dry (200 g)",
+          "2 1/2 cups dry (200 g)",
           "21.2 g",
           "3.0 g"
         ],
         [
           "Whole-wheat bread",
-          "7 slices (224 g)",
+          "7 slices (224 g)",
           "13.4 g",
           "1.9 g"
         ],
         [
           "Frozen broccoli",
-          "12 oz bag (340 g)",
+          "12 oz bag (340 g)",
           "10.2 g",
           "1.5 g"
         ],
         [
           "Popcorn, air-popped",
-          "12 cups (96 g)",
+          "12 cups (96 g)",
           "14.5 g",
           "2.1 g"
         ]

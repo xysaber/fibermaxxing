@@ -19,7 +19,7 @@ import { VEG_NUTS } from './foods-veg-nuts.mjs'
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..')
 const outDir = join(root, 'src/content/pages')
 const UPDATED = '2026-12-22'
-const HUB_UPDATED = '2026-12-22'
+const HUB_UPDATED = '2026-12-23'
 const DV = 28
 
 const usda = JSON.parse(readFileSync(join(root, 'src/data/usda-foods.json'), 'utf8')).foods
@@ -372,7 +372,8 @@ function hubPage() {
     })),
     dataTable: {
       caption: 'All 50 foods ranked by fiber per serving',
-      note: `Scaled from USDA FoodData Central per-100 g values. % Daily Value uses ${DV} g. Each food’s page links its exact USDA record.`,
+      note: `Scaled from USDA FoodData Central per-100 g values. Each food’s page links its exact USDA record.`,
+      wrapOnPhone: true,
       columns: ['Food', 'Serving', 'Fiber', 'Per 100 g', 'Per 100 kcal'],
       rows: sorted.map((f) => [
         f.display,
@@ -386,8 +387,8 @@ function hubPage() {
       {
         heading: 'How to read this table',
         paragraphs: [
-          'Fiber per serving tells you what one realistic portion adds to your day. Fiber per 100 g compares foods by weight, which favors dry foods like bran, seeds, and dried fruit. Fiber per 100 calories shows how much fiber you get for the energy, which favors berries and cooked vegetables.',
-          'No single column is the “right” one. Beans lead per serving, seeds and bran lead per gram, and vegetables and berries lead per calorie. A high-fiber day usually mixes all three.',
+          'Fiber per serving tells you what one realistic portion adds to your day. Fiber per 100 g compares foods by weight, which favors dry foods like bran, seeds, and dried fruit. Fiber per 100 calories shows how much fiber you get for the energy, which favors bran, berries, and cooked vegetables.',
+          'No single column is the “right” one. Beans lead per serving, bran and seeds lead per gram, and bran, berries, and cooked greens lead per calorie. A high-fiber day usually mixes all three.',
         ],
       },
       {
@@ -400,7 +401,7 @@ function hubPage() {
       {
         heading: 'Where the numbers come from',
         paragraphs: [
-          'Every figure is scaled from USDA FoodData Central (SR Legacy) fiber per 100 g, the same data the calculator uses. Each food page links its exact USDA record. Daily Value percentages use 28 g, the reference on U.S. Nutrition Facts labels. See [about and editorial standards](/about) for how figures are reviewed.',
+          'Every figure is scaled from USDA FoodData Central (SR Legacy) fiber per 100 g, the same data the calculator uses. Each food page links its exact USDA record. The 28 g Daily Value shown at the top is the reference on U.S. Nutrition Facts labels. See [about and editorial standards](/about) for how figures are reviewed.',
         ],
       },
     ],
@@ -414,7 +415,7 @@ function hubPage() {
     faqs: [
       {
         q: 'Which food has the most fiber per serving?',
-        a: `Among the 50 foods here, ${top.display.toLowerCase()} lead at ${fmt(top.primary.fiber)} g per ${top.primary.label}. Most beans and lentils are close behind.`,
+        a: `Among the 50 foods here, ${top.display.toLowerCase()} lead at ${fmt(top.primary.fiber)} g for ${top.primary.label}. Split peas, lentils, pinto beans, and black beans follow at 15 to 16 g.`,
       },
       {
         q: 'Which foods have the most fiber per calorie?',
