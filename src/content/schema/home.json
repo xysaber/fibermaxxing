@@ -22,12 +22,12 @@
     {
       "@type": "WebApplication",
       "@id": "https://www.getfibermaxxing.com/#calculator",
-      "name": "Fibermaxxing Calculator & Daily Fiber Tracker",
+      "name": "Fiber Calculator",
       "url": "https://www.getfibermaxxing.com/",
       "applicationCategory": "HealthApplication",
       "operatingSystem": "Any",
       "browserRequirements": "Requires JavaScript",
-      "description": "Free fibermaxxing calculator. Estimate daily fiber from your meals with USDA-based values and U.S. Adequate Intake targets. No signup.",
+      "description": "Free fiber calculator: type what you ate and see your total grams against your daily target. 4,044 USDA foods, editable portions, no signup.",
       "offers": {
         "@type": "Offer",
         "price": "0",

@@ -9,6 +9,10 @@ export const HOME_FAQS = [
     a: 'The U.S. Adequate Intake is 25 g a day for women and 38 g for men aged 19–50, and 21 g and 30 g after 50. It is based on 14 g of fiber per 1,000 calories. Pregnancy is 28 g and breastfeeding 29 g. The calculator’s Standard goal uses these numbers.',
   },
   {
+    q: 'How do I calculate how much fiber I ate?',
+    a: 'Add up the grams in each portion. For example, 1 cup of cooked oatmeal (4.0 g), 1 tbsp of chia seeds (4.1 g) and a medium pear (5.5 g) make 13.6 g. Type the same meal above and the calculator does it for you.',
+  },
+  {
     q: 'Where do fiber values come from?',
     a: 'USDA FoodData Central (SR Legacy), plus a small set of curated staples and common packaged foods. Values are per typical portion, and you can edit any serving or gram amount.',
   },
