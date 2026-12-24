@@ -166,6 +166,8 @@ function metaServing(f, label) {
   if (META_SERVING[bare]) return META_SERVING[bare]
   if (bare === '1 medium') return `medium ${f.name.replace(/^an? /, '')}`
   if (bare === '1/2 cup, cooked') return '1/2 cup'
+  // Frozen raspberries have less fiber per cup, so the figure is for fresh ones.
+  if (f.slug === 'raspberries' && bare === '1 cup') return 'cup fresh'
   if (bare === '1 cup, air-popped') return 'cup'
   return bare.replace(/^1 (?!\/)/, '').replace(/,/g, '')
 }
