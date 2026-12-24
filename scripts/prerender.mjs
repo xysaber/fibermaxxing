@@ -181,13 +181,13 @@ const legalPages = [
     slug: 'privacy',
     title: 'Privacy Policy | GetFibermaxxing',
     description:
-      'How GetFibermaxxing collects and uses information for the free fibermaxxing calculator, including meal logs and analytics.',
+      'How GetFibermaxxing collects, uses and stores information when you use the free fiber calculator, including meal logs, the email plan, payments and analytics.',
   },
   {
     slug: 'terms',
     title: 'Terms of Service | GetFibermaxxing',
     description:
-      'Terms of Service for the GetFibermaxxing fiber intake estimator and fibermaxxing calculator.',
+      'Terms of Service for GetFibermaxxing: the rules for using the free fiber calculator, meal log and guides, and the limits of the fiber estimates it gives.',
   },
 ]
 for (const page of legalPages) {
@@ -206,7 +206,7 @@ const aboutPage = {
   slug: 'about',
   title: 'About GetFibermaxxing & Editorial Standards',
   description:
-    'Who runs GetFibermaxxing, where the fiber numbers come from (USDA FoodData Central), how guides are reviewed, and what this site is not.',
+    'Who runs GetFibermaxxing, where the fiber numbers come from (USDA FoodData Central), how guides are reviewed and corrected, and what this site does not cover.',
 }
 {
   const html = injectHead(shell, {
