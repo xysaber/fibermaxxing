@@ -21,6 +21,8 @@ export type SeoPortionTable = {
   note?: string
   columns: string[]
   rows: string[][]
+  /** Phones: wrap cell text so every column fits, instead of scrolling sideways */
+  wrapOnPhone?: boolean
 }
 
 /** First-viewport direct answer (P0) — big number under the H1 */

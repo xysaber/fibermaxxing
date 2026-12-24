@@ -889,6 +889,27 @@
     justify-content: flex-end;
   }
 
+  .data-table-v2--wrap tbody th,
+  .data-table-v2--wrap tbody td:not(.col-num):not(.col-fiber) {
+    white-space: normal;
+  }
+
+  .data-table-v2--wrap thead th,
+  .data-table-v2--wrap tbody th,
+  .data-table-v2--wrap tbody td {
+    padding-inline: 10px;
+    line-height: 1.35;
+  }
+
+  .data-table-v2--wrap thead th {
+    vertical-align: bottom;
+    letter-spacing: 0.03em;
+  }
+
+  .data-table-v2--wrap thead th:first-child {
+    white-space: normal;
+  }
+
   .app > .seo-data-table-wrap, .app > :where(main) > .seo-data-table-wrap {
     padding-bottom: 48px;
   }

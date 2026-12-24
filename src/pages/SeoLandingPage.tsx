@@ -55,12 +55,12 @@ function PortionComparison({
 }) {
   const fiberIdx = table.columns.findIndex((c, i) => i > 0 && /^fiber$/i.test(c.trim()))
   const max = fiberIdx > 0 ? Math.max(...table.rows.map((r) => cellNumber(r[fiberIdx] ?? ''))) : 0
-  const isText = (i: number) => i === 0 || /^(portion|serving)$/i.test(table.columns[i]?.trim() ?? '')
+  const isText = (i: number) => i === 0 || /^(portion|serving|swap to)$/i.test(table.columns[i]?.trim() ?? '')
   const colClass = (i: number) =>
     i === fiberIdx && max > 0 ? 'col-fiber' : isText(i) ? undefined : 'col-num'
 
   return (
-    <section className={`${className} data-table-v2`} aria-labelledby={headingId}>
+    <section className={`${className} data-table-v2${table.wrapOnPhone ? ' data-table-v2--wrap' : ''}`} aria-labelledby={headingId}>
       {/* A long title leaves no room beside it, so the note goes below, left-aligned. */}
       <div className={table.caption.length > 36 ? 'data-table-head data-table-head--stack' : 'data-table-head'}>
         <h2 id={headingId}>{table.caption}</h2>
