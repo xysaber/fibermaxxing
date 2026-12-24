@@ -910,6 +910,27 @@
     white-space: normal;
   }
 
+  /* Five columns (food hub): tighter cells and two-line number headings */
+  .data-table-v2--wrap table:has(thead th:nth-child(5)) :is(th, td) {
+    padding-inline: 5px;
+    font-size: 13px;
+    overflow-wrap: normal;
+  }
+
+  .data-table-v2--wrap table:has(thead th:nth-child(5)) :is(th, td):first-child {
+    padding-left: 10px;
+  }
+
+  .data-table-v2--wrap table:has(thead th:nth-child(5)) :is(th, td):last-child {
+    padding-right: 10px;
+  }
+
+  .data-table-v2--wrap table:has(thead th:nth-child(5)) thead th {
+    font-size: 11px;
+    letter-spacing: 0;
+    white-space: normal;
+  }
+
   .app > .seo-data-table-wrap, .app > :where(main) > .seo-data-table-wrap {
     padding-bottom: 48px;
   }
