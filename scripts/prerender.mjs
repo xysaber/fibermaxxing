@@ -144,7 +144,7 @@ function writePageHtml(slug, html) {
   const html = injectHead(shell, {
     title: 'Fibermaxxing Calculator & Daily Fiber Tracker | GetFibermaxxing',
     description:
-      'Free fibermaxxing calculator. Estimate daily fiber from your meals with USDA-based values and U.S. Adequate Intake targets. No signup.',
+      'Free fiber calculator and fibermaxxing tracker. Type what you ate to estimate your daily fiber in grams, with USDA data and U.S. intake targets. No signup.',
     path: '/',
     faqs: HOME_FAQS,
   }).replace('<div id="root"></div>', `<div id="root">${renderPage('/')}</div>`)
@@ -181,13 +181,13 @@ const legalPages = [
     slug: 'privacy',
     title: 'Privacy Policy | GetFibermaxxing',
     description:
-      'How GetFibermaxxing collects and uses information for the free fibermaxxing calculator, including meal logs and analytics.',
+      'How GetFibermaxxing collects, uses and stores information when you use the free fibermaxxing calculator, including meal logs, email signup and analytics.',
   },
   {
     slug: 'terms',
     title: 'Terms of Service | GetFibermaxxing',
     description:
-      'Terms of Service for the GetFibermaxxing fiber intake estimator and fibermaxxing calculator.',
+      'Terms of Service for GetFibermaxxing: the rules for using the free fiber intake estimator, fibermaxxing calculator and guides, and the limits of the estimates.',
   },
 ]
 for (const page of legalPages) {
@@ -206,7 +206,7 @@ const aboutPage = {
   slug: 'about',
   title: 'About GetFibermaxxing & Editorial Standards',
   description:
-    'Who runs GetFibermaxxing, where the fiber numbers come from (USDA FoodData Central), how guides are reviewed, and what this site is not.',
+    'Who runs GetFibermaxxing, where the fiber numbers come from (USDA FoodData Central), how guides are reviewed and corrected, and what this site does not cover.',
 }
 {
   const html = injectHead(shell, {

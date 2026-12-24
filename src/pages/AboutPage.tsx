@@ -11,7 +11,7 @@ export const ABOUT_META = {
   path: '/about',
   title: 'About GetFibermaxxing & Editorial Standards',
   description:
-    'Who runs GetFibermaxxing, where the fiber numbers come from (USDA FoodData Central), how guides are reviewed, and what this site is not.',
+    'Who runs GetFibermaxxing, where the fiber numbers come from (USDA FoodData Central), how guides are reviewed and corrected, and what this site does not cover.',
   updated: '2026-12-22',
 }
 

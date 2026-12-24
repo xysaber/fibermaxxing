@@ -130,6 +130,65 @@ function titleUnit(label) {
   return t.charAt(0).toUpperCase() + t.slice(1)
 }
 
+/** Serving wording for the meta description where the table label reads badly in a sentence. */
+const META_SERVING = {
+  '1 oz': 'ounce',
+  '1 medium, with skin': 'medium apple with skin',
+  '1 small, with skin': 'small apple',
+  '1 medium, baked, flesh and skin': 'medium potato with skin',
+  '1 potato skin': 'potato skin alone',
+  '1 medium, baked': 'medium baked potato without skin',
+  '1 cup, baked': 'cup',
+  '1 medium globe artichoke, raw': 'medium raw artichoke',
+  '1 medium artichoke, cooked': 'medium cooked artichoke',
+  '1/2 medium avocado': '1/2 avocado',
+  '1 cup chopped, cooked': 'cup cooked',
+  '1/2 cup chopped, cooked': '1/2 cup',
+  '1 cup cubes, baked': 'cup of baked cubes',
+  '1/2 cup cubes, baked': '1/2 cup',
+  '1 medium carrot, raw': 'medium raw carrot',
+  '1 cup chopped, raw': 'cup of chopped raw carrots',
+  '1 cup, shelled, cooked': 'cup shelled and cooked',
+  '1/2 cup, shelled, cooked': '1/2 cup',
+  '1 tbsp, whole': 'tbsp whole',
+  '1 oz hulled kernels': 'ounce of hulled kernels',
+  '1 oz whole seeds in shell, roasted': 'ounce of whole roasted seeds',
+  '1 cup pieces': 'cup of pieces',
+  '1 cup sections': 'cup of sections',
+  '1 cup slices': 'cup of slices',
+  '1/4 cup kernels': '1/4 cup of kernels',
+  '1 cup, whole': 'cup of whole berries',
+  '1 cup spaghetti, cooked': 'cup of cooked spaghetti',
+  '1 square': '10 g square',
+}
+function metaServing(f, label) {
+  const bare = label.replace(/\s*\(.*?\)/g, '')
+  if (META_SERVING[bare]) return META_SERVING[bare]
+  if (bare === '1 medium') return `medium ${f.name.replace(/^an? /, '')}`
+  if (bare === '1/2 cup, cooked') return '1/2 cup'
+  if (bare === '1 cup, air-popped') return 'cup'
+  return bare.replace(/^1 (?!\/)/, '').replace(/,/g, '')
+}
+
+const META_TAILS = [
+  'USDA data, a full portion table, comparisons with similar foods and a free calculator.',
+  'USDA data, a portion table, comparisons with similar foods and a free calculator.',
+  'USDA data, a full portion table, similar foods compared and a free calculator.',
+  'USDA data, a portion table, similar foods compared and a free calculator.',
+  'USDA data, a full portion table, comparisons and a free calculator.',
+  'USDA data, a portion table, comparisons and a free calculator.',
+  'USDA data, a portion table and a free calculator.',
+  'USDA data and a free calculator.',
+]
+/** Two portions plus per 100 g, then the longest ending that keeps it within 160 characters. */
+function metaDescription(f) {
+  const [a, b] = f.portionRows
+  const lead = `Fiber in ${f.name}: ${fmt(a.fiber)} g per ${metaServing(f, a.label)} (${pctDv(a.fiber)}% DV), ${fmt(b.fiber)} g per ${metaServing(f, b.label)} and ${f.f100} g per 100 g.`
+  const tail = META_TAILS.find((t) => lead.length + 1 + t.length <= 160)
+  if (!tail) throw new Error(`${f.slug}: meta description too long`)
+  return `${lead} ${tail}`
+}
+
 function foodPage(f) {
   const p = f.primary
   const cat = CATS[f.cat]
@@ -230,7 +289,7 @@ function foodPage(f) {
     kind: 'food',
     category: f.cat,
     title: `How Much Fiber in ${f.title}? ${fmt(p.fiber)}g per ${unit}`,
-    description: `${f.display}: about ${fmt(p.fiber)} g of fiber per ${p.label.replace(/\s*\(.*?\)/g, '')} (${pctDv(p.fiber)}% DV), from USDA FoodData Central. Portion table, comparisons, free calculator.`,
+    description: metaDescription(f),
     h1: `How much fiber is in ${f.name}?`,
     answer: {
       value: `~${fmt(p.fiber)}`,
@@ -290,7 +349,7 @@ function hubPage() {
     kind: 'hub',
     title: 'Fiber in Foods: 50 Common Foods by Grams per Serving',
     description:
-      'Fiber per serving, per 100 g, and per 100 calories for 50 common foods, from USDA FoodData Central. Beans, grains, fruit, vegetables, nuts and seeds.',
+      'Fiber in 50 common foods, ranked in grams per serving, per 100 g and per 100 calories. Beans, grains, fruit, vegetables, nuts and seeds, all from USDA data.',
     h1: 'Fiber in 50 common foods',
     answer: {
       value: '50',
