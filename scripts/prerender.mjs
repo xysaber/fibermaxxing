@@ -144,7 +144,7 @@ function writePageHtml(slug, html) {
   const html = injectHead(shell, {
     title: 'Fibermaxxing Calculator & Daily Fiber Tracker | GetFibermaxxing',
     description:
-      'Free fiber calculator and fibermaxxing tracker. Type what you ate to estimate your daily fiber in grams, with USDA data and U.S. intake targets. No signup.',
+      'Free fibermaxxing calculator. Estimate daily fiber from your meals with USDA-based values and U.S. Adequate Intake targets. No signup.',
     path: '/',
     faqs: HOME_FAQS,
   }).replace('<div id="root"></div>', `<div id="root">${renderPage('/')}</div>`)

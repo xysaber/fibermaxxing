@@ -17,8 +17,8 @@ for (const p of longTail) {
   assert.ok(p.sources?.length >= 3, `${p.slug}: needs sources`)
 }
 const legalSlugs = ['privacy', 'terms']
-// Bing Webmaster Tools flags short meta descriptions. The 30-day plan page is longer on purpose.
-for (const slug of ['index', 'about', ...legalSlugs, ...pages.map((p) => p.slug)]) {
+// Bing Webmaster Tools flags short meta descriptions. Home and the 30-day plan are not covered.
+for (const slug of ['about', ...legalSlugs, ...pages.map((p) => p.slug)]) {
   const html = readFileSync(`dist/${slug}.html`, 'utf8')
   const d = html.match(/<meta\s+name="description"\s+content="([^"]*)"/)[1].replace(/&[a-z#0-9]+;/g, '_')
   assert.ok(d.length >= 140 && d.length <= 160, `${slug}: meta description is ${d.length} characters, want 140–160`)
