@@ -2,6 +2,7 @@
 export const FRUIT = [
   {
     slug: 'raspberries',
+    updated: '2026-12-23',
     name: 'raspberries',
     title: 'Raspberries',
     cat: 'fruit',
@@ -15,7 +16,7 @@ export const FRUIT = [
     prep: {
       heading: 'Fresh vs frozen raspberries',
       paragraphs: [
-        'Frozen unsweetened raspberries are typically close to fresh for fiber and cost less outside summer. They collapse when thawed, which makes them better for smoothies, oatmeal, and chia pudding than for eating out of hand.',
+        'USDA lists frozen unsweetened raspberries at 4.3 g of fiber per 100 g, against 6.5 g for fresh. That is about 6 g in a 140 g cup of frozen berries, compared with about 8 g in a cup of fresh. Frozen berries cost less outside summer. They collapse when thawed, which makes them better for smoothies, oatmeal, and chia pudding than for eating out of hand.',
         'Raspberries in syrup or jam are a different story: added sugar dilutes the fruit, so per spoonful the fiber is much lower. Use the label for those.',
       ],
     },
@@ -28,7 +29,7 @@ export const FRUIT = [
       },
       {
         q: 'Do frozen raspberries have less fiber?',
-        a: 'Not meaningfully. Freezing does not remove fiber. Check that the bag is plain fruit without added sugar.',
+        a: 'Yes, in USDA data: 4.3 g per 100 g for frozen unsweetened raspberries and 6.5 g for fresh. A cup has about 6 g frozen and 8 g fresh. Use the label on your bag if it lists fiber.',
       },
     ],
   },

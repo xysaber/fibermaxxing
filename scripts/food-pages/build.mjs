@@ -263,7 +263,7 @@ function foodPage(f) {
     articleCta: `Estimate your ${f.name.replace(/^an? /, '')} meal in the calculator`,
     faqs,
     related: [...neighbors.slice(0, 2).map((n) => n.pageSlug), 'fiber-in-foods'],
-    updated: UPDATED,
+    updated: f.updated ?? UPDATED,
     sources,
   }
 }

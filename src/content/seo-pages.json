@@ -539,7 +539,7 @@
       },
       {
         "q": "What is the quickest way to add fiber to breakfast?",
-        "a": "Add a cup of berries (raspberries are about 8 g), a pear, or a tablespoon of chia or ground flax to what you already eat."
+        "a": "Add a cup of berries (fresh raspberries are about 8 g), a pear, or a tablespoon of chia or ground flax to what you already eat."
       }
     ],
     "related": [
@@ -582,7 +582,7 @@
         "heading": "Going past 11 g",
         "paragraphs": [
           "Beans are the quickest way to a bigger breakfast. A breakfast taco with ½ cup black beans, 1 whole-wheat tortilla, 2 eggs, and ¼ avocado comes to about 14 g.",
-          "Berries also move the number: a cup of raspberries is about 8 g on its own. For a drink, see [fibermaxxing smoothie](/fibermaxxing-smoothie); for chia pudding, see [chia seeds](/chia-seeds)."
+          "Berries also move the number: a cup of fresh raspberries is about 8 g on its own, or about 6 g frozen. For a drink, see [fibermaxxing smoothie](/fibermaxxing-smoothie); for chia pudding, see [chia seeds](/chia-seeds)."
         ]
       },
       {
@@ -595,19 +595,62 @@
     ],
     "calculatorCta": "Estimate this breakfast",
     "articleCta": "Estimate your breakfast in the calculator",
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "sources": [
       {
         "label": "USDA FoodData Central (SR Legacy)",
         "url": "https://fdc.nal.usda.gov/",
-        "note": "fiber per 100 g behind every food figure on this page"
+        "note": "fiber per 100 g behind every food figure on this page except the two boxed cereals"
       },
       {
         "label": "National Academies, Dietary Reference Intakes for Energy, Carbohydrate, Fiber (2005)",
         "url": "https://nap.nationalacademies.org/catalog/10490/dietary-reference-intakes-for-energy-carbohydrate-fiber-fat-fatty-acids-cholesterol-protein-and-amino-acids",
         "note": "Adequate Intake of 14 g fiber per 1,000 kcal"
       }
-    ]
+    ],
+    "dataTable": {
+      "caption": "Common breakfasts and a higher-fiber swap",
+      "wrapOnPhone": true,
+      "columns": [
+        "Usual breakfast",
+        "Now",
+        "Swap to",
+        "Fiber"
+      ],
+      "rows": [
+        [
+          "Corn flakes with milk",
+          "1 g",
+          "Raisin bran with milk",
+          "7 g"
+        ],
+        [
+          "Plain bagel, cream cheese",
+          "2.4 g",
+          "Multigrain bagel, cream cheese",
+          "5 g"
+        ],
+        [
+          "Butter croissant",
+          "1.5 g",
+          "Peanut butter on whole-wheat toast",
+          "5.4 g"
+        ],
+        [
+          "Blueberry muffin",
+          "1.2 g",
+          "Cooked oatmeal with a pear",
+          "9.5 g"
+        ],
+        [
+          "2 eggs, white toast",
+          "1.6 g",
+          "2 eggs, whole-wheat toast, black beans",
+          "11.3 g"
+        ]
+      ],
+      "note": "Portions: 1 cup corn flakes (28 g) or raisin bran (59 g); 1 plain (105 g) or multigrain (81 g) bagel; 1 croissant (57 g); 1 medium muffin (113 g); 2 slices of toast; 2 tbsp peanut butter; 1 cup cooked oatmeal; 1 medium pear; ½ cup black beans. The two cereals use Kellogg's package labels; the rest is USDA data. Brands vary, so check your label."
+    }
   },
   {
     "slug": "what-is-fibermaxxing",
@@ -749,12 +792,12 @@
       {
         "label": "Berry–chia",
         "value": "~15g",
-        "note": "1 cup raspberries + 1 tbsp chia + 1 banana"
+        "note": "1 cup fresh raspberries + 1 tbsp chia + 1 banana"
       },
       {
         "label": "Bean–berry",
         "value": "~19g",
-        "note": "½ cup black beans + ½ cup raspberries + 1 tbsp chia + 1 banana"
+        "note": "½ cup black beans + ½ cup fresh raspberries + 1 tbsp chia + 1 banana"
       }
     ],
     "defaultSex": "female",
@@ -774,7 +817,7 @@
       },
       {
         "q": "Which fruit has the most fiber for smoothies?",
-        "a": "Raspberries and blackberries, at about 8 g per cup. Blueberries have about 3.6 g per cup and a banana about 3.1 g."
+        "a": "Fresh raspberries and blackberries, at about 8 g per cup. Frozen raspberries have about 6 g. Blueberries have about 3.6 g per cup and a banana about 3.1 g."
       },
       {
         "q": "Does blending destroy fiber?",
@@ -797,14 +840,15 @@
       {
         "heading": "Berry and chia smoothie: about 15 g",
         "paragraphs": [
-          "Blend 1 cup raspberries (fresh or frozen), 1 tablespoon chia seeds, 1 banana, and about a cup of milk or water. Raspberries do most of the work at about 8 g per cup; chia adds about 4.1 g and the banana about 3.1 g.",
+          "Blend 1 cup fresh raspberries, 1 tablespoon chia seeds, 1 banana, and about a cup of milk or water. Raspberries do most of the work at about 8 g per cup; chia adds about 4.1 g and the banana about 3.1 g.",
+          "Using frozen raspberries? USDA lists them at 4.3 g per 100 g, against 6.5 g for fresh. That is about 6 g per cup, so the blend comes to about 13 g.",
           "Swap the raspberries for blueberries and the total drops to about 11 g, because blueberries have less than half the fiber per cup. Blackberries are close to raspberries."
         ]
       },
       {
         "heading": "Bean and berry smoothie: about 19 g",
         "paragraphs": [
-          "Blend ½ cup cooked black beans (rinsed if canned), ½ cup raspberries, 1 tablespoon chia, 1 banana, and 170 g plain Greek yogurt. The beans add about 7.5 g and, once blended with ripe banana and berries, mostly disappear into the texture.",
+          "Blend ½ cup cooked black beans (rinsed if canned), ½ cup fresh raspberries, 1 tablespoon chia, 1 banana, and 170 g plain Greek yogurt. The beans add about 7.5 g and, once blended with ripe banana and berries, mostly disappear into the texture. With frozen raspberries the total is about 18 g.",
           "Black beans give a darker color; white beans or chickpeas are milder if you want a lighter-looking drink. If beans in a smoothie are new to you, start with ¼ cup.",
           "Greek yogurt adds protein but no fiber, which makes this a fuller breakfast than fruit alone."
         ]
@@ -826,7 +870,7 @@
     ],
     "calculatorCta": "Estimate this smoothie",
     "articleCta": "Estimate your blend",
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "sources": [
       {
         "label": "USDA FoodData Central (SR Legacy)",
@@ -848,7 +892,7 @@
       ],
       "rows": [
         [
-          "Berry–chia: Raspberries",
+          "Berry–chia: Raspberries, fresh",
           "1 cup (123 g)",
           "8.0 g"
         ],
@@ -873,7 +917,7 @@
           "7.5 g"
         ],
         [
-          "Bean–berry: Raspberries",
+          "Bean–berry: Raspberries, fresh",
           "1/2 cup (62 g)",
           "4.0 g"
         ],
