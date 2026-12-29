@@ -12,7 +12,7 @@ export const ABOUT_META = {
   title: 'About GetFibermaxxing & Editorial Standards',
   description:
     'Who runs GetFibermaxxing, where the fiber numbers come from (USDA FoodData Central), how guides are reviewed and corrected, and what this site does not cover.',
-  updated: '2026-12-22',
+  updated: '2026-12-28',
 }
 
 export function AboutPage() {
@@ -108,6 +108,21 @@ export function AboutPage() {
           <h2 id="updates">Corrections and updates</h2>
           <p>Recent changes to the guides, newest first:</p>
           <ul>
+            <li>
+              <strong>December 28, 2026.</strong> Corrected the{' '}
+              <Link to="/fiber-in-popcorn">popcorn</Link>, <Link to="/fiber-in-kale">kale</Link>,{' '}
+              <Link to="/fiber-in-sweet-potato">sweet potato</Link>, and{' '}
+              <Link to="/fiber-in-black-beans">black bean</Link> pages, which treated different
+              cooking methods or canned beans as having similar fiber. In the 30-day plan, renamed a
+              chickpea salad that was labeled lentil and replaced two estimated vegetable figures with
+              USDA values.
+            </li>
+            <li>
+              <strong>December 23, 2026.</strong> Corrected frozen raspberries to about 6 g per cup
+              (fresh is about 8 g) on the <Link to="/fibermaxxing-smoothie">smoothie</Link> and{' '}
+              <Link to="/fiber-in-raspberries">raspberry</Link> pages, and added a table of common
+              breakfasts and higher-fiber swaps.
+            </li>
             <li>
               <strong>December 22, 2026.</strong> Narrowed the site to food and fiber numbers. Removed
               four guides and other passages that touched on health conditions, medicines, or symptoms,

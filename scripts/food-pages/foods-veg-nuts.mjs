@@ -98,6 +98,7 @@ export const VEG_NUTS = [
   },
   {
     slug: 'sweet-potato',
+    updated: '2026-12-28',
     name: 'sweet potato',
     title: 'Sweet Potato',
     cat: 'vegetables',
@@ -105,13 +106,16 @@ export const VEG_NUTS = [
     portions: [
       ['1 medium, baked (flesh)', 114],
       ['1 cup, baked (flesh)', 200],
+      ['1 medium, boiled', 151, '168484'],
+      ['1 cup, frozen cubes, baked', 176, '169307'],
+      ['1 cup, canned pieces', 200, '168485'],
     ],
     why: 'A baked sweet potato gives a few grams of fiber along with plenty of vitamin A. Larger sweet potatoes, which are common in U.S. stores, can easily be twice the USDA medium.',
     prep: {
-      heading: 'Skin on and portion size',
+      heading: 'Baked, boiled, frozen, or canned',
       paragraphs: [
-        'USDA’s baked sweet potato entry is for the flesh only. The skin is edible and adds some fiber, so eating it gives a bit more than the table shows.',
-        'Sweet potato fries and casseroles change the picture: frying adds fat, and casseroles add sugar and butter. The fiber per cup of sweet potato is similar, but the portion of actual potato is often smaller.',
+        'How it is prepared changes the number. Per 100 g, USDA lists {{f100:168483}} for baked flesh, {{f100:168484}} boiled without skin, {{f100:170088}} candied, and {{f100:169307}} for frozen cubes, baked. A cup of vacuum-packed canned pieces has about {{fib:168485:200}}, a little over half of the {{fib:168483:200}} in a cup of baked.',
+        'The baked entry is for the flesh only. The skin is edible and adds some fiber, but our USDA data has no separate figure for it. For packaged fries, go by the label.',
       ],
     },
     tips: 'Top a baked sweet potato with black beans and serve with cooked greens for a meal in the 15 g range.',
@@ -123,7 +127,7 @@ export const VEG_NUTS = [
       },
       {
         q: 'Should I eat sweet potato skin?',
-        a: 'If you enjoy it, yes. Wash it well before baking. The skin adds fiber.',
+        a: 'If you enjoy it, yes. Wash it well before baking. The figures here do not include it.',
       },
     ],
   },
@@ -193,6 +197,7 @@ export const VEG_NUTS = [
   },
   {
     slug: 'kale',
+    updated: '2026-12-28',
     name: 'kale',
     title: 'Kale',
     cat: 'vegetables',
@@ -201,16 +206,18 @@ export const VEG_NUTS = [
       ['1 cup, cooked', 118],
       ['1 cup, raw (loosely packed)', 21, '168421'],
       ['2 cups, raw', 42, '168421'],
+      ['1 cup, cooked from frozen', 118, '169240'],
     ],
     why: 'Kale is a popular salad green, but like spinach, its fiber depends on whether it is raw or cooked. Cooked kale is a good source; a raw cup is light and adds less than a gram.',
     prep: {
       heading: 'Massaged raw kale vs cooked',
       paragraphs: [
         'Massaging raw kale with a little oil and salt softens it and shrinks the volume, which lets you eat more kale in one bowl. Weigh it if you want a precise number, because cups of raw kale vary a lot with packing.',
+        'Frozen kale has less fiber once cooked: USDA lists {{f100:169240}} per 100 g, against {{f100:169238}} for kale cooked from fresh, so a cooked cup has about {{fib:169240:118}}.',
         'Kale chips concentrate the leaves. A bag can hold several cups of raw kale; check the label.',
       ],
     },
-    tips: 'Sauté a bunch of kale with garlic as a side, or stir it into bean soups. Two cups of raw kale become about half a cup cooked.',
+    tips: 'Sauté a bunch of kale with garlic as a side, or stir it into bean soups. By the figures above, one cooked cup has as much fiber as about 5 1/2 loosely packed raw cups.',
     meal: '1 cup cooked kale, 1/2 cup chickpeas, 1 cup quinoa',
     faqs: [
       {
@@ -354,6 +361,7 @@ export const VEG_NUTS = [
   },
   {
     slug: 'flaxseed',
+    updated: '2026-12-28',
     name: 'flaxseed',
     title: 'Flaxseed',
     cat: 'nuts',
@@ -376,7 +384,7 @@ export const VEG_NUTS = [
     faqs: [
       {
         q: 'Flax vs chia for fiber?',
-        a: 'Per tablespoon, chia is a little higher. Chia is about 4.1 g per tablespoon on the [chia seeds](/chia-seeds) guide; whole flax is {{flaxseed}}.',
+        a: 'Chia is higher. A tablespoon of chia has {{fib:170554:12}} and whole flax has {{flaxseed}}. By weight, chia has {{f100:170554}} per 100 g and flax {{f100:169414}}.',
       },
       {
         q: 'How much flaxseed a day?',

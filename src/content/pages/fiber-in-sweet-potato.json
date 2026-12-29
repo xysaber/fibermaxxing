@@ -62,6 +62,27 @@
         "6.6 g",
         "180",
         "24%"
+      ],
+      [
+        "1 medium, boiled",
+        "151 g",
+        "3.8 g",
+        "115",
+        "13%"
+      ],
+      [
+        "1 cup, frozen cubes, baked",
+        "176 g",
+        "3.2 g",
+        "176",
+        "11%"
+      ],
+      [
+        "1 cup, canned pieces",
+        "200 g",
+        "3.6 g",
+        "182",
+        "13%"
       ]
     ]
   },
@@ -74,16 +95,16 @@
       ]
     },
     {
-      "heading": "Skin on and portion size",
+      "heading": "Baked, boiled, frozen, or canned",
       "paragraphs": [
-        "USDA’s baked sweet potato entry is for the flesh only. The skin is edible and adds some fiber, so eating it gives a bit more than the table shows.",
-        "Sweet potato fries and casseroles change the picture: frying adds fat, and casseroles add sugar and butter. The fiber per cup of sweet potato is similar, but the portion of actual potato is often smaller."
+        "How it is prepared changes the number. Per 100 g, USDA lists 3.3 g for baked flesh, 2.5 g boiled without skin, 2.1 g candied, and 1.8 g for frozen cubes, baked. A cup of vacuum-packed canned pieces has about 3.6 g, a little over half of the 6.6 g in a cup of baked.",
+        "The baked entry is for the flesh only. The skin is edible and adds some fiber, but our USDA data has no separate figure for it. For packaged fries, go by the label."
       ]
     },
     {
       "heading": "How sweet potato compares with other vegetables",
       "paragraphs": [
-        "Of the 10 vegetables on this site, sweet potato ranks #9 for fiber per typical serving and #9 for fiber per calorie. That works out to 3.7 g of fiber per 100 calories, a high ratio: you get a lot of fiber for the calories.",
+        "Of the 10 vegetables on this site, sweet potato ranks #9 for fiber per typical serving and #9 for fiber per calorie. That works out to 3.7 g of fiber per 100 calories, in the lower half of the vegetables here.",
         "Close neighbors by serving: [baked potato](/fiber-in-potato) at 3.8 g (1 medium, baked, flesh and skin); [green beans](/fiber-in-green-beans) at 4 g (1 cup, cooked); [Brussels sprouts](/fiber-in-brussels-sprouts) at 4.1 g (1 cup, cooked). Across all 50 foods in the [fiber-in-foods table](/fiber-in-foods), sweet potato is #33 for fiber per calorie."
       ]
     },
@@ -119,7 +140,7 @@
     },
     {
       "q": "Should I eat sweet potato skin?",
-      "a": "If you enjoy it, yes. Wash it well before baking. The skin adds fiber."
+      "a": "If you enjoy it, yes. Wash it well before baking. The figures here do not include it."
     }
   ],
   "related": [
@@ -127,12 +148,27 @@
     "fiber-in-green-beans",
     "fiber-in-foods"
   ],
-  "updated": "2026-12-22",
+  "updated": "2026-12-28",
   "sources": [
     {
       "label": "USDA FoodData Central: Sweet potato, cooked, baked in skin, flesh, without salt (FDC 168483)",
       "url": "https://fdc.nal.usda.gov/food-details/168483/nutrients",
       "note": "3.3 g fiber and 90 kcal per 100 g"
+    },
+    {
+      "label": "USDA FoodData Central: Sweet potato, cooked, boiled, without skin (FDC 168484)",
+      "url": "https://fdc.nal.usda.gov/food-details/168484/nutrients",
+      "note": "2.5 g fiber and 76 kcal per 100 g"
+    },
+    {
+      "label": "USDA FoodData Central: Sweet potato, frozen, cooked, baked, without salt (FDC 169307)",
+      "url": "https://fdc.nal.usda.gov/food-details/169307/nutrients",
+      "note": "1.8 g fiber and 100 kcal per 100 g"
+    },
+    {
+      "label": "USDA FoodData Central: Sweet potato, canned, vacuum pack (FDC 168485)",
+      "url": "https://fdc.nal.usda.gov/food-details/168485/nutrients",
+      "note": "1.8 g fiber and 91 kcal per 100 g"
     },
     {
       "label": "U.S. FDA, Dietary Fiber on the Nutrition Facts Label",

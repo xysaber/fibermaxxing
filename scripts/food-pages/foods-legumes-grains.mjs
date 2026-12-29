@@ -7,6 +7,7 @@
 export const LEGUMES_GRAINS = [
   {
     slug: 'black-beans',
+    updated: '2026-12-28',
     name: 'black beans',
     title: 'Black Beans',
     cat: 'legumes',
@@ -20,7 +21,7 @@ export const LEGUMES_GRAINS = [
     prep: {
       heading: 'Canned vs home-cooked black beans',
       paragraphs: [
-        'Beans cooked from dry and drained canned beans land in a similar range per cup; the bigger variable is how much you actually eat. Canned labels usually list a 1/2 cup serving with its weight in grams, so compare the gram weight rather than the number on the front of the can.',
+        'The figures on this page are for beans cooked from dry. Drained canned beans can have less fiber by weight: USDA lists drained canned chickpeas at {{f100:173800}} per 100 g against {{f100:173757}} cooked from dry, and pinto beans at {{f100:174286}} against {{f100:175200}}. Our USDA data has no entry for drained canned black beans, so for a can, use the fiber and serving weight on its label.',
         'Rinsing canned beans lowers the sodium from the canning liquid. The fiber is in the bean itself, so rinsing does not wash it away.',
       ],
     },
@@ -397,6 +398,7 @@ export const LEGUMES_GRAINS = [
   },
   {
     slug: 'barley',
+    updated: '2026-12-28',
     name: 'barley',
     title: 'Barley',
     cat: 'grains',
@@ -418,7 +420,7 @@ export const LEGUMES_GRAINS = [
     faqs: [
       {
         q: 'Barley vs oatmeal for fiber?',
-        a: 'Cooked pearled barley is {{barley}}. A cup of cooked oatmeal is about 4 g on the [oatmeal](/oatmeal) guide. Both supply beta-glucan.',
+        a: 'Cooked pearled barley is {{barley}}. A cup of cooked oatmeal has about 4 g. Both supply beta-glucan.',
       },
       {
         q: 'Does barley contain gluten?',
@@ -461,6 +463,7 @@ export const LEGUMES_GRAINS = [
   },
   {
     slug: 'popcorn',
+    updated: '2026-12-28',
     name: 'popcorn',
     title: 'Popcorn',
     cat: 'grains',
@@ -469,12 +472,14 @@ export const LEGUMES_GRAINS = [
       ['3 cups, air-popped', 24],
       ['1 cup, air-popped', 8],
       ['1 oz, air-popped', 28.35],
+      ['1 cup, oil-popped', 8, '169861'],
+      ['1 cup, microwave butter', 7.9, '173141'],
     ],
     why: 'Popcorn is a whole grain, and because air-popped popcorn is mostly air, a big bowl is low in calories for the fiber it provides. Three cups is a common snack portion and lands in the same range as a slice or two of whole wheat bread.',
     prep: {
       heading: 'Air-popped vs microwave vs movie popcorn',
       paragraphs: [
-        'The figures here are for plain air-popped popcorn. Oil and butter add calories but not fiber, so microwave and theater popcorn have similar fiber per cup with far more calories.',
+        'Oil and butter add weight and calories but no fiber. In USDA data, a cup of oil-popped or butter-flavor microwave popcorn has about {{fib:169861:8}} of fiber, against {{fib:170246:8}} for air-popped, and about a third more calories. We have no USDA figure for movie theater popcorn.',
         'Popcorn volume is hard to measure consistently. If you have a kitchen scale, weigh it: about 8 g per cup is USDA’s reference.',
       ],
     },

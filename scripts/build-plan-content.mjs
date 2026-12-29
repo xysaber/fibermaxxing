@@ -9,8 +9,9 @@
  * The reader picks the tier closest to the buyer's goal for that week, so the 28 days a
  * buyer sees depend on their target and starting point.
  *
- * Usage: node --import tsx scripts/build-plan-content.mjs [--check]
+ * Usage: node --import tsx scripts/build-plan-content.mjs [--check] [--fresh]
  *   --check  rebuild in memory and fail if content.json is stale (used in CI)
+ *   --fresh  pick every menu again instead of keeping the weeks that still work
  */
 import { readFileSync, writeFileSync } from 'node:fs'
 import { parseMeal } from '../src/lib/parseMeal.ts'
@@ -54,16 +55,16 @@ function rng(seed) {
   }
 }
 
-function pool(track, slot, week) {
+function pool(track, slot, week, lowTier) {
   return Object.values(meals).filter(
-    (m) => m.slot === slot && m.tracks.includes(track) && !(track === 'gentle' && m.legume && week < 3),
+    (m) => m.slot === slot && (m.tracks.includes(track) || (lowTier && m.stdLowTier)) && !(track === 'gentle' && m.legume && week < 3),
   )
 }
 
-function combos(track, week) {
-  const B = pool(track, 'breakfast', week)
-  const L = pool(track, 'lunch', week)
-  const D = pool(track, 'dinner', week)
+function combos(track, week, lowTier = false) {
+  const B = pool(track, 'breakfast', week, lowTier)
+  const L = pool(track, 'lunch', week, lowTier)
+  const D = pool(track, 'dinner', week, lowTier)
   const S = pool(track, 'snack', week)
   const snackSets = [[]]
   for (let i = 0; i < S.length; i++) {
@@ -83,7 +84,33 @@ function combos(track, week) {
   return out
 }
 
+/** Which menus may be used for a tier. */
+function allowed(tier, all) {
+  // If no menu reaches this tier with this version's foods (e.g. Slow start, week 1,
+  // 35 g), fall back to the closest totals; the reader then suggests add-ons.
+  const inRange = (c) => c.total - tier >= -1.5 && c.total - tier <= 2.5
+  if (all.some(inRange)) return { reachable: true, ok: inRange }
+  const maxTotal = all.reduce((a, c) => Math.max(a, c.total), 0)
+  return { reachable: false, ok: (c) => c.total >= maxTotal - 3 }
+}
+
+/**
+ * Buyers read these menus while they follow the plan, so a week that still works keeps its
+ * days (with fresh totals) when the library changes. Returns null if the week must be rebuilt:
+ * a meal is gone, a total no longer fits the tier, or the week repeats too few different days.
+ */
+function keepWeek(tier, all, oldDays) {
+  if (!oldDays) return null
+  const idsOf = (c) => [c.b.id, c.l.id, c.d.id, ...c.s.map((m) => m.id)].join()
+  const byIds = new Map(all.map((c) => [idsOf(c), c]))
+  const { ok } = allowed(tier, all)
+  const kept = oldDays.map((d) => byIds.get(d.m.join()))
+  if (kept.some((c) => !c || !ok(c)) || new Set(kept).size < 5) return null
+  return kept.map((c, i) => ({ m: oldDays[i].m, g: c.total }))
+}
+
 function pickWeek(track, tier, week, all) {
+  const { reachable, ok } = allowed(tier, all)
   const rand = rng(tier * 1000 + week * 7 + track.length * 131)
   const used = new Map()
   const days = []
@@ -91,16 +118,9 @@ function pickWeek(track, tier, week, all) {
   for (let day = 0; day < 7; day++) {
     let best = null
     let bestScore = Infinity
-    // If no menu reaches this tier with this version's foods (e.g. Slow start, week 1,
-    // 35 g), fall back to the closest totals; the reader then suggests add-ons.
-    const reachable = all.some((c) => c.total - tier >= -1.5 && c.total - tier <= 2.5)
     for (const c of all) {
+      if (!ok(c)) continue
       const diff = c.total - tier
-      if (reachable && (diff < -1.5 || diff > 2.5)) continue
-      if (!reachable) {
-        const maxTotal = all.reduce((a, x) => Math.max(a, x.total), 0)
-        if (c.total < maxTotal - 3) continue
-      }
       let score = reachable ? Math.abs(diff - 0.5) * 2 : 0
       for (const m of [c.b, c.l, c.d, ...c.s]) score += (used.get(m.id) || 0) * 3
       if (prev && (c.b.id === prev.b.id || c.l.id === prev.l.id || c.d.id === prev.d.id)) score += 8
@@ -117,14 +137,21 @@ function pickWeek(track, tier, week, all) {
   return days
 }
 
+// --fresh ignores the current menus and picks every week again.
+const current = process.argv.includes('--fresh') ? null : JSON.parse(readFileSync(OUT, 'utf8')).menus
 const menus = {}
 for (const [track, tiers] of Object.entries(TIERS)) {
   menus[track] = {}
   for (let week = 1; week <= 4; week++) {
     const all = combos(track, week)
     for (const tier of tiers) {
+      // Only a few Standard meals are small enough for the lowest tier, so it also draws on the
+      // small meals marked stdLowTier. Without them its 28 days repeat the same three menus.
+      const lowTier = track === 'std' && tier === tiers[0]
       menus[track][tier] ??= []
-      menus[track][tier][week - 1] = pickWeek(track, tier, week, all)
+      const options = lowTier ? combos(track, week, true) : all
+      menus[track][tier][week - 1] =
+        keepWeek(tier, options, current?.[track]?.[tier]?.[week - 1]) ?? pickWeek(track, tier, week, options)
     }
   }
 }

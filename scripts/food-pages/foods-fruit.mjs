@@ -258,6 +258,8 @@ export const FRUIT = [
   },
   {
     slug: 'avocado',
+    updated: '2026-12-28',
+    skipPortionFaq: true,
     calcIds: ['curated:avocado'],
     name: 'an avocado',
     title: 'an Avocado',
@@ -277,12 +279,12 @@ export const FRUIT = [
         'Guacamole is mostly avocado plus onion, tomato, lime, and salt. A 2-tablespoon scoop is small; the calculator has a guacamole entry if you log it that way.',
       ],
     },
-    tips: 'Half an avocado on two slices of whole-grain toast is a breakfast in the 10 g range. Avocado also pairs naturally with beans in a burrito bowl.',
+    tips: 'Half an avocado on two slices of whole-wheat toast is a breakfast with about 9 g. Avocado also pairs naturally with beans in a burrito bowl.',
     meal: '1/2 avocado, 2 slices whole wheat bread, 1 egg',
     faqs: [
       {
         q: 'How much fiber is in half an avocado?',
-        a: 'About 5 g for half of a medium avocado (about 75 g of flesh), using USDA’s average for all commercial varieties. Large Florida avocados are much bigger, so weigh them if you can.',
+        a: 'About 5 g for half of a medium avocado (about 75 g of flesh), using USDA’s average for all commercial varieties. Florida avocados are much bigger but have less fiber by weight ({{f100:171707}} per 100 g, against {{f100:171706}} for California), so weigh them if you can.',
       },
       {
         q: 'Is avocado a fruit?',
