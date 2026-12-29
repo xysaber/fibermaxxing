@@ -72,6 +72,9 @@ const EXTERNAL_LINKS = {
 
 function tokens(text) {
   return text
+    // Any USDA row: {{f100:<id>}} is grams per 100 g, {{fib:<id>:<grams>}} is grams in that weight.
+    .replace(/\{\{f100:(\d+)\}\}/g, (_, id) => `${row(id).fiber100g} g`)
+    .replace(/\{\{fib:(\d+):([\d.]+)\}\}/g, (_, id, g) => `${fmt((row(id).fiber100g * g) / 100)} g`)
     .replace(/\{\{g:([a-z-]+)\}\}/g, (_, s) => `${fmt(need(s).primary.fiber)} g`)
     .replace(/\{\{link:([a-z0-9-]+)\}\}/g, (_, s) => {
       if (EXTERNAL_LINKS[s]) {
@@ -211,7 +214,9 @@ function foodPage(f) {
 
   const baseName = cleanName(row(f.row).name)
   const densityLine =
-    f.per100kcal >= 3
+    f.per100kcal >= 3 && rankDensity > Math.ceil(peers.length / 2)
+      ? `That works out to ${fmt(f.per100kcal)} g of fiber per 100 calories, in the lower half of the ${cat.plural} here.`
+      : f.per100kcal >= 3
       ? `That works out to ${fmt(f.per100kcal)} g of fiber per 100 calories, a high ratio: you get a lot of fiber for the calories.`
       : f.per100kcal < 1.5
         ? `That works out to ${fmt(f.per100kcal)} g of fiber per 100 calories. ${cap(f.name)} ${plural(f) ? 'are' : 'is'} calorie-dense, so the portion matters more than the fiber per gram.`
@@ -250,12 +255,13 @@ function foodPage(f) {
       q: `How much fiber is in 100 g of ${f.name.replace(/^an? /, '')}?`,
       a: `${f.f100} g, according to USDA FoodData Central (${baseName}). That is the figure every portion on this page is scaled from.`,
     },
-    {
+    // Skipped where a hand-written question already covers the same portion.
+    !f.skipPortionFaq && {
       q: `How much fiber is in ${f.name.replace(/^an? /, '')} (${second.label})?`,
       a: `About ${fmt(second.fiber)} g${second.id !== f.row ? ` (${cleanName(row(second.id).name)})` : ''}, for ${fmtG(second.g)}. Weigh your portion or edit grams in the calculator for a closer estimate.`,
     },
     ...f.faqs.map((x) => ({ q: x.q, a: tokens(x.a) })),
-  ]
+  ].filter(Boolean)
 
   const rowIds = [...new Set(f.portionRows.map((r) => r.id))]
   const sources = [

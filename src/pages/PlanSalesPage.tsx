@@ -34,7 +34,7 @@ export const PLAN_FAQS = [
   },
   {
     q: 'Where do the numbers come from?',
-    a: 'Every gram count comes from USDA FoodData Central, the same data the free calculator uses, so you can type any day into the calculator and get the same total. The daily targets are listed with their source below.',
+    a: 'Gram counts come from USDA FoodData Central, plus a few curated staples such as oats and edamame. It is the same data the free calculator uses, so you can type any day into the calculator and get the same total. The daily targets are listed with their source below.',
   },
   {
     q: 'Is this medical advice?',

@@ -69,6 +69,13 @@
         "1.7 g",
         "15",
         "6%"
+      ],
+      [
+        "1 cup, cooked from frozen",
+        "118 g",
+        "2.7 g",
+        "42",
+        "10%"
       ]
     ]
   },
@@ -84,6 +91,7 @@
       "heading": "Massaged raw kale vs cooked",
       "paragraphs": [
         "Massaging raw kale with a little oil and salt softens it and shrinks the volume, which lets you eat more kale in one bowl. Weigh it if you want a precise number, because cups of raw kale vary a lot with packing.",
+        "Frozen kale has less fiber once cooked: USDA lists 2.3 g per 100 g, against 4 g for kale cooked from fresh, so a cooked cup has about 2.7 g.",
         "Kale chips concentrate the leaves. A bag can hold several cups of raw kale; check the label."
       ]
     },
@@ -97,7 +105,7 @@
     {
       "heading": "Adding kale to your day",
       "paragraphs": [
-        "Sauté a bunch of kale with garlic as a side, or stir it into bean soups. Two cups of raw kale become about half a cup cooked.",
+        "Sauté a bunch of kale with garlic as a side, or stir it into bean soups. By the figures above, one cooked cup has as much fiber as about 5 1/2 loosely packed raw cups.",
         "Example: 1 cup cooked kale, 1/2 cup chickpeas, 1 cup quinoa. Using the same USDA values as the calculator, that comes to about 16.1 g of fiber, with 4.7 g from the kale. Adjust the amounts in the calculator to match your plate."
       ]
     }
@@ -134,7 +142,7 @@
     "fiber-in-broccoli",
     "fiber-in-foods"
   ],
-  "updated": "2026-12-22",
+  "updated": "2026-12-28",
   "sources": [
     {
       "label": "USDA FoodData Central: Kale, cooked, boiled, drained, without salt (FDC 169238)",
@@ -145,6 +153,11 @@
       "label": "USDA FoodData Central: Kale, raw (FDC 168421)",
       "url": "https://fdc.nal.usda.gov/food-details/168421/nutrients",
       "note": "4.1 g fiber and 35 kcal per 100 g"
+    },
+    {
+      "label": "USDA FoodData Central: Kale, frozen, cooked, boiled, drained, without salt (FDC 169240)",
+      "url": "https://fdc.nal.usda.gov/food-details/169240/nutrients",
+      "note": "2.3 g fiber and 36 kcal per 100 g"
     },
     {
       "label": "U.S. FDA, Dietary Fiber on the Nutrition Facts Label",

@@ -19,7 +19,7 @@ export const HOME_GUIDES = [
   {
     to: '/fibermaxxing-foods',
     title: 'Fibermaxxing foods',
-    blurb: '20 staples to buy, grams per portion, and a sample weekly shopping list.',
+    blurb: 'An 8-item weekly shopping list, with the grams of fiber each item adds.',
     stat: '15.6 g',
     group: 'foods',
   },

@@ -122,7 +122,7 @@
     },
     {
       "q": "Flax vs chia for fiber?",
-      "a": "Per tablespoon, chia is a little higher. Chia is about 4.1 g per tablespoon on the [chia seeds](/chia-seeds) guide; whole flax is about 2.8 g (1 tbsp, whole)."
+      "a": "Chia is higher. A tablespoon of chia has 4.1 g and whole flax has about 2.8 g (1 tbsp, whole). By weight, chia has 34.4 g per 100 g and flax 27.3 g."
     },
     {
       "q": "How much flaxseed a day?",
@@ -134,7 +134,7 @@
     "fiber-in-dark-chocolate",
     "fiber-in-foods"
   ],
-  "updated": "2026-12-22",
+  "updated": "2026-12-28",
   "sources": [
     {
       "label": "USDA FoodData Central: Seeds, flaxseed (FDC 169414)",

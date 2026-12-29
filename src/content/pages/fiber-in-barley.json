@@ -115,7 +115,7 @@
     },
     {
       "q": "Barley vs oatmeal for fiber?",
-      "a": "Cooked pearled barley is about 6 g (1 cup, cooked (pearled)). A cup of cooked oatmeal is about 4 g on the [oatmeal](/oatmeal) guide. Both supply beta-glucan."
+      "a": "Cooked pearled barley is about 6 g (1 cup, cooked (pearled)). A cup of cooked oatmeal has about 4 g. Both supply beta-glucan."
     },
     {
       "q": "Does barley contain gluten?",
@@ -127,7 +127,7 @@
     "fiber-in-quinoa",
     "fiber-in-foods"
   ],
-  "updated": "2026-12-22",
+  "updated": "2026-12-28",
   "sources": [
     {
       "label": "USDA FoodData Central: Barley, pearled, cooked (FDC 170285)",

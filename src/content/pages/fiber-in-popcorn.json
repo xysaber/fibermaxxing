@@ -69,6 +69,20 @@
         "4.3 g",
         "108",
         "15%"
+      ],
+      [
+        "1 cup, oil-popped",
+        "8 g",
+        "0.8 g",
+        "40",
+        "3%"
+      ],
+      [
+        "1 cup, microwave butter",
+        "7.9 g",
+        "0.8 g",
+        "42",
+        "3%"
       ]
     ]
   },
@@ -83,7 +97,7 @@
     {
       "heading": "Air-popped vs microwave vs movie popcorn",
       "paragraphs": [
-        "The figures here are for plain air-popped popcorn. Oil and butter add calories but not fiber, so microwave and theater popcorn have similar fiber per cup with far more calories.",
+        "Oil and butter add weight and calories but no fiber. In USDA data, a cup of oil-popped or butter-flavor microwave popcorn has about 0.8 g of fiber, against 1.2 g for air-popped, and about a third more calories. We have no USDA figure for movie theater popcorn.",
         "Popcorn volume is hard to measure consistently. If you have a kitchen scale, weigh it: about 8 g per cup is USDA’s reference."
       ]
     },
@@ -134,12 +148,22 @@
     "fiber-in-wheat-bran",
     "fiber-in-foods"
   ],
-  "updated": "2026-12-22",
+  "updated": "2026-12-28",
   "sources": [
     {
       "label": "USDA FoodData Central: Snacks, popcorn, air-popped (Unsalted) (FDC 170246)",
       "url": "https://fdc.nal.usda.gov/food-details/170246/nutrients",
       "note": "15.1 g fiber and 382 kcal per 100 g"
+    },
+    {
+      "label": "USDA FoodData Central: Snacks, popcorn, home-prepared, oil-popped, unsalted (FDC 169861)",
+      "url": "https://fdc.nal.usda.gov/food-details/169861/nutrients",
+      "note": "10 g fiber and 500 kcal per 100 g"
+    },
+    {
+      "label": "USDA FoodData Central: Popcorn, microwave, regular (butter) flavor, made with palm oil (FDC 173141)",
+      "url": "https://fdc.nal.usda.gov/food-details/173141/nutrients",
+      "note": "10 g fiber and 535 kcal per 100 g"
     },
     {
       "label": "U.S. FDA, Dietary Fiber on the Nutrition Facts Label",

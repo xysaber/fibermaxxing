@@ -83,7 +83,7 @@
     {
       "heading": "Canned vs home-cooked black beans",
       "paragraphs": [
-        "Beans cooked from dry and drained canned beans land in a similar range per cup; the bigger variable is how much you actually eat. Canned labels usually list a 1/2 cup serving with its weight in grams, so compare the gram weight rather than the number on the front of the can.",
+        "The figures on this page are for beans cooked from dry. Drained canned beans can have less fiber by weight: USDA lists drained canned chickpeas at 6.4 g per 100 g against 7.6 g cooked from dry, and pinto beans at 5.5 g against 9 g. Our USDA data has no entry for drained canned black beans, so for a can, use the fiber and serving weight on its label.",
         "Rinsing canned beans lowers the sodium from the canning liquid. The fiber is in the bean itself, so rinsing does not wash it away."
       ]
     },
@@ -134,7 +134,7 @@
     "fiber-in-lentils",
     "fiber-in-foods"
   ],
-  "updated": "2026-12-22",
+  "updated": "2026-12-28",
   "sources": [
     {
       "label": "USDA FoodData Central: Beans, black, mature seeds, cooked, boiled, without salt (FDC 173735)",
