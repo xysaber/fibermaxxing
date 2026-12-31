@@ -1,9 +1,7 @@
 import { Fragment, useEffect, useState, type MouseEventHandler, type ReactNode } from 'react'
+import type { SeoSection } from '../content/seoPages'
 
-export type SeoArticleSection = {
-  heading: string
-  paragraphs: string[]
-}
+export type SeoArticleSection = SeoSection
 
 type Props = {
   id?: string
@@ -48,6 +46,35 @@ function renderParagraph(text: string): ReactNode {
   if (i === 0) return text
   if (last < text.length) nodes.push(<Fragment key={`t${i}`}>{text.slice(last)}</Fragment>)
   return nodes
+}
+
+/** Section table: same look as the page's data table, sized for the article column. */
+function SectionTable({ table }: { table: NonNullable<SeoArticleSection['table']> }) {
+  return (
+    <div className="seo-portion-table data-table-v2 data-table-v2--wrap seo-section-table">
+      <div className="seo-portion-table-wrap data-table-scroll">
+        <table>
+          <caption>{table.caption}</caption>
+          <thead>
+            <tr>
+              {table.columns.map((c, i) => (
+                <th key={c} scope="col" className={i > 0 ? 'col-num' : undefined}>{c}</th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {table.rows.map((row) => (
+              <tr key={row[0]}>
+                {row.map((cell, i) =>
+                  i === 0 ? <th key={i} scope="row">{cell}</th> : <td key={i} className="col-num">{cell}</td>,
+                )}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  )
 }
 
 /** Long-form SEO body for guide pages — keeps the hero short, content crawlable. */
@@ -119,6 +146,7 @@ export function SeoArticle({
               {s.paragraphs.map((p) => (
                 <p key={p.slice(0, 56)}>{renderParagraph(p)}</p>
               ))}
+              {s.table ? <SectionTable table={s.table} /> : null}
             </article>
             {i === insertAt ? (
               <p className="seo-article-cta">
