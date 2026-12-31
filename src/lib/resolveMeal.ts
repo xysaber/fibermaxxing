@@ -48,6 +48,8 @@ type Concept = {
   handful?: number
   /** Portion used when the user names the food with no amount ("chia"). */
   dflt?: { g: number; label: string }
+  /** Shown with the match, which is then marked "needs confirm". */
+  confirmNote?: string
 }
 const OZ = { g: 28.35, label: '1 oz' }
 // Reviewed everyday concepts are separate from generated USDA aliases. IDs retain
@@ -59,8 +61,19 @@ const CONCEPTS: Concept[] = [
   { names: ['egg'], id: 'curated:egg' },
   { names: ['fried egg'], id: '173423' },
   { names: ['poached egg'], id: '172186' },
-  { names: ['oatmeal', 'cooked oatmeal', 'oat porridge', 'porridge'], id: 'curated:oatmeal', cup: 234 },
-  { names: ['oat', 'rolled oat', 'dry oat', 'old fashioned oat', 'quaker oat'], id: 'curated:oats', cup: 80 },
+  // The USDA cooked row covers regular, quick and instant oats; steel-cut cooks to a similar density.
+  { names: ['oatmeal', 'cooked oatmeal', 'oat porridge', 'porridge', 'cooked oat', 'cooked rolled oat', 'cooked old fashioned oat',
+    'cooked quick oat', 'cooked instant oat', 'cooked instant oatmeal', 'cooked steel cut oat', 'steel cut oatmeal', 'cooked steel cut oatmeal'],
+    id: 'curated:oatmeal', cup: 234 },
+  // A finished cup holds about 1/2 cup of dry oats, like a cooked cup, so it is counted the same way.
+  { names: ['overnight oat', 'overnight oatmeal'], id: 'curated:oatmeal', cup: 234,
+    confirmNote: 'Counted as finished overnight oats. For an exact total, enter the dry oats, e.g. “1/2 cup dry oats”, plus any toppings.' },
+  { names: ['oat', 'rolled oat', 'dry oat', 'old fashioned oat', 'old fashioned rolled oat', 'quaker oat', 'dry rolled oat', 'uncooked oat',
+    'raw oat', 'quick oat', 'dry quick oat', 'quick cooking oat'], id: 'curated:oats', cup: 80 },
+  // Denser than rolled oats: package labels list 1/4 cup dry as 40 g.
+  { names: ['steel cut oat', 'dry steel cut oat', 'uncooked steel cut oat', 'raw steel cut oat', 'irish oat', 'pinhead oat'], id: 'curated:oats',
+    cup: 160, tbsp: 10, dflt: { g: 40, label: '1/4 cup dry' } },
+  { names: ['instant oat', 'dry instant oat'], id: '171661', count: 28, countLabel: '1 packet', cup: 80 },
   { names: ['instant oatmeal', 'instant oatmeal packet', 'quaker instant oatmeal', 'oatmeal packet'], id: '171661', count: 28, countLabel: '1 packet' },
   { names: ['oat bran', 'raw oat bran'], id: '168872', cup: 94, tbsp: 5.9, dflt: { g: 15, label: '2 1/2 tbsp' } },
   // USDA 169722: 1 cup 58 g → 1 tbsp ≈ 3.6 g. Without this, "2 tbsp wheat bran" fell back to the 1-cup serving.
@@ -135,6 +148,8 @@ const CONCEPTS: Concept[] = [
   { names: ['flaxseed', 'flax seed', 'flax', 'whole flaxseed'], id: '169414', tbsp: 10.3, tsp: 3.4, dflt: { g: 7, label: '1 tbsp ground' } },
   { names: ['ground flaxseed', 'ground flax', 'flax meal', 'flaxseed meal', 'milled flaxseed'], id: '169414', tbsp: 7, tsp: 2.3, dflt: { g: 7, label: '1 tbsp' } },
   { names: ['chia', 'chia seed'], id: '170554', tbsp: 12, tsp: 4, dflt: { g: 12, label: '1 tbsp' } },
+  { names: ['ground chia', 'ground chia seed', 'milled chia', 'milled chia seed', 'chia meal'], id: '170554', tbsp: 12, tsp: 4, dflt: { g: 12, label: '1 tbsp' },
+    confirmNote: 'Counted at the weight of whole seeds. Ground chia can be lighter by the spoon; enter grams if you weigh it.' },
   { names: ['peanut butter', 'smooth peanut butter'], id: '172470', tbsp: 16, tsp: 5.3, cup: 258, dflt: { g: 32, label: '2 tbsp' } },
   { names: ['dark chocolate', '70% dark chocolate', '85% dark chocolate', 'dark chocolate bar'], id: '170273', handful: 28.35, dflt: OZ },
   { names: ['almond butter'], id: '168588', tbsp: 16, tsp: 5.3, cup: 250, dflt: { g: 32, label: '2 tbsp' } },
@@ -630,7 +645,10 @@ export function resolveMeal(input: string): { resolved: ResolvedFood[]; issues: 
     const exactConcept = concepts.find(c => c.names.some(name => tokens(name) === tokens(normalized) || tokens(name) === tokens(stripped)))
     // Reviewed dishes ("lentil soup", "salad greens") beat the generic recipe estimate.
     if (!exactConcept && RECIPE.test(normalized)) {
-      pushIssue('Recipe and portion vary. Confirm volume/ingredients, or enter items separately.', [], 'recipe', qtySnapshot)
+      const reason = /\bchia\b.*\bpudding\b/.test(normalized)
+        ? 'Chia pudding varies by recipe. For an exact total, enter the dry seeds, e.g. “2 tbsp chia seeds”, plus any fruit.'
+        : 'Recipe and portion vary. Confirm volume/ingredients, or enter items separately.'
+      pushIssue(reason, [], 'recipe', qtySnapshot)
       return
     }
     const concept = exactConcept
@@ -712,6 +730,11 @@ export function resolveMeal(input: string): { resolved: ResolvedFood[]; issues: 
     }
     if (spellingConfirm) {
       notes.push(`Possible spelling match for “${phrase}”. Confirm before relying on this total.`)
+    }
+
+    if (activeConcept?.confirmNote) {
+      notes.push(activeConcept.confirmNote)
+      pickNeedsConfirm = true
     }
 
     // ——— Portion dimension model ———
