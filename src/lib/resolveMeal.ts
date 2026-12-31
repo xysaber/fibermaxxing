@@ -104,13 +104,17 @@ const CONCEPTS: Concept[] = [
   { names: ['raspberry'], id: '167755', cup: 123 },
   { names: ['blackberry'], id: '173946', cup: 144 },
   { names: ['strawberry'], id: '167762', count: 12, cup: 144 },
+  { names: ['frozen strawberry'], id: '168173', cup: 149 },
   { names: ['berry', 'mixed berry', 'frozen mixed berry', 'frozen berry'], id: 'curated:mixed-berries', cup: 145, dflt: { g: 72, label: '1/2 cup' } },
   { names: ['black bean', 'cooked black bean'], id: '173735', cup: 172, can: 250 },
-  { names: ['canned black bean'], id: '175238', cup: 240, can: 250 },
+  // USDA has no drained row for canned black beans. The canned row's fiber per 100 g is applied to a drained cup.
+  { names: ['canned black bean'], id: '175238', cup: 172, can: 250,
+    confirmNote: 'Estimate: USDA has no drained value for canned black beans. For an exact total, use the fiber on the can label.' },
   { names: ['chickpea', 'garbanzo bean', 'cooked chickpea'], id: '173757', cup: 164, can: 253 },
   { names: ['canned chickpea', 'canned garbanzo bean'], id: '173800', cup: 164, can: 253 },
   { names: ['kidney bean', 'red kidney bean', 'cooked kidney bean'], id: '173740', cup: 177, can: 250 },
   { names: ['pinto bean', 'cooked pinto bean'], id: '175200', cup: 171, can: 250 },
+  { names: ['canned pinto bean'], id: '174286', cup: 171, can: 277 },
   { names: ['navy bean'], id: '173746', cup: 182, can: 250 },
   { names: ['white bean', 'cannellini bean', 'cannellini'], id: '175203', cup: 179, can: 250 },
   { names: ['great northern bean'], id: '175191', cup: 177, can: 250 },
@@ -198,6 +202,9 @@ const CONCEPTS: Concept[] = [
   { names: ['rye bread'], id: '172684', count: 32, countLabel: '1 slice' },
   { names: ['whole wheat pita', 'whole wheat pita bread'], id: '174916', count: 64, countLabel: '1 large pita' },
   { names: ['bagel', 'plain bagel'], id: '175049', count: 105, countLabel: '1 medium bagel' },
+  { names: ['multigrain bagel', 'multi grain bagel'], id: '171852', count: 81, countLabel: '1 bagel' },
+  { names: ['croissant', 'butter croissant', 'plain croissant'], id: '174987', count: 57, countLabel: '1 medium croissant' },
+  { names: ['blueberry muffin'], id: '172765', count: 113, countLabel: '1 medium muffin' },
   { names: ['whole wheat english muffin'], id: 'pkg:ww-english-muffin' },
   { names: ['plain nonfat greek yogurt', 'nonfat greek yogurt', 'yogurt greek plain nonfat'], id: '170894' },
   { names: ['plain lowfat greek yogurt', 'lowfat greek yogurt', 'yogurt greek plain lowfat'], id: '170903' },
@@ -568,6 +575,8 @@ export function resolveMeal(input: string): { resolved: ResolvedFood[]; issues: 
   let text = input.toLowerCase().replace(/½/g, '1/2').replace(/¼/g, '1/4').replace(/¾/g, '3/4')
     .replace(/\b(?:i (?:ate|had|eat|drank|drink|had drunk)|for (?:breakfast|lunch|dinner)|breakfast:|lunch:|dinner:)\s*/g, '')
     .replace(/\b(?:today|yesterday|tonight|this morning|this evening|now)\b/g, ' ')
+    // "rinsed" / "drained" describe a canned food; they are not foods of their own.
+    .replace(/,?[^\S\n]*\b(?:rinsed|drained)(?:[^\S\n]+(?:and|&)[^\S\n]+(?:rinsed|drained))?\b/g, ' ')
     .replace(/[^\S\n]+/g, ' ')
     .replace(/ *\n */g, '\n')
     .trim()
@@ -642,7 +651,9 @@ export function resolveMeal(input: string): { resolved: ResolvedFood[]; issues: 
       .trim()
     const tokens = (value: string) => value.split(' ').sort().join(' ')
     const identity = stripped.replace(IDENTITY_PREPARATION, '').replace(/\s+/g, ' ').trim()
-    const exactConcept = concepts.find(c => c.names.some(name => tokens(name) === tokens(normalized) || tokens(name) === tokens(stripped)))
+    // "1 can black beans" is the canned food, not beans cooked from dry.
+    const cannedConcept = /^can/.test(rawUnit) ? concepts.find(c => c.names.some(name => tokens(name) === tokens(`canned ${stripped}`))) : undefined
+    const exactConcept = cannedConcept ?? concepts.find(c => c.names.some(name => tokens(name) === tokens(normalized) || tokens(name) === tokens(stripped)))
     // Reviewed dishes ("lentil soup", "salad greens") beat the generic recipe estimate.
     if (!exactConcept && RECIPE.test(normalized)) {
       const reason = /\bchia\b.*\bpudding\b/.test(normalized)
