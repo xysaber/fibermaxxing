@@ -43,6 +43,8 @@ export type SeoSource = {
 export type SeoSection = {
   heading: string
   paragraphs: string[]
+  /** Small comparison table under the section's paragraphs. */
+  table?: { caption: string; columns: string[]; rows: string[][] }
 }
 
 export type SeoPage = {

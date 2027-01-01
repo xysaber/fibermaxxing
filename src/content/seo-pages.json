@@ -522,16 +522,17 @@
       "1 cup cooked oatmeal, 1 medium pear, 1 tbsp ground flaxseed",
       "2 slices whole-wheat toast, 2 tbsp peanut butter, 1 medium pear",
       "75g avocado, 1 slice whole-wheat bread, 1 medium orange",
+      "170g plain nonfat Greek yogurt, 1 cup raspberries, 1 tbsp chia seeds",
       "1/2 cup black beans, 1 whole-wheat tortilla, 2 eggs, 1/4 avocado"
     ],
     "faqs": [
       {
-        "q": "What is a high-fiber breakfast?",
-        "a": "One built around whole grains, fruit, seeds, or beans. The three examples here reach about 10–11 g each."
+        "q": "What is a high-fiber breakfast without oatmeal?",
+        "a": "Greek yogurt with a cup of fresh raspberries and a tablespoon of chia has about 12 g. Peanut butter on two slices of whole-wheat toast with a pear has about 11 g."
       },
       {
         "q": "How many grams of fiber should breakfast have?",
-        "a": "There is no official target. Around 8–10 g is a practical share of a 25–38 g day."
+        "a": "There is no official target. Around 8–10 g is a practical share of a 21–38 g day, the range of U.S. targets for adults."
       },
       {
         "q": "Do eggs have fiber?",
@@ -579,17 +580,43 @@
         ]
       },
       {
+        "heading": "No oats, no cooking: about 10–12 g",
+        "paragraphs": [
+          "Start with 170 g of plain Greek yogurt, which has no fiber of its own. Add a cup of berries and 1 tablespoon of chia seeds. The chia adds about 4.1 g, and the berries do the rest."
+        ],
+        "table": {
+          "caption": "Yogurt, chia and a cup of berries",
+          "columns": [
+            "Berries, 1 cup",
+            "Total fiber"
+          ],
+          "rows": [
+            [
+              "Fresh raspberries",
+              "12.1 g"
+            ],
+            [
+              "Fresh blackberries",
+              "11.7 g"
+            ],
+            [
+              "Frozen raspberries",
+              "10.1 g"
+            ]
+          ]
+        }
+      },
+      {
         "heading": "Going past 11 g",
         "paragraphs": [
-          "Beans are the quickest way to a bigger breakfast. A breakfast taco with ½ cup black beans, 1 whole-wheat tortilla, 2 eggs, and ¼ avocado comes to about 14 g.",
+          "Beans are the quickest way to a bigger breakfast. A breakfast taco with ½ cup black beans cooked from dry, 1 whole-wheat tortilla, 2 eggs, and ¼ avocado comes to about 14 g.",
           "Berries also move the number: a cup of fresh raspberries is about 8 g on its own, or about 6 g frozen. For a drink, see [fibermaxxing smoothie](/fibermaxxing-smoothie); for chia pudding, see [chia seeds](/chia-seeds)."
         ]
       },
       {
         "heading": "How breakfast fits your day",
         "paragraphs": [
-          "There is no official breakfast quota. A 10 g breakfast covers about 40% of a 25 g day and about a quarter of a 38 g day, leaving the rest for lunch, dinner, and snacks. See [how much fiber per day](/how-much-fiber-per-day) for your target.",
-          "If these are much more fiber than you eat now, start with half portions of the fruit or seeds for a week, then build up."
+          "There is no official breakfast quota. A 10 g breakfast covers about 40% of a 25 g day and about a quarter of a 38 g day, leaving the rest for lunch, dinner, and snacks. See [how much fiber per day](/how-much-fiber-per-day) for your target."
         ]
       }
     ],
@@ -605,7 +632,7 @@
       {
         "label": "National Academies, Dietary Reference Intakes for Energy, Carbohydrate, Fiber (2005)",
         "url": "https://nap.nationalacademies.org/catalog/10490/dietary-reference-intakes-for-energy-carbohydrate-fiber-fat-fatty-acids-cholesterol-protein-and-amino-acids",
-        "note": "Adequate Intake of 14 g fiber per 1,000 kcal"
+        "note": "Adequate Intake for adults, 21–38 g a day by age and sex"
       }
     ],
     "dataTable": {
@@ -649,7 +676,7 @@
           "11.3 g"
         ]
       ],
-      "note": "Portions: 1 cup corn flakes (28 g) or raisin bran (59 g); 1 plain (105 g) or multigrain (81 g) bagel; 1 croissant (57 g); 1 medium muffin (113 g); 2 slices of toast; 2 tbsp peanut butter; 1 cup cooked oatmeal; 1 medium pear; ½ cup black beans. The two cereals use Kellogg's package labels; the rest is USDA data. Brands vary, so check your label."
+      "note": "Portions: 1 cup corn flakes (28 g) or raisin bran (59 g); 1 plain (105 g) or multigrain (81 g) bagel; 1 croissant (57 g); 1 medium muffin (113 g); 2 slices of toast; 2 tbsp peanut butter; 1 cup cooked oatmeal; 1 medium pear; ½ cup black beans, cooked from dry. The two cereals use Kellogg's package labels; the rest is USDA data. Brands vary, so check your label."
     }
   },
   {
@@ -825,7 +852,7 @@
       },
       {
         "q": "Can a smoothie alone hit 25 g of fiber?",
-        "a": "It can, with beans, berries, and seeds, but that is a very large drink. Spreading fiber across the day is easier."
+        "a": "Yes, but it is a large drink. One cup of fresh raspberries, 2 tablespoons of chia, ½ cup of black beans cooked from dry and a banana come to about 27 g. Spreading fiber across the day is easier."
       }
     ],
     "related": [
@@ -841,29 +868,57 @@
         "heading": "Berry and chia smoothie: about 15 g",
         "paragraphs": [
           "Blend 1 cup fresh raspberries, 1 tablespoon chia seeds, 1 banana, and about a cup of milk or water. Raspberries do most of the work at about 8 g per cup; chia adds about 4.1 g and the banana about 3.1 g.",
-          "Using frozen raspberries? USDA lists them at 4.3 g per 100 g, against 6.5 g for fresh. That is about 6 g per cup, so the blend comes to about 13 g.",
-          "Swap the raspberries for blueberries and the total drops to about 11 g, because blueberries have less than half the fiber per cup. Blackberries are close to raspberries."
-        ]
+          "Frozen raspberries bring this blend down to about 13 g. Fresh blueberries bring it down to about 11 g. Blackberries keep it close to 15 g, fresh or frozen."
+        ],
+        "table": {
+          "caption": "Fresh or frozen: fiber in 1 cup of fruit",
+          "columns": [
+            "Fruit, 1 cup",
+            "Fresh",
+            "Frozen, unsweetened"
+          ],
+          "rows": [
+            [
+              "Raspberries",
+              "8.0 g",
+              "6.0 g"
+            ],
+            [
+              "Blackberries",
+              "7.6 g",
+              "7.6 g"
+            ],
+            [
+              "Blueberries",
+              "3.6 g",
+              "4.2 g"
+            ],
+            [
+              "Strawberries",
+              "2.9 g",
+              "3.1 g"
+            ]
+          ]
+        }
       },
       {
         "heading": "Bean and berry smoothie: about 19 g",
         "paragraphs": [
-          "Blend ½ cup cooked black beans (rinsed if canned), ½ cup fresh raspberries, 1 tablespoon chia, 1 banana, and 170 g plain Greek yogurt. The beans add about 7.5 g and, once blended with ripe banana and berries, mostly disappear into the texture. With frozen raspberries the total is about 18 g.",
-          "Black beans give a darker color; white beans or chickpeas are milder if you want a lighter-looking drink. If beans in a smoothie are new to you, start with ¼ cup.",
+          "Blend ½ cup black beans cooked from dry, ½ cup fresh raspberries, 1 tablespoon chia, 1 banana, and 170 g plain Greek yogurt. The beans add about 7.5 g and, once blended with ripe banana and berries, mostly disappear into the texture. With frozen raspberries the total is about 18 g. Using a can? Rinse the beans and count the fiber on the label, which is often lower.",
+          "Black beans give a darker color. White beans or chickpeas make a lighter-looking drink with a little less fiber: about 17 g in total with either one, cooked from dry. If beans in a smoothie are new to you, start with ¼ cup.",
           "Greek yogurt adds protein but no fiber, which makes this a fuller breakfast than fruit alone."
         ]
       },
       {
         "heading": "Blended vs juiced",
         "paragraphs": [
-          "Blending keeps the whole fruit, including the skins and pulp where most of the fiber is. Juicing strains most of that out, so a glass of juice has far less fiber than the fruit it came from.",
+          "Blending keeps the whole fruit, including the skins and pulp where most of the fiber is. Juicing strains most of that out: a cup of orange juice has about 0.5 g of fiber, while one medium orange has about 3.1 g.",
           "Blending does break fiber into smaller pieces, but the grams stay the same. Chia or beans add more fiber and make the drink thicker."
         ]
       },
       {
-        "heading": "Easing in",
+        "heading": "How a smoothie fits your day",
         "paragraphs": [
-          "Both blends are a big jump for someone who usually eats 10–15 g of fiber a day. Start with half the chia or beans for the first week, then move to the full recipe.",
           "To see how a smoothie fits your day, compare it with your target on [how much fiber per day](/how-much-fiber-per-day). For other breakfast ideas, see [high-fiber breakfast](/high-fiber-breakfast)."
         ]
       }
@@ -913,7 +968,7 @@
           "≈15.2 g"
         ],
         [
-          "Bean–berry: Black beans, cooked",
+          "Bean–berry: Black beans, cooked from dry",
           "1/2 cup (86 g)",
           "7.5 g"
         ],

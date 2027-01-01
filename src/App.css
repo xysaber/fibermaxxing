@@ -206,3 +206,22 @@
 .seo-loading {
   min-height: 60vh;
 }
+
+/* Small comparison table inside a guide section */
+.seo-section-table {
+  margin: var(--space-4) 0 0;
+}
+
+.seo-section-table caption {
+  padding: 14px 20px;
+  text-align: left;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+@media (max-width: 640px) {
+  .seo-section-table caption {
+    padding: 12px 10px;
+  }
+}
